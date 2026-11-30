@@ -1,0 +1,27 @@
+{
+ "name": "feynman_II_15_5",
+ "arm": "gdevo",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 24,
+ "test": 0.0,
+ "train": 0.0,
+ "evals": 96,
+ "expr": "((cos(x3) * (x2 * x1)) * cos(pi))",
+ "tokens": [
+  "mul",
+  "mul",
+  "cos",
+  "x3",
+  "mul",
+  "x2",
+  "x1",
+  "cos",
+  "pi"
+ ],
+ "secs": 97.7677161693573,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

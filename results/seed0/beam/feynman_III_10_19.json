@@ -1,0 +1,30 @@
+{
+ "name": "feynman_III_10_19",
+ "arm": "beam",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 0,
+ "test": 1.6230380932311053e-16,
+ "train": 9.356268508046044e-17,
+ "evals": 441,
+ "expr": "(x1 * sqrt(((x3 * x3) + ((x2)**2 + (x4)**2))))",
+ "tokens": [
+  "mul",
+  "x1",
+  "sqrt",
+  "add",
+  "mul",
+  "x3",
+  "x3",
+  "add",
+  "sq",
+  "x2",
+  "sq",
+  "x4"
+ ],
+ "secs": 1.380418062210083,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "name": "feynman_III_19_51",
+ "arm": "grand",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 8,
+ "test": 3.2419644496579866e-16,
+ "train": 9.90612442356505e-17,
+ "evals": 2,
+ "expr": "(((((x2)**2 / x4) / (x3 * x5)))**2 / ((1 - 2) / x1))",
+ "tokens": [
+  "div",
+  "sq",
+  "div",
+  "div",
+  "sq",
+  "x2",
+  "x4",
+  "mul",
+  "x3",
+  "x5",
+  "div",
+  "sub",
+  "one",
+  "two",
+  "x1"
+ ],
+ "secs": 1.176795482635498,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

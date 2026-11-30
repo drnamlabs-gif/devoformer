@@ -1,0 +1,25 @@
+{
+ "name": "feynman_II_4_23",
+ "arm": "sample",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 42,
+ "test": 0.0,
+ "train": 0.0,
+ "evals": 2000,
+ "expr": "(x1 / ((x2 * pi) * x3))",
+ "tokens": [
+  "div",
+  "x1",
+  "mul",
+  "mul",
+  "x2",
+  "pi",
+  "x3"
+ ],
+ "secs": 63.37656545639038,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

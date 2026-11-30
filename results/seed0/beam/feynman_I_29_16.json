@@ -1,0 +1,28 @@
+{
+ "name": "feynman_I_29_16",
+ "arm": "beam",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 70,
+ "test": 0.30263129452344656,
+ "train": 0.25419912048391513,
+ "evals": 412,
+ "expr": "((x1 + x2) * sqrt(sqrt(((x3 - x4))**2)))",
+ "tokens": [
+  "mul",
+  "add",
+  "x1",
+  "x2",
+  "sqrt",
+  "sqrt",
+  "sq",
+  "sub",
+  "x3",
+  "x4"
+ ],
+ "secs": 0.4261658191680908,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "name": "feynman_I_14_4",
+ "arm": "grand",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 58,
+ "test": 0.0,
+ "train": 0.0,
+ "evals": 1,
+ "expr": "((x2)**2 * x1)",
+ "tokens": [
+  "mul",
+  "sq",
+  "x2",
+  "x1"
+ ],
+ "secs": 0.33123779296875,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

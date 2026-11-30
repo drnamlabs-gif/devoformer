@@ -1,0 +1,28 @@
+{
+ "name": "feynman_I_38_12",
+ "arm": "beam",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 81,
+ "test": 2.2551125809917413e-16,
+ "train": 1.244471644138659e-16,
+ "evals": 310,
+ "expr": "(((x3 / x2))**2 * ((x4 / pi) / x1))",
+ "tokens": [
+  "mul",
+  "sq",
+  "div",
+  "x3",
+  "x2",
+  "div",
+  "div",
+  "x4",
+  "pi",
+  "x1"
+ ],
+ "secs": 1.0715315341949463,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

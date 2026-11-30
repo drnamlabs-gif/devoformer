@@ -1,0 +1,17 @@
+{
+ "name": "feynman_test_19",
+ "arm": "plain",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 109,
+ "test": 0.75131691652032,
+ "train": 0.38848530397070447,
+ "evals": 2000,
+ "expr": "(x4 * (exp(x6) / exp((1.0 + x1))))",
+ "tokens": "(x4 * (exp(x6) / exp((1.0 + x1))))",
+ "secs": 0.33755016326904297,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

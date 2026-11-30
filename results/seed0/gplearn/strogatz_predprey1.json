@@ -1,0 +1,12 @@
+{
+ "name": "strogatz_predprey1",
+ "arm": "gplearn",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 127,
+ "test": 0.7428908711161859,
+ "train": 0.20504160729552168,
+ "evals": 2000,
+ "expr": "-(0.656 - x1)*sin(x1)*sqrt(Abs(x1 - 0.656))*Abs(sin(x1)) + (sqrt(x2) - x2 + 0.685)/(0.331*x1 + 0.331*sin(x1) + 0.226735 + 1/x1) - sin((x1 + sin(x1) + 0.685)/(x1 - 1.83*x2 + sin(x1) + 0.777))",
+ "secs": 1.0547657012939453
+}

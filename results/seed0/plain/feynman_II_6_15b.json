@@ -1,0 +1,17 @@
+{
+ "name": "feynman_II_6_15b",
+ "arm": "plain",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 45,
+ "test": 0.871993603581047,
+ "train": 0.5581360149315432,
+ "evals": 2000,
+ "expr": "tanh(((x4 * log((pi * (x4 * acos(log(2.0)))))) / sqrt(x3)))",
+ "tokens": "tanh(((x4 * log((pi * (x4 * acos(log(2.0)))))) / sqrt(x3)))",
+ "secs": 0.32733941078186035,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

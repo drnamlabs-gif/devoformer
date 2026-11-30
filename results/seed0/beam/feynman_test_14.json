@@ -1,0 +1,35 @@
+{
+ "name": "feynman_test_14",
+ "arm": "beam",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 104,
+ "test": 7.382665047393793,
+ "train": 0.41101401103906443,
+ "evals": 446,
+ "expr": "(((x4 / x3) - sqrt((x1 / 2))) * (cos(x2) * (x3 + (x5 / x2))))",
+ "tokens": [
+  "mul",
+  "sub",
+  "div",
+  "x4",
+  "x3",
+  "sqrt",
+  "div",
+  "x1",
+  "two",
+  "mul",
+  "cos",
+  "x2",
+  "add",
+  "x3",
+  "div",
+  "x5",
+  "x2"
+ ],
+ "secs": 2.1171839237213135,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

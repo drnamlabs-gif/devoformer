@@ -1,0 +1,43 @@
+{
+ "name": "feynman_II_35_21",
+ "arm": "devo_noc",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 36,
+ "test": 3.7920119184541235e-16,
+ "train": 3.538050474410651e-16,
+ "evals": 284,
+ "expr": "(tanh(((((x3 * x2) / x5) / (1 * x4)) * sqrt(1))) * (x1 / ((2 * sqrt(((2 / x2) / 1))))**2))",
+ "tokens": [
+  "mul",
+  "tanh",
+  "mul",
+  "div",
+  "div",
+  "mul",
+  "x3",
+  "x2",
+  "x5",
+  "mul",
+  "one",
+  "x4",
+  "sqrt",
+  "one",
+  "div",
+  "x1",
+  "sq",
+  "mul",
+  "two",
+  "sqrt",
+  "div",
+  "div",
+  "two",
+  "x2",
+  "one"
+ ],
+ "secs": 6.4311912059783936,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": null
+ }
+}

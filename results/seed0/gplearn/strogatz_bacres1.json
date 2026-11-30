@@ -1,0 +1,12 @@
+{
+ "name": "strogatz_bacres1",
+ "arm": "gplearn",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 119,
+ "test": 1.0190566431186492,
+ "train": 0.9707870534091062,
+ "evals": 2000,
+ "expr": "sin(log(Abs(log(Abs(sin(log(x2)))))))",
+ "secs": 0.853856086730957
+}

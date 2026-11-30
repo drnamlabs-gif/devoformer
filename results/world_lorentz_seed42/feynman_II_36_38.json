@@ -1,0 +1,197 @@
+{
+ "name": "feynman_II_36_38",
+ "test": 0.21041028828595612,
+ "train": 0.1450838373962874,
+ "evals": 2069,
+ "expr": "(((x1 / x4) / (x3 / (x2 + x5))) / ((x6 / (x8 / x7)) + ((x7 + (-12.835075971659617 / -3.7923402201856846)) / ((3.549171442996614 / 8.075247773772135) + ((-2.4239103144345258 / -20.97965737891986) / (x5 / x2))))))",
+ "tokens": [
+  "div",
+  "div",
+  "div",
+  "x1",
+  "x4",
+  "div",
+  "x3",
+  "add",
+  "x2",
+  "x5",
+  "add",
+  "div",
+  "x6",
+  "div",
+  "x8",
+  "x7",
+  "div",
+  "add",
+  "x7",
+  "div",
+  "c",
+  "c",
+  "add",
+  "div",
+  "c",
+  "c",
+  "div",
+  "div",
+  "c",
+  "c",
+  "div",
+  "x5",
+  "x2"
+ ],
+ "grammar": "off=['cos', 'sqrt', 'sq', 'two', 'pi'] lean=['mul-0.7', 'sin+1.2', 'log-1.3', 'asin-2.0']",
+ "secs": 4976.560427188873,
+ "log": [
+  {
+   "gen": 0,
+   "evals": 92,
+   "best": 0.1931949438147582,
+   "tree": "(((x1 * (x5 + x2)) / (x4 * x3)) / sqrt(((x7 * x6) * sqrt((1 - (((c * c) / (x8 * x5)))**2)))))",
+   "grammar": "off=[] lean=['sqrt+0.9', 'acos-0.6']"
+  },
+  {
+   "gen": 1,
+   "evals": 191,
+   "best": 0.1931949438147582,
+   "tree": "(((x1 * (x5 + x2)) / (x4 * x3)) / sqrt(((x7 * x6) * sqrt((1 - (((c * c) / (x8 * x5)))**2)))))",
+   "grammar": "off=[] lean=['sqrt+0.9', 'acos-0.6']"
+  },
+  {
+   "gen": 2,
+   "evals": 290,
+   "best": 0.18596977162856915,
+   "tree": "(((x1 / x4) / (x3 / (x2 + x5))) / ((x7 + (x6 / x8)) + sqrt((1 - ((((c / c) / (c / c)) / ((c / c) / ((c / c) / (x5 / c)))))**2))))",
+   "grammar": "off=['cos', 'exp'] lean=['mul-0.7', 'sqrt+0.9', 'acos-0.6']"
+  },
+  {
+   "gen": 3,
+   "evals": 388,
+   "best": 0.18596977162856915,
+   "tree": "(((x1 / x4) / (x3 / (x2 + x5))) / ((x7 + (x6 / x8)) + sqrt((1 - ((((c / c) / (c / c)) / ((c / c) / ((c / c) / (x5 / c)))))**2))))",
+   "grammar": "off=['cos', 'exp'] lean=['mul-0.7', 'sqrt+0.9', 'acos-0.6']"
+  },
+  {
+   "gen": 4,
+   "evals": 487,
+   "best": 0.17905443258038872,
+   "tree": "(((x1 / x3) / (x4 / x5)) / sqrt(((x6 * x7) / exp((x2 / x5)))))",
+   "grammar": "off=['cos', 'acos'] lean=['mul-0.7', 'sqrt+0.9', 'exp+2.9', 'asin-2.1', 'two-4.2']"
+  },
+  {
+   "gen": 5,
+   "evals": 586,
+   "best": 0.17905443258038872,
+   "tree": "(((x1 / x3) / (x4 / x5)) / sqrt(((x6 * x7) / exp((x2 / x5)))))",
+   "grammar": "off=['cos', 'acos'] lean=['mul-0.7', 'sqrt+0.9', 'exp+2.9', 'asin-2.1', 'two-4.2']"
+  },
+  {
+   "gen": 6,
+   "evals": 685,
+   "best": 0.17905443258038872,
+   "tree": "(((x1 / x3) / (x4 / x5)) / sqrt(((x6 * x7) / exp((x2 / x5)))))",
+   "grammar": "off=['cos', 'acos'] lean=['mul-0.7', 'sqrt+0.9', 'exp+2.9', 'asin-2.1', 'two-4.2']"
+  },
+  {
+   "gen": 7,
+   "evals": 784,
+   "best": 0.17384884238059936,
+   "tree": "(((x1 / x4) / (x3 / (x2 + x5))) / ((x7 + x6) + exp((((c / c) / (x8 / c)) / exp(exp(((c / c) / ((c / x2) / (c / x5)))))))))",
+   "grammar": "off=['tanh', 'one'] lean=['mul-0.7', 'cos+0.9', 'sqrt+0.9', 'exp+2.0', 'acos+2.0']"
+  },
+  {
+   "gen": 8,
+   "evals": 883,
+   "best": 0.14508383739987626,
+   "tree": "(((x1 / x4) / (x3 / (x2 + x5))) / ((x6 / (x8 / x7)) + ((x7 + (c / c)) / ((c / c) + ((c / c) / (c / (x2 / x5)))))))",
+   "grammar": "off=['cos', 'sqrt', 'two', 'pi'] lean=['mul-0.7', 'log-1.9', 'tanh-0.5', 'asin-4.0', 'sq-1.3']"
+  },
+  {
+   "gen": 9,
+   "evals": 982,
+   "best": 0.14508383739987626,
+   "tree": "(((x1 / x4) / (x3 / (x2 + x5))) / ((x6 / (x8 / x7)) + ((x7 + (c / c)) / ((c / c) + ((c / c) / (c / (x2 / x5)))))))",
+   "grammar": "off=['cos', 'sqrt', 'two', 'pi'] lean=['mul-0.7', 'log-1.9', 'tanh-0.5', 'asin-4.0', 'sq-1.3']"
+  },
+  {
+   "gen": 10,
+   "evals": 1080,
+   "best": 0.14508383739987626,
+   "tree": "(((x1 / x4) / (x3 / (x2 + x5))) / ((x6 / (x8 / x7)) + ((x7 + (c / c)) / ((c / c) + ((c / c) / (c / (x2 / x5)))))))",
+   "grammar": "off=['cos', 'sqrt', 'two', 'pi'] lean=['mul-0.7', 'log-1.9', 'tanh-0.5', 'asin-4.0', 'sq-1.3']"
+  },
+  {
+   "gen": 11,
+   "evals": 1179,
+   "best": 0.14508383739637556,
+   "tree": "(((x1 / x4) / (x3 / (x2 + x5))) / ((x6 / (x8 / x7)) + ((x7 + c) / ((c / c) + ((c / c) / (c / (x2 / x5)))))))",
+   "grammar": "off=['cos', 'sqrt', 'two', 'pi'] lean=['mul-0.7', 'sin+1.2', 'log-1.3', 'asin-2.0', 'one+0.6']"
+  },
+  {
+   "gen": 12,
+   "evals": 1278,
+   "best": 0.1450838373962874,
+   "tree": "(((x1 / x4) / (x3 / (x2 + x5))) / ((x6 / (x8 / x7)) + ((x7 + (c / c)) / ((c / c) + ((c / c) / (x5 / x2))))))",
+   "grammar": "off=['cos', 'sqrt', 'sq', 'two', 'pi'] lean=['mul-0.7', 'sin+1.2', 'log-1.3', 'asin-2.0']"
+  },
+  {
+   "gen": 13,
+   "evals": 1377,
+   "best": 0.1450838373962874,
+   "tree": "(((x1 / x4) / (x3 / (x2 + x5))) / ((x6 / (x8 / x7)) + ((x7 + (c / c)) / ((c / c) + ((c / c) / (x5 / x2))))))",
+   "grammar": "off=['cos', 'sqrt', 'sq', 'two', 'pi'] lean=['mul-0.7', 'sin+1.2', 'log-1.3', 'asin-2.0']"
+  },
+  {
+   "gen": 14,
+   "evals": 1476,
+   "best": 0.1450838373962874,
+   "tree": "(((x1 / x4) / (x3 / (x2 + x5))) / ((x6 / (x8 / x7)) + ((x7 + (c / c)) / ((c / c) + ((c / c) / (x5 / x2))))))",
+   "grammar": "off=['cos', 'sqrt', 'sq', 'two', 'pi'] lean=['mul-0.7', 'sin+1.2', 'log-1.3', 'asin-2.0']"
+  },
+  {
+   "gen": 15,
+   "evals": 1575,
+   "best": 0.1450838373962874,
+   "tree": "(((x1 / x4) / (x3 / (x2 + x5))) / ((x6 / (x8 / x7)) + ((x7 + (c / c)) / ((c / c) + ((c / c) / (x5 / x2))))))",
+   "grammar": "off=['cos', 'sqrt', 'sq', 'two', 'pi'] lean=['mul-0.7', 'sin+1.2', 'log-1.3', 'asin-2.0']"
+  },
+  {
+   "gen": 16,
+   "evals": 1674,
+   "best": 0.1450838373962874,
+   "tree": "(((x1 / x4) / (x3 / (x2 + x5))) / ((x6 / (x8 / x7)) + ((x7 + (c / c)) / ((c / c) + ((c / c) / (x5 / x2))))))",
+   "grammar": "off=['cos', 'sqrt', 'sq', 'two', 'pi'] lean=['mul-0.7', 'sin+1.2', 'log-1.3', 'asin-2.0']"
+  },
+  {
+   "gen": 17,
+   "evals": 1773,
+   "best": 0.1450838373962874,
+   "tree": "(((x1 / x4) / (x3 / (x2 + x5))) / ((x6 / (x8 / x7)) + ((x7 + (c / c)) / ((c / c) + ((c / c) / (x5 / x2))))))",
+   "grammar": "off=['cos', 'sqrt', 'sq', 'two', 'pi'] lean=['mul-0.7', 'sin+1.2', 'log-1.3', 'asin-2.0']"
+  },
+  {
+   "gen": 18,
+   "evals": 1872,
+   "best": 0.1450838373962874,
+   "tree": "(((x1 / x4) / (x3 / (x2 + x5))) / ((x6 / (x8 / x7)) + ((x7 + (c / c)) / ((c / c) + ((c / c) / (x5 / x2))))))",
+   "grammar": "off=['cos', 'sqrt', 'sq', 'two', 'pi'] lean=['mul-0.7', 'sin+1.2', 'log-1.3', 'asin-2.0']"
+  },
+  {
+   "gen": 19,
+   "evals": 1970,
+   "best": 0.1450838373962874,
+   "tree": "(((x1 / x4) / (x3 / (x2 + x5))) / ((x6 / (x8 / x7)) + ((x7 + (c / c)) / ((c / c) + ((c / c) / (x5 / x2))))))",
+   "grammar": "off=['cos', 'sqrt', 'sq', 'two', 'pi'] lean=['mul-0.7', 'sin+1.2', 'log-1.3', 'asin-2.0']"
+  },
+  {
+   "gen": 20,
+   "evals": 2069,
+   "best": 0.1450838373962874,
+   "tree": "(((x1 / x4) / (x3 / (x2 + x5))) / ((x6 / (x8 / x7)) + ((x7 + (c / c)) / ((c / c) + ((c / c) / (x5 / x2))))))",
+   "grammar": "off=['cos', 'sqrt', 'sq', 'two', 'pi'] lean=['mul-0.7', 'sin+1.2', 'log-1.3', 'asin-2.0']"
+  }
+ ],
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "523077cd14092c35"
+ }
+}

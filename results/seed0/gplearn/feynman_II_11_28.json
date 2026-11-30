@@ -1,0 +1,12 @@
+{
+ "name": "feynman_II_11_28",
+ "arm": "gplearn",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 18,
+ "test": 0.1504920559760256,
+ "train": 0.16965833422853807,
+ "evals": 2000,
+ "expr": "sqrt(Abs((x1*sqrt(x2) + cos(0.522*x1 - x2))/(cos(x2)*cos(x1*x2))))",
+ "secs": 0.9014410972595215
+}

@@ -1,0 +1,42 @@
+{
+ "name": "feynman_II_21_32",
+ "test": 3.032882339754486e-16,
+ "train": 2.4262817865152826e-16,
+ "evals": 191,
+ "expr": "((x1 / (x3 * x2)) / (1 - (x4 / x5)))",
+ "tokens": [
+  "div",
+  "div",
+  "x1",
+  "mul",
+  "x3",
+  "x2",
+  "sub",
+  "one",
+  "div",
+  "x4",
+  "x5"
+ ],
+ "grammar": "off=[] lean=['tanh-3.4', 'one+2.2']",
+ "secs": 276.606810092926,
+ "log": [
+  {
+   "gen": 0,
+   "evals": 92,
+   "best": 0.019277895468598996,
+   "tree": "((x1 / (x3 * x2)) / sqrt((1 - (((x4 / x5) / c) * c))))",
+   "grammar": "off=['add', 'sq'] lean=[]"
+  },
+  {
+   "gen": 1,
+   "evals": 191,
+   "best": 2.4262817865152826e-16,
+   "tree": "((x1 / (x3 * x2)) / (1 - (x4 / x5)))",
+   "grammar": "off=[] lean=['tanh-3.4', 'one+2.2']"
+  }
+ ],
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "523077cd14092c35"
+ }
+}

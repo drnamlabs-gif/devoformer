@@ -1,0 +1,17 @@
+{
+ "name": "feynman_test_11",
+ "arm": "plain",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 101,
+ "test": 0.5208809810483626,
+ "train": 0.42729411750426316,
+ "evals": 2000,
+ "expr": "(((((1.0 / sqrt(exp(sqrt(2.0)))) / x2) / x3) / sin(sqrt((x4 + ((sqrt(x2) + x1) + x4))))) * exp(tanh(x1)))",
+ "tokens": "(((((1.0 / sqrt(exp(sqrt(2.0)))) / x2) / x3) / sin(sqrt((x4 + ((sqrt(x2) + x1) + x4))))) * exp(tanh(x1)))",
+ "secs": 0.28141307830810547,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

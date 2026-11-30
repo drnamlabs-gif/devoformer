@@ -1,0 +1,17 @@
+{
+ "name": "feynman_I_34_14",
+ "arm": "plain",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 77,
+ "test": 0.1940144561479535,
+ "train": 0.22523437934689983,
+ "evals": 2000,
+ "expr": "(x3 * cos(sin(cos(sqrt(x1)))))",
+ "tokens": "(x3 * cos(sin(cos(sqrt(x1)))))",
+ "secs": 0.313037633895874,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

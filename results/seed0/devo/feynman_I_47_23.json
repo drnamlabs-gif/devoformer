@@ -1,0 +1,30 @@
+{
+ "name": "feynman_I_47_23",
+ "arm": "devo",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 91,
+ "test": 3.16661897553834e-16,
+ "train": 2.582166678566146e-16,
+ "evals": 100,
+ "expr": "sqrt((((x1 / (2 / (x2 / 2))) / x3) / 1))",
+ "tokens": [
+  "sqrt",
+  "div",
+  "div",
+  "div",
+  "x1",
+  "div",
+  "two",
+  "div",
+  "x2",
+  "two",
+  "x3",
+  "one"
+ ],
+ "secs": 4.641180753707886,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

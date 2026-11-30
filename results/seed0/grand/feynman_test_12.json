@@ -1,0 +1,38 @@
+{
+ "name": "feynman_test_12",
+ "arm": "grand",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 102,
+ "test": 0.0008121581013265289,
+ "train": 0.0005119523647290438,
+ "evals": 2000,
+ "expr": "((x1 / (x2 / x3)) / (x2 / (x4 / exp(((x5 / x5) / exp(exp((x4 / x2))))))))",
+ "tokens": [
+  "div",
+  "div",
+  "x1",
+  "div",
+  "x2",
+  "x3",
+  "div",
+  "x2",
+  "div",
+  "x4",
+  "exp",
+  "div",
+  "div",
+  "x5",
+  "x5",
+  "exp",
+  "exp",
+  "div",
+  "x4",
+  "x2"
+ ],
+ "secs": 1485.7872107028961,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

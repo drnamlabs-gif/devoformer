@@ -1,0 +1,12 @@
+{
+ "name": "feynman_III_7_38",
+ "arm": "gplearn",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 12,
+ "test": 0.8092867103351972,
+ "train": 0.5430971014208837,
+ "evals": 2000,
+ "expr": "1.70864026420951*x2/sqrt(Abs(cos(0.896809*exp(x1)))) + 0.580095892065127*x2/sqrt(Abs(cos(0.896809*x2/sqrt(Abs(cos(0.896809*exp(x1)))) + 0.804266382481*x2/sqrt(Abs(cos((0.947*x2/sqrt(Abs(cos((-sqrt(x2)*Abs(cos((x2 - sqrt(Abs(cos(exp(x1)))))/x3))**(1/4) + x2)/x3))) + 0.896809*x2/sqrt(Abs(cos((x2 - sqrt(Abs(cos(exp(x1)))))/x3))) + 0.804266382481*exp(x1))/x3))) + 0.849278123*x2*exp(-x1) + 0.804266382481*exp(x1)))) + 0.549350809785676*x2/sqrt(Abs(cos((-sqrt(x2)*Abs(cos((x2 - sqrt(Abs(cos(exp(x1)))))/x3))**(1/4) + x2)/x3))) + 0.646844413989074*x2/sqrt(Abs(cos((-sqrt(x2)*Abs(cos((x2 - sqrt(Abs(cos(0.896809*exp(x1)))))/x3))**(1/4) + x2)/x3))) + 0.520235216867035*x2/sqrt(Abs(cos((x2 - sqrt(Abs(cos(exp(x1)))))/x3))) + 0.721273330206403*x2/sqrt(Abs(cos((x2 - x2/sqrt(Abs(cos(exp(x1)))))/x3))) + 0.804266382481*x2/sqrt(Abs(cos(x2))) + 0.849278123*x2*exp(-x1/2) + 0.466551624603308*exp(x1)",
+ "secs": 1.6461031436920166
+}

@@ -1,0 +1,26 @@
+{
+ "name": "feynman_II_15_5",
+ "arm": "beam",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 24,
+ "test": 0.0,
+ "train": 0.0,
+ "evals": 780,
+ "expr": "((1.0 * cos(x3)) * (x2 * x1))",
+ "tokens": [
+  "mul",
+  "mul",
+  "c",
+  "cos",
+  "x3",
+  "mul",
+  "x2",
+  "x1"
+ ],
+ "secs": 1.2030293941497803,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

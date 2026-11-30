@@ -1,0 +1,41 @@
+{
+ "name": "feynman_test_6",
+ "arm": "gdevo",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 115,
+ "test": 0.5648348932675705,
+ "train": 0.010764988130563202,
+ "evals": 2070,
+ "expr": "(sin((((x2 * x1) * x7) / (((x4 * x5) * (x6 * x6)) * sqrt(((x7 * x3) * sqrt(2)))))))**2",
+ "tokens": [
+  "sq",
+  "sin",
+  "div",
+  "mul",
+  "mul",
+  "x2",
+  "x1",
+  "x7",
+  "mul",
+  "mul",
+  "mul",
+  "x4",
+  "x5",
+  "mul",
+  "x6",
+  "x6",
+  "sqrt",
+  "mul",
+  "mul",
+  "x7",
+  "x3",
+  "sqrt",
+  "two"
+ ],
+ "secs": 1063.8854167461395,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

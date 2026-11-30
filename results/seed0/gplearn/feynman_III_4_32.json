@@ -1,0 +1,12 @@
+{
+ "name": "feynman_III_4_32",
+ "arm": "gplearn",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 10,
+ "test": 0.7687058802954561,
+ "train": 0.6725344823018027,
+ "evals": 2000,
+ "expr": "2*x3 + sin(1/(sqrt(x1 + 0.576)*cos(x2))) + 2*sin(x1 + 0.576) + sin(2*x3 + sin(x1) + sin(x1 + 0.576) + x4/x1) + sin(sin(x1 + 0.576)) + 2*x4/x1",
+ "secs": 1.1604461669921875
+}

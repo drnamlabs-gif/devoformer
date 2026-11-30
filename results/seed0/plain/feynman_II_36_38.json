@@ -1,0 +1,17 @@
+{
+ "name": "feynman_II_36_38",
+ "arm": "plain",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 37,
+ "test": 0.7406183072653604,
+ "train": 0.3753895572448117,
+ "evals": 2000,
+ "expr": "(tanh((x4 / exp(sq((asin((log(2.0) / x3)) * 2.0))))) - (((x1 / x4) / (((x6 / x5) + 1.0) / sq(x2))) / sq(1.0)))",
+ "tokens": "(tanh((x4 / exp(sq((asin((log(2.0) / x3)) * 2.0))))) - (((x1 / x4) / (((x6 / x5) + 1.0) / sq(x2))) / sq(1.0)))",
+ "secs": 0.3416099548339844,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

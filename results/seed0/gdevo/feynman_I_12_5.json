@@ -1,0 +1,21 @@
+{
+ "name": "feynman_I_12_5",
+ "arm": "gdevo",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 54,
+ "test": 0.0,
+ "train": 0.0,
+ "evals": 94,
+ "expr": "(x2 * x1)",
+ "tokens": [
+  "mul",
+  "x2",
+  "x1"
+ ],
+ "secs": 135.80320763587952,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

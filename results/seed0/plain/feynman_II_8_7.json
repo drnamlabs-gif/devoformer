@@ -1,0 +1,17 @@
+{
+ "name": "feynman_II_8_7",
+ "arm": "plain",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 47,
+ "test": 2.536004631245818e-16,
+ "train": 2.3933633508758735e-16,
+ "evals": 2000,
+ "expr": "(((x1 * (pi / x2)) / x3) * x1)",
+ "tokens": "(((x1 * (pi / x2)) / x3) * x1)",
+ "secs": 0.2505042552947998,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

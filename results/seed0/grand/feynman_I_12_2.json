@@ -1,0 +1,26 @@
+{
+ "name": "feynman_I_12_2",
+ "arm": "grand",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 52,
+ "test": 1.8867695303915371e-16,
+ "train": 1.879925809921882e-16,
+ "evals": 1,
+ "expr": "(x2 * (x1 / ((x4)**2 * x3)))",
+ "tokens": [
+  "mul",
+  "x2",
+  "div",
+  "x1",
+  "mul",
+  "sq",
+  "x4",
+  "x3"
+ ],
+ "secs": 0.2658116817474365,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

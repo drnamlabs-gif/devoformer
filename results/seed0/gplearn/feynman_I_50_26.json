@@ -1,0 +1,12 @@
+{
+ "name": "feynman_I_50_26",
+ "arm": "gplearn",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 93,
+ "test": 0.704780832074331,
+ "train": 0.7429554283755456,
+ "evals": 2000,
+ "expr": "x2**2*sqrt(Abs(cos(x3)))*sqrt(Abs(cos(x2*x3)))*sqrt(Abs(cos(x2**(3/2)*sqrt(Abs(cos(x3)))*Abs(cos(x2*sqrt(Abs(cos(x3)))))**(1/8))))",
+ "secs": 0.8767261505126953
+}

@@ -1,0 +1,35 @@
+{
+ "name": "strogatz_glider2",
+ "arm": "devo_noc",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 124,
+ "test": 2.0763599055900312e-14,
+ "train": 1.7195366722863467e-14,
+ "evals": 1292,
+ "expr": "(x1 - ((cos(x2) / x1) * cos((1 * (1 * (2 - (2 / 1)))))))",
+ "tokens": [
+  "sub",
+  "x1",
+  "mul",
+  "div",
+  "cos",
+  "x2",
+  "x1",
+  "cos",
+  "mul",
+  "one",
+  "mul",
+  "one",
+  "sub",
+  "two",
+  "div",
+  "two",
+  "one"
+ ],
+ "secs": 16.52108073234558,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": null
+ }
+}

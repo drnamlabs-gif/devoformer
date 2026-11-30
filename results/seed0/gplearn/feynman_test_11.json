@@ -1,0 +1,12 @@
+{
+ "name": "feynman_test_11",
+ "arm": "gplearn",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 101,
+ "test": 0.6281820352725678,
+ "train": 0.5595944476801815,
+ "evals": 2000,
+ "expr": "x1*(2.60908608236276 - exp(-exp(cos(sqrt(x3)))))/(x2*sqrt(x3))",
+ "secs": 0.9472529888153076
+}

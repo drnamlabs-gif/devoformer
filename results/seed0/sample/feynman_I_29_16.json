@@ -1,0 +1,37 @@
+{
+ "name": "feynman_I_29_16",
+ "arm": "sample",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 70,
+ "test": 0.29870760737167973,
+ "train": 0.2375528001197939,
+ "evals": 2000,
+ "expr": "sqrt(((((pi * x1) * pi) * (x2 * pi)) * (cos(((x4 - x3) - pi)) + 1)))",
+ "tokens": [
+  "sqrt",
+  "mul",
+  "mul",
+  "mul",
+  "mul",
+  "pi",
+  "x1",
+  "pi",
+  "mul",
+  "x2",
+  "pi",
+  "add",
+  "cos",
+  "sub",
+  "sub",
+  "x4",
+  "x3",
+  "pi",
+  "one"
+ ],
+ "secs": 40.60228943824768,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "name": "feynman_I_43_16",
+ "arm": "devo_noc",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 87,
+ "test": 1.7413564617060403e-16,
+ "train": 1.8825365137528086e-16,
+ "evals": 100,
+ "expr": "(x3 * (x2 * ((1 / 2) * (x1 / (x4 * 1)))))",
+ "tokens": [
+  "mul",
+  "x3",
+  "mul",
+  "x2",
+  "mul",
+  "div",
+  "one",
+  "two",
+  "div",
+  "x1",
+  "mul",
+  "x4",
+  "one"
+ ],
+ "secs": 1.42488694190979,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": null
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "name": "strogatz_bacres2",
+ "arm": "pysr",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 120,
+ "test": Infinity,
+ "train": 0.6061481429327663,
+ "evals": 2000,
+ "expr": "log(5*x1 - sqrt(2)*sqrt(x2) + sqrt(x2) - x2) + 1.4979520596176663",
+ "secs": 0.08882498741149902
+}

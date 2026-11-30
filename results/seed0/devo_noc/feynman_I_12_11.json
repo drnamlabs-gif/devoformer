@@ -1,0 +1,39 @@
+{
+ "name": "feynman_I_12_11",
+ "arm": "devo_noc",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 51,
+ "test": 1.9235250073765195e-16,
+ "train": 2.5668257710595825e-16,
+ "evals": 100,
+ "expr": "(((x2 + ((sin(((x5)**2 / x5)) * x3) * (2 * x4))) + x2) / sqrt((1 / (x1)**2)))",
+ "tokens": [
+  "div",
+  "add",
+  "add",
+  "x2",
+  "mul",
+  "mul",
+  "sin",
+  "div",
+  "sq",
+  "x5",
+  "x5",
+  "x3",
+  "mul",
+  "two",
+  "x4",
+  "x2",
+  "sqrt",
+  "div",
+  "one",
+  "sq",
+  "x1"
+ ],
+ "secs": 1.8175344467163086,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": null
+ }
+}

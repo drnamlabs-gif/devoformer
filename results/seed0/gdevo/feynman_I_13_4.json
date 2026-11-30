@@ -1,0 +1,31 @@
+{
+ "name": "feynman_I_13_4",
+ "arm": "gdevo",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 56,
+ "test": 0.0,
+ "train": 0.0,
+ "evals": 95,
+ "expr": "(x1 * ((x4 * x4) + ((x3 * x3) + (x2 * x2))))",
+ "tokens": [
+  "mul",
+  "x1",
+  "add",
+  "mul",
+  "x4",
+  "x4",
+  "add",
+  "mul",
+  "x3",
+  "x3",
+  "mul",
+  "x2",
+  "x2"
+ ],
+ "secs": 128.35434365272522,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "name": "feynman_II_21_32",
+ "arm": "gplearn",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 25,
+ "test": 0.6968861092395907,
+ "train": 0.7018486833353962,
+ "evals": 2000,
+ "expr": "1/(x2*sqrt(x3)*x5)",
+ "secs": 0.8295345306396484
+}

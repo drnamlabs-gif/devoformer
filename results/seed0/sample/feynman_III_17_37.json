@@ -1,0 +1,28 @@
+{
+ "name": "feynman_III_17_37",
+ "arm": "sample",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 7,
+ "test": 0.0,
+ "train": 0.0,
+ "evals": 2000,
+ "expr": "(x1 * ((x2 * cos((x3 / 1))) - -1.0))",
+ "tokens": [
+  "mul",
+  "x1",
+  "sub",
+  "mul",
+  "x2",
+  "cos",
+  "div",
+  "x3",
+  "one",
+  "c"
+ ],
+ "secs": 60.21843910217285,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

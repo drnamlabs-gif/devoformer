@@ -1,0 +1,43 @@
+{
+ "name": "feynman_I_38_12",
+ "arm": "devo_noc",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 81,
+ "test": 2.1294884025733128e-16,
+ "train": 1.4106657185448754e-16,
+ "evals": 100,
+ "expr": "((x3 / ((x2 * x2) / ((((x2 * 1) / ((x2 / x3) / x4)) / 2) / (pi * pi)))) / (x1 * 1))",
+ "tokens": [
+  "div",
+  "div",
+  "x3",
+  "div",
+  "mul",
+  "x2",
+  "x2",
+  "div",
+  "div",
+  "div",
+  "mul",
+  "x2",
+  "one",
+  "div",
+  "div",
+  "x2",
+  "x3",
+  "x4",
+  "two",
+  "mul",
+  "pi",
+  "pi",
+  "mul",
+  "x1",
+  "one"
+ ],
+ "secs": 1.461902141571045,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": null
+ }
+}

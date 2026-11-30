@@ -1,0 +1,43 @@
+{
+ "name": "feynman_I_26_2",
+ "test": 0.0,
+ "train": 0.0,
+ "evals": 290,
+ "expr": "asin((x1 * sin(x2)))",
+ "tokens": [
+  "asin",
+  "mul",
+  "x1",
+  "sin",
+  "x2"
+ ],
+ "grammar": "off=[] lean=['asin+3.9', 'acos+2.0', 'pi-1.5']",
+ "secs": 345.80150055885315,
+ "log": [
+  {
+   "gen": 0,
+   "evals": 92,
+   "best": 0.03692294352167815,
+   "tree": "((x1 * sin(x2)) * exp((x1 / (c + x2))))",
+   "grammar": "off=[] lean=['exp+1.4']"
+  },
+  {
+   "gen": 1,
+   "evals": 191,
+   "best": 0.03692294352167815,
+   "tree": "((x1 * sin(x2)) * exp((x1 / (c + x2))))",
+   "grammar": "off=[] lean=['exp+1.4']"
+  },
+  {
+   "gen": 2,
+   "evals": 290,
+   "best": 0.0,
+   "tree": "asin((x1 * sin(x2)))",
+   "grammar": "off=[] lean=['asin+3.9', 'acos+2.0', 'pi-1.5']"
+  }
+ ],
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "523077cd14092c35"
+ }
+}

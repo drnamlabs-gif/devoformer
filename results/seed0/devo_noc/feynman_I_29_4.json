@@ -1,0 +1,25 @@
+{
+ "name": "feynman_I_29_4",
+ "arm": "devo_noc",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 71,
+ "test": 0.0,
+ "train": 0.0,
+ "evals": 100,
+ "expr": "(x1 / ((x2 - 1) + 1))",
+ "tokens": [
+  "div",
+  "x1",
+  "add",
+  "sub",
+  "x2",
+  "one",
+  "one"
+ ],
+ "secs": 2.0364866256713867,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": null
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "name": "feynman_III_4_32",
+ "arm": "beam",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 10,
+ "test": 0.0016228467386097641,
+ "train": 0.0013909645941860944,
+ "evals": 656,
+ "expr": "(((x4 / x2) * x3) / x1)",
+ "tokens": [
+  "div",
+  "mul",
+  "div",
+  "x4",
+  "x2",
+  "x3",
+  "x1"
+ ],
+ "secs": 0.9800071716308594,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

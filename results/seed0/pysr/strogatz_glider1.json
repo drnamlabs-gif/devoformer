@@ -1,0 +1,12 @@
+{
+ "name": "strogatz_glider1",
+ "arm": "pysr",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 123,
+ "test": 0.2298444851181028,
+ "train": 0.22652169165961908,
+ "evals": 2000,
+ "expr": "-log(sqrt(x1)) - sin(x2 - 0.046432369316571825)",
+ "secs": 0.09171414375305176
+}

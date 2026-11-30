@@ -1,0 +1,32 @@
+{
+ "name": "feynman_I_32_5",
+ "arm": "grand",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 75,
+ "test": 2.7212398376167997e-16,
+ "train": 1.09012204389385e-16,
+ "evals": 1,
+ "expr": "((((x2 / (x4 / x1)) / x4))**2 / ((x3 / pi) / x4))",
+ "tokens": [
+  "div",
+  "sq",
+  "div",
+  "div",
+  "x2",
+  "div",
+  "x4",
+  "x1",
+  "x4",
+  "div",
+  "div",
+  "x3",
+  "pi",
+  "x4"
+ ],
+ "secs": 0.6476092338562012,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

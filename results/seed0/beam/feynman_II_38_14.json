@@ -1,0 +1,23 @@
+{
+ "name": "feynman_II_38_14",
+ "arm": "beam",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 39,
+ "test": 0.0,
+ "train": 0.0,
+ "evals": 559,
+ "expr": "(x1 / (x2 + 1))",
+ "tokens": [
+  "div",
+  "x1",
+  "add",
+  "x2",
+  "one"
+ ],
+ "secs": 25.222229957580566,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

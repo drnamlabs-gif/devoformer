@@ -1,0 +1,39 @@
+{
+ "name": "feynman_test_8",
+ "arm": "grand",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 117,
+ "test": 0.050075144076911784,
+ "train": 0.03643804314873804,
+ "evals": 2000,
+ "expr": "((x1 * pi) / (pi + ((pi * x4) / (x3 * (x2 / (x1 / (x3 + (x3 / x4))))))))",
+ "tokens": [
+  "div",
+  "mul",
+  "x1",
+  "pi",
+  "add",
+  "pi",
+  "div",
+  "mul",
+  "pi",
+  "x4",
+  "mul",
+  "x3",
+  "div",
+  "x2",
+  "div",
+  "x1",
+  "add",
+  "x3",
+  "div",
+  "x3",
+  "x4"
+ ],
+ "secs": 2153.8244285583496,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

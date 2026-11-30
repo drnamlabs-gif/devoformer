@@ -1,0 +1,41 @@
+{
+ "name": "feynman_I_11_19",
+ "arm": "sample",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 49,
+ "test": 4.0221224349393893e-16,
+ "train": 3.847025201374706e-16,
+ "evals": 2000,
+ "expr": "(((x2 * x5) + ((x3 / 1) * x6)) + ((x1 + x1) / (2 * ((pi / x4) / (pi * 1)))))",
+ "tokens": [
+  "add",
+  "add",
+  "mul",
+  "x2",
+  "x5",
+  "mul",
+  "div",
+  "x3",
+  "one",
+  "x6",
+  "div",
+  "add",
+  "x1",
+  "x1",
+  "mul",
+  "two",
+  "div",
+  "div",
+  "pi",
+  "x4",
+  "mul",
+  "pi",
+  "one"
+ ],
+ "secs": 44.274086713790894,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

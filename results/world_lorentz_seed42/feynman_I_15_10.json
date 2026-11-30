@@ -1,0 +1,38 @@
+{
+ "name": "feynman_I_15_10",
+ "test": 9.842234674074252e-17,
+ "train": 0.0,
+ "evals": 92,
+ "expr": "((x1 * x2) / sqrt((1 - (((x2)**2 / (x3 * x2)))**2)))",
+ "tokens": [
+  "div",
+  "mul",
+  "x1",
+  "x2",
+  "sqrt",
+  "sub",
+  "one",
+  "sq",
+  "div",
+  "sq",
+  "x2",
+  "mul",
+  "x3",
+  "x2"
+ ],
+ "grammar": "off=[] lean=['add-1.9', 'asin+1.3']",
+ "secs": 108.513747215271,
+ "log": [
+  {
+   "gen": 0,
+   "evals": 92,
+   "best": 0.0,
+   "tree": "((x1 * x2) / sqrt((1 - (((x2)**2 / (x3 * x2)))**2)))",
+   "grammar": "off=[] lean=['add-1.9', 'asin+1.3']"
+  }
+ ],
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "523077cd14092c35"
+ }
+}

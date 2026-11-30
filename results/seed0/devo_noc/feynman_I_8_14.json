@@ -1,0 +1,39 @@
+{
+ "name": "feynman_I_8_14",
+ "arm": "devo_noc",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 97,
+ "test": 1.5500755955785147e-16,
+ "train": 1.109613340442e-16,
+ "evals": 1574,
+ "expr": "sqrt((((2)**2 * ((x2 - x1))**2) + ((x4 + (x4 - (x3 * (2 / (cos(pi))**2)))))**2))",
+ "tokens": [
+  "sqrt",
+  "add",
+  "mul",
+  "sq",
+  "two",
+  "sq",
+  "sub",
+  "x2",
+  "x1",
+  "sq",
+  "add",
+  "x4",
+  "sub",
+  "x4",
+  "mul",
+  "x3",
+  "div",
+  "two",
+  "sq",
+  "cos",
+  "pi"
+ ],
+ "secs": 34.40077543258667,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": null
+ }
+}

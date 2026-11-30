@@ -1,0 +1,37 @@
+{
+ "name": "feynman_test_15",
+ "arm": "devo_noc",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 105,
+ "test": 0.07026633041284605,
+ "train": 0.04349713177203101,
+ "evals": 1843,
+ "expr": "((x3 + x3) * (pi - (((x2 * pi) * cos((x4 / tanh((x1 + x4))))) / x1)))",
+ "tokens": [
+  "mul",
+  "add",
+  "x3",
+  "x3",
+  "sub",
+  "pi",
+  "div",
+  "mul",
+  "mul",
+  "x2",
+  "pi",
+  "cos",
+  "div",
+  "x4",
+  "tanh",
+  "add",
+  "x1",
+  "x4",
+  "x1"
+ ],
+ "secs": 37.50693964958191,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": null
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "name": "feynman_I_29_4",
+ "test": 0.0,
+ "train": 0.0,
+ "evals": 92,
+ "expr": "(x1 / x2)",
+ "tokens": [
+  "div",
+  "x1",
+  "x2"
+ ],
+ "grammar": "off=[] lean=[]",
+ "secs": 85.49652624130249,
+ "log": [
+  {
+   "gen": 0,
+   "evals": 92,
+   "best": 0.0,
+   "tree": "(x1 / x2)",
+   "grammar": "off=[] lean=[]"
+  }
+ ],
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "523077cd14092c35"
+ }
+}

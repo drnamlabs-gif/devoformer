@@ -1,0 +1,196 @@
+{
+ "name": "strogatz_predprey2",
+ "test": 0.05577007378530691,
+ "train": 0.06763270193291122,
+ "evals": 2067,
+ "expr": "sin(sin(sin(sin(sin(sin(sin(sin(sin(((x1 + 2.418647114785011) / ((2.218710693471517 + 2.218710688076349) / cos((x2 / ((5.442860204045322 / 0.42592391377057864) + (-3.402259210781333 / sin((11.942751870224276 / (x1 + 4.558751462159947))))))))))))))))))",
+ "tokens": [
+  "sin",
+  "sin",
+  "sin",
+  "sin",
+  "sin",
+  "sin",
+  "sin",
+  "sin",
+  "sin",
+  "div",
+  "add",
+  "x1",
+  "c",
+  "div",
+  "add",
+  "c",
+  "c",
+  "cos",
+  "div",
+  "x2",
+  "add",
+  "div",
+  "c",
+  "c",
+  "div",
+  "c",
+  "sin",
+  "div",
+  "c",
+  "add",
+  "x1",
+  "c"
+ ],
+ "grammar": "off=[] lean=['mul-1.7', 'sin+1.7', 'tanh-1.2', 'two-2.6']",
+ "secs": 2436.217123270035,
+ "log": [
+  {
+   "gen": 0,
+   "evals": 92,
+   "best": 0.24416883975823214,
+   "tree": "sin(((x1 - ((x2 / c))**2) / ((c + c) / (x2 / (c + (x2 + x1))))))",
+   "grammar": "off=[] lean=['mul-0.7']"
+  },
+  {
+   "gen": 1,
+   "evals": 189,
+   "best": 0.23786760865397044,
+   "tree": "sin(((x1 + c) / (pi + (pi / cos((x2 / (pi + c)))))))",
+   "grammar": "off=[] lean=['add+1.1', 'acos+0.7', 'pi+1.6']"
+  },
+  {
+   "gen": 2,
+   "evals": 288,
+   "best": 0.1496289377328774,
+   "tree": "sin(sin(sin(sin(sin(sin(sin(sin(sin(((x1 + c) / ((c + c) / cos((x2 / (c + (x2 / c)))))))))))))))",
+   "grammar": "off=[] lean=['mul-1.5', 'sin+1.7']"
+  },
+  {
+   "gen": 3,
+   "evals": 386,
+   "best": 0.1496289377328774,
+   "tree": "sin(sin(sin(sin(sin(sin(sin(sin(sin(((x1 + c) / ((c + c) / cos((x2 / (c + (x2 / c)))))))))))))))",
+   "grammar": "off=[] lean=['mul-1.5', 'sin+1.7']"
+  },
+  {
+   "gen": 4,
+   "evals": 485,
+   "best": 0.14814289407013742,
+   "tree": "sin(sin(sin(sin(sin(sin(sin(sin(sin(((x1 + c) / (c / cos(((x2 + c) / ((pi)**2)**2)))))))))))))",
+   "grammar": "off=['mul'] lean=['sub-1.0', 'sin+1.7', 'sq+1.0']"
+  },
+  {
+   "gen": 5,
+   "evals": 584,
+   "best": 0.14814289407013742,
+   "tree": "sin(sin(sin(sin(sin(sin(sin(sin(sin(((x1 + c) / (c / cos(((x2 + c) / ((pi)**2)**2)))))))))))))",
+   "grammar": "off=['mul'] lean=['sub-1.0', 'sin+1.7', 'sq+1.0']"
+  },
+  {
+   "gen": 6,
+   "evals": 683,
+   "best": 0.14814289407013742,
+   "tree": "sin(sin(sin(sin(sin(sin(sin(sin(sin(((x1 + c) / (c / cos(((x2 + c) / ((pi)**2)**2)))))))))))))",
+   "grammar": "off=['mul'] lean=['sub-1.0', 'sin+1.7', 'sq+1.0']"
+  },
+  {
+   "gen": 7,
+   "evals": 782,
+   "best": 0.06763270193291122,
+   "tree": "sin(sin(sin(sin(sin(sin(sin(sin(sin(((x1 + c) / ((c + c) / cos((x2 / ((c / c) + (c / sin((c / (x1 + c))))))))))))))))))",
+   "grammar": "off=[] lean=['mul-1.7', 'sin+1.7', 'tanh-1.2', 'two-2.6']"
+  },
+  {
+   "gen": 8,
+   "evals": 881,
+   "best": 0.06763270193291122,
+   "tree": "sin(sin(sin(sin(sin(sin(sin(sin(sin(((x1 + c) / ((c + c) / cos((x2 / ((c / c) + (c / sin((c / (x1 + c))))))))))))))))))",
+   "grammar": "off=[] lean=['mul-1.7', 'sin+1.7', 'tanh-1.2', 'two-2.6']"
+  },
+  {
+   "gen": 9,
+   "evals": 980,
+   "best": 0.06763270193291122,
+   "tree": "sin(sin(sin(sin(sin(sin(sin(sin(sin(((x1 + c) / ((c + c) / cos((x2 / ((c / c) + (c / sin((c / (x1 + c))))))))))))))))))",
+   "grammar": "off=[] lean=['mul-1.7', 'sin+1.7', 'tanh-1.2', 'two-2.6']"
+  },
+  {
+   "gen": 10,
+   "evals": 1079,
+   "best": 0.06763270193291122,
+   "tree": "sin(sin(sin(sin(sin(sin(sin(sin(sin(((x1 + c) / ((c + c) / cos((x2 / ((c / c) + (c / sin((c / (x1 + c))))))))))))))))))",
+   "grammar": "off=[] lean=['mul-1.7', 'sin+1.7', 'tanh-1.2', 'two-2.6']"
+  },
+  {
+   "gen": 11,
+   "evals": 1178,
+   "best": 0.06763270193291122,
+   "tree": "sin(sin(sin(sin(sin(sin(sin(sin(sin(((x1 + c) / ((c + c) / cos((x2 / ((c / c) + (c / sin((c / (x1 + c))))))))))))))))))",
+   "grammar": "off=[] lean=['mul-1.7', 'sin+1.7', 'tanh-1.2', 'two-2.6']"
+  },
+  {
+   "gen": 12,
+   "evals": 1277,
+   "best": 0.06763270193291122,
+   "tree": "sin(sin(sin(sin(sin(sin(sin(sin(sin(((x1 + c) / ((c + c) / cos((x2 / ((c / c) + (c / sin((c / (x1 + c))))))))))))))))))",
+   "grammar": "off=[] lean=['mul-1.7', 'sin+1.7', 'tanh-1.2', 'two-2.6']"
+  },
+  {
+   "gen": 13,
+   "evals": 1376,
+   "best": 0.06763270193291122,
+   "tree": "sin(sin(sin(sin(sin(sin(sin(sin(sin(((x1 + c) / ((c + c) / cos((x2 / ((c / c) + (c / sin((c / (x1 + c))))))))))))))))))",
+   "grammar": "off=[] lean=['mul-1.7', 'sin+1.7', 'tanh-1.2', 'two-2.6']"
+  },
+  {
+   "gen": 14,
+   "evals": 1475,
+   "best": 0.06763270193291122,
+   "tree": "sin(sin(sin(sin(sin(sin(sin(sin(sin(((x1 + c) / ((c + c) / cos((x2 / ((c / c) + (c / sin((c / (x1 + c))))))))))))))))))",
+   "grammar": "off=[] lean=['mul-1.7', 'sin+1.7', 'tanh-1.2', 'two-2.6']"
+  },
+  {
+   "gen": 15,
+   "evals": 1574,
+   "best": 0.06763270193291122,
+   "tree": "sin(sin(sin(sin(sin(sin(sin(sin(sin(((x1 + c) / ((c + c) / cos((x2 / ((c / c) + (c / sin((c / (x1 + c))))))))))))))))))",
+   "grammar": "off=[] lean=['mul-1.7', 'sin+1.7', 'tanh-1.2', 'two-2.6']"
+  },
+  {
+   "gen": 16,
+   "evals": 1673,
+   "best": 0.06763270193291122,
+   "tree": "sin(sin(sin(sin(sin(sin(sin(sin(sin(((x1 + c) / ((c + c) / cos((x2 / ((c / c) + (c / sin((c / (x1 + c))))))))))))))))))",
+   "grammar": "off=[] lean=['mul-1.7', 'sin+1.7', 'tanh-1.2', 'two-2.6']"
+  },
+  {
+   "gen": 17,
+   "evals": 1771,
+   "best": 0.06763270193291122,
+   "tree": "sin(sin(sin(sin(sin(sin(sin(sin(sin(((x1 + c) / ((c + c) / cos((x2 / ((c / c) + (c / sin((c / (x1 + c))))))))))))))))))",
+   "grammar": "off=[] lean=['mul-1.7', 'sin+1.7', 'tanh-1.2', 'two-2.6']"
+  },
+  {
+   "gen": 18,
+   "evals": 1870,
+   "best": 0.06763270193291122,
+   "tree": "sin(sin(sin(sin(sin(sin(sin(sin(sin(((x1 + c) / ((c + c) / cos((x2 / ((c / c) + (c / sin((c / (x1 + c))))))))))))))))))",
+   "grammar": "off=[] lean=['mul-1.7', 'sin+1.7', 'tanh-1.2', 'two-2.6']"
+  },
+  {
+   "gen": 19,
+   "evals": 1968,
+   "best": 0.06763270193291122,
+   "tree": "sin(sin(sin(sin(sin(sin(sin(sin(sin(((x1 + c) / ((c + c) / cos((x2 / ((c / c) + (c / sin((c / (x1 + c))))))))))))))))))",
+   "grammar": "off=[] lean=['mul-1.7', 'sin+1.7', 'tanh-1.2', 'two-2.6']"
+  },
+  {
+   "gen": 20,
+   "evals": 2067,
+   "best": 0.06763270193291122,
+   "tree": "sin(sin(sin(sin(sin(sin(sin(sin(sin(((x1 + c) / ((c + c) / cos((x2 / ((c / c) + (c / sin((c / (x1 + c))))))))))))))))))",
+   "grammar": "off=[] lean=['mul-1.7', 'sin+1.7', 'tanh-1.2', 'two-2.6']"
+  }
+ ],
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "523077cd14092c35"
+ }
+}

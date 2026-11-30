@@ -1,0 +1,32 @@
+{
+ "name": "feynman_II_3_24",
+ "arm": "sample",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 41,
+ "test": 0.0,
+ "train": 0.0,
+ "evals": 2000,
+ "expr": "(x1 / (((1.0 * (1.0)**2) * ((x2 * x2) / 1.0)) * pi))",
+ "tokens": [
+  "div",
+  "x1",
+  "mul",
+  "mul",
+  "mul",
+  "c",
+  "sq",
+  "c",
+  "div",
+  "mul",
+  "x2",
+  "x2",
+  "c",
+  "pi"
+ ],
+ "secs": 52.48815894126892,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

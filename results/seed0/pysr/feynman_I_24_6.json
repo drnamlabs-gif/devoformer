@@ -1,0 +1,12 @@
+{
+ "name": "feynman_I_24_6",
+ "arm": "pysr",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 66,
+ "test": 0.5042361338878171,
+ "train": 0.36720782366435867,
+ "evals": 2000,
+ "expr": "(x4 - sin(sqrt(x2)*x4))*(x2 + x3 - log(x4)*sin(x1**2)) + sqrt(exp(x1*x4))",
+ "secs": 0.1278231143951416
+}

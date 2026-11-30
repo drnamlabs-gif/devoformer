@@ -1,0 +1,17 @@
+{
+ "name": "feynman_III_15_27",
+ "arm": "plain",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 6,
+ "test": 4.207231041488186e-16,
+ "train": 5.881814964146445e-16,
+ "evals": 2000,
+ "expr": "(log(sq(cos(2.0))) - (x1 / (x2 * x3)))",
+ "tokens": "(log(sq(cos(2.0))) - (x1 / (x2 * x3)))",
+ "secs": 0.2762413024902344,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

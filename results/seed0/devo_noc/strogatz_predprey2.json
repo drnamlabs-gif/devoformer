@@ -1,0 +1,41 @@
+{
+ "name": "strogatz_predprey2",
+ "arm": "devo_noc",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 128,
+ "test": 0.10451285772726993,
+ "train": 0.16640177800506561,
+ "evals": 1843,
+ "expr": "((((pi * x1) * 2) - (((2 - x2))**2 / (pi + 1))) / sqrt((1 + (2 * (2 * x1)))))",
+ "tokens": [
+  "div",
+  "sub",
+  "mul",
+  "mul",
+  "pi",
+  "x1",
+  "two",
+  "div",
+  "sq",
+  "sub",
+  "two",
+  "x2",
+  "add",
+  "pi",
+  "one",
+  "sqrt",
+  "add",
+  "one",
+  "mul",
+  "two",
+  "mul",
+  "two",
+  "x1"
+ ],
+ "secs": 9.244154691696167,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": null
+ }
+}

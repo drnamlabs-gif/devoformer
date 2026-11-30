@@ -1,0 +1,12 @@
+{
+ "name": "feynman_I_13_12",
+ "arm": "gplearn",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 55,
+ "test": 1.4919494011947867,
+ "train": 0.6958166447873697,
+ "evals": 2000,
+ "expr": "x2/sqrt(Abs((x4**(3/2) - x4**2)/(log(x2/sqrt(Abs((x4**(3/2) - log(x5 + 0.125))/log(sqrt(Abs((x4**(3/2) - log(x5 + 0.125))/(log(x2/sqrt(Abs(log(Abs(log(x5 + 0.125))**(1/4)))))*log(x5 + 0.125))))))))*log(x5 + 0.125))))",
+ "secs": 1.1204662322998047
+}

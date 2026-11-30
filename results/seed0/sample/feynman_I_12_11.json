@@ -1,0 +1,34 @@
+{
+ "name": "feynman_I_12_11",
+ "arm": "sample",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 51,
+ "test": 1.461527472047885e-16,
+ "train": 1.0183100814997605e-16,
+ "evals": 2000,
+ "expr": "((((x3 * (x4 * sin(x5))) + (x2 / 1)) / (1 / x1)) / 1)",
+ "tokens": [
+  "div",
+  "div",
+  "add",
+  "mul",
+  "x3",
+  "mul",
+  "x4",
+  "sin",
+  "x5",
+  "div",
+  "x2",
+  "one",
+  "div",
+  "one",
+  "x1",
+  "one"
+ ],
+ "secs": 41.18551445007324,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

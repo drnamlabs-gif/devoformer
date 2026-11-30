@@ -1,0 +1,34 @@
+{
+ "name": "feynman_I_13_4",
+ "arm": "devo",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 56,
+ "test": 1.686650304913675e-16,
+ "train": 1.473108146547396e-16,
+ "evals": 481,
+ "expr": "(x1 * ((x2)**2 + ((x3)**2 + (((1 * (x4 - 1)) + 1))**2)))",
+ "tokens": [
+  "mul",
+  "x1",
+  "add",
+  "sq",
+  "x2",
+  "add",
+  "sq",
+  "x3",
+  "sq",
+  "add",
+  "mul",
+  "one",
+  "sub",
+  "x4",
+  "one",
+  "one"
+ ],
+ "secs": 5.0138490200042725,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

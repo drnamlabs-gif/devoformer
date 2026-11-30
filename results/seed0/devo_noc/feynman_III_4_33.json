@@ -1,0 +1,34 @@
+{
+ "name": "feynman_III_4_33",
+ "arm": "devo_noc",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 11,
+ "test": 0.007366709261988383,
+ "train": 0.007283232270573051,
+ "evals": 1843,
+ "expr": "((((x3 * pi) * x4) * pi) - ((x1 * (x2 / 1)) / sqrt(2)))",
+ "tokens": [
+  "sub",
+  "mul",
+  "mul",
+  "mul",
+  "x3",
+  "pi",
+  "x4",
+  "pi",
+  "div",
+  "mul",
+  "x1",
+  "div",
+  "x2",
+  "one",
+  "sqrt",
+  "two"
+ ],
+ "secs": 11.325457334518433,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": null
+ }
+}

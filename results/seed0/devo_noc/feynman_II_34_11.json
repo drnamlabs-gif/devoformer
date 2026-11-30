@@ -1,0 +1,27 @@
+{
+ "name": "feynman_II_34_11",
+ "arm": "devo_noc",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 30,
+ "test": 0.0,
+ "train": 0.0,
+ "evals": 100,
+ "expr": "(((x2 * (x1 * 1)) * x3) / x4)",
+ "tokens": [
+  "div",
+  "mul",
+  "mul",
+  "x2",
+  "mul",
+  "x1",
+  "one",
+  "x3",
+  "x4"
+ ],
+ "secs": 2.229867696762085,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": null
+ }
+}

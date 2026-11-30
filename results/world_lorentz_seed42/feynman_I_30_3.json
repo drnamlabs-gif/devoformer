@@ -1,0 +1,192 @@
+{
+ "name": "feynman_I_30_3",
+ "test": 0.16560271439378452,
+ "train": 0.09684856536822528,
+ "evals": 2069,
+ "expr": "((sin((x3 * (x2 / 1.9868458257899444))))**2 * ((x1 / x2) * ((-305.53407158065056 * -61.869346397290116) * (exp(x2) * (-348.390815423569 / ((x2 * x2) - (1 / 12.71521261994353)))))))",
+ "tokens": [
+  "mul",
+  "sq",
+  "sin",
+  "mul",
+  "x3",
+  "div",
+  "x2",
+  "c",
+  "mul",
+  "div",
+  "x1",
+  "x2",
+  "mul",
+  "mul",
+  "c",
+  "c",
+  "mul",
+  "exp",
+  "x2",
+  "div",
+  "c",
+  "sub",
+  "mul",
+  "x2",
+  "x2",
+  "div",
+  "one",
+  "c"
+ ],
+ "grammar": "off=['sqrt', 'tanh', 'acos'] lean=['add-2.4', 'asin+0.6', 'sq-0.7', 'one+0.6', 'two-4.3']",
+ "secs": 4501.655213594437,
+ "log": [
+  {
+   "gen": 0,
+   "evals": 92,
+   "best": 0.17309535756422684,
+   "tree": "((sin((x2 * (x3 / 2))) * ((x1 / x2) + (x2 + (x1 + (pi / ((x2 * c))**2))))))**2",
+   "grammar": "off=[] lean=['sq+1.1']"
+  },
+  {
+   "gen": 1,
+   "evals": 191,
+   "best": 0.17309535756422684,
+   "tree": "((sin((x2 * (x3 / 2))) * ((x1 / x2) + (x2 + (x1 + (pi / ((x2 * c))**2))))))**2",
+   "grammar": "off=[] lean=['sq+1.1']"
+  },
+  {
+   "gen": 2,
+   "evals": 290,
+   "best": 0.16095393296115637,
+   "tree": "((sin((x2 * (x3 / 2))))**2 * ((x1 / x2) * ((x2 * x2) + ((c / x2) * (c * c)))))",
+   "grammar": "off=['acos'] lean=['mul+1.3', 'cos-1.0']"
+  },
+  {
+   "gen": 3,
+   "evals": 388,
+   "best": 0.16095393296115632,
+   "tree": "((sin((x3 * (x2 / 2))))**2 * ((x1 / x2) * ((x2 * x2) + (c / x2))))",
+   "grammar": "off=['acos'] lean=['sub-1.8', 'mul+1.3', 'cos-1.0', 'sqrt+1.5']"
+  },
+  {
+   "gen": 4,
+   "evals": 487,
+   "best": 0.15483048987583523,
+   "tree": "((sin(((x2 * x3) * c)))**2 * ((x1 / x2) * ((x2 * x2) + (c / (x2 * c)))))",
+   "grammar": "off=['tanh', 'acos'] lean=['mul+1.3', 'sq-0.7']"
+  },
+  {
+   "gen": 5,
+   "evals": 586,
+   "best": 0.15483048987583523,
+   "tree": "((sin(((x2 * x3) * c)))**2 * ((x1 / x2) * ((x2 * x2) + (c / (x2 * c)))))",
+   "grammar": "off=['tanh', 'acos'] lean=['mul+1.3', 'sq-0.7']"
+  },
+  {
+   "gen": 6,
+   "evals": 685,
+   "best": 0.15483048987496592,
+   "tree": "((sin((x2 * (x3 / (1 * c)))))**2 * ((x1 / x2) * ((x2 * x2) + (c / (c * (x2 * c))))))",
+   "grammar": "off=['cos', 'acos', 'two'] lean=['mul+1.3', 'sqrt-5.0', 'exp-1.5', 'asin-2.5']"
+  },
+  {
+   "gen": 7,
+   "evals": 784,
+   "best": 0.15483048987472647,
+   "tree": "((sin((x3 * (x2 / c))))**2 * ((x1 / x2) * ((x2 * x2) + (c / (x2 * c)))))",
+   "grammar": "off=['tanh', 'acos', 'two'] lean=['sub-2.0', 'mul+1.3', 'cos+0.5', 'sqrt+1.5', 'sq-0.7']"
+  },
+  {
+   "gen": 8,
+   "evals": 883,
+   "best": 0.15056338344259743,
+   "tree": "((sin((x3 * (x2 / c))))**2 * ((x1 / x2) * ((x2 * x2) + (c / ((x2 * x2) / ((x1 * x2) + c))))))",
+   "grammar": "off=['sqrt', 'tanh', 'acos'] lean=['sq-0.7', 'one+0.6', 'two-4.3']"
+  },
+  {
+   "gen": 9,
+   "evals": 982,
+   "best": 0.15056338344259743,
+   "tree": "((sin((x3 * (x2 / c))))**2 * ((x1 / x2) * ((x2 * x2) + (c / ((x2 * x2) / ((x1 * x2) + c))))))",
+   "grammar": "off=['sqrt', 'tanh', 'acos'] lean=['sq-0.7', 'one+0.6', 'two-4.3']"
+  },
+  {
+   "gen": 10,
+   "evals": 1081,
+   "best": 0.15056338344259743,
+   "tree": "((sin((x3 * (x2 / c))))**2 * ((x1 / x2) * ((x2 * x2) + (c / ((x2 * x2) / ((x1 * x2) + c))))))",
+   "grammar": "off=['sqrt', 'tanh', 'acos'] lean=['sq-0.7', 'one+0.6', 'two-4.3']"
+  },
+  {
+   "gen": 11,
+   "evals": 1180,
+   "best": 0.15056338344259743,
+   "tree": "((sin((x3 * (x2 / c))))**2 * ((x1 / x2) * ((x2 * x2) + (c / ((x2 * x2) / ((x1 * x2) + c))))))",
+   "grammar": "off=['sqrt', 'tanh', 'acos'] lean=['sq-0.7', 'one+0.6', 'two-4.3']"
+  },
+  {
+   "gen": 12,
+   "evals": 1279,
+   "best": 0.15056338344259743,
+   "tree": "((sin((x3 * (x2 / c))))**2 * ((x1 / x2) * ((x2 * x2) + (c / ((x2 * x2) / ((x1 * x2) + c))))))",
+   "grammar": "off=['sqrt', 'tanh', 'acos'] lean=['sq-0.7', 'one+0.6', 'two-4.3']"
+  },
+  {
+   "gen": 13,
+   "evals": 1378,
+   "best": 0.15056338344259743,
+   "tree": "((sin((x3 * (x2 / c))))**2 * ((x1 / x2) * ((x2 * x2) + (c / ((x2 * x2) / ((x1 * x2) + c))))))",
+   "grammar": "off=['sqrt', 'tanh', 'acos'] lean=['sq-0.7', 'one+0.6', 'two-4.3']"
+  },
+  {
+   "gen": 14,
+   "evals": 1477,
+   "best": 0.15056338344259743,
+   "tree": "((sin((x3 * (x2 / c))))**2 * ((x1 / x2) * ((x2 * x2) + (c / ((x2 * x2) / ((x1 * x2) + c))))))",
+   "grammar": "off=['sqrt', 'tanh', 'acos'] lean=['sq-0.7', 'one+0.6', 'two-4.3']"
+  },
+  {
+   "gen": 15,
+   "evals": 1576,
+   "best": 0.09684856536822528,
+   "tree": "((sin((x3 * (x2 / c))))**2 * ((x1 / x2) * ((c * c) * (exp(x2) * (c / ((x2 * x2) - (1 / c)))))))",
+   "grammar": "off=['sqrt', 'tanh', 'acos'] lean=['add-2.4', 'asin+0.6', 'sq-0.7', 'one+0.6', 'two-4.3']"
+  },
+  {
+   "gen": 16,
+   "evals": 1675,
+   "best": 0.09684856536822528,
+   "tree": "((sin((x3 * (x2 / c))))**2 * ((x1 / x2) * ((c * c) * (exp(x2) * (c / ((x2 * x2) - (1 / c)))))))",
+   "grammar": "off=['sqrt', 'tanh', 'acos'] lean=['add-2.4', 'asin+0.6', 'sq-0.7', 'one+0.6', 'two-4.3']"
+  },
+  {
+   "gen": 17,
+   "evals": 1773,
+   "best": 0.09684856536822528,
+   "tree": "((sin((x3 * (x2 / c))))**2 * ((x1 / x2) * ((c * c) * (exp(x2) * (c / ((x2 * x2) - (1 / c)))))))",
+   "grammar": "off=['sqrt', 'tanh', 'acos'] lean=['add-2.4', 'asin+0.6', 'sq-0.7', 'one+0.6', 'two-4.3']"
+  },
+  {
+   "gen": 18,
+   "evals": 1872,
+   "best": 0.09684856536822528,
+   "tree": "((sin((x3 * (x2 / c))))**2 * ((x1 / x2) * ((c * c) * (exp(x2) * (c / ((x2 * x2) - (1 / c)))))))",
+   "grammar": "off=['sqrt', 'tanh', 'acos'] lean=['add-2.4', 'asin+0.6', 'sq-0.7', 'one+0.6', 'two-4.3']"
+  },
+  {
+   "gen": 19,
+   "evals": 1970,
+   "best": 0.09684856536822528,
+   "tree": "((sin((x3 * (x2 / c))))**2 * ((x1 / x2) * ((c * c) * (exp(x2) * (c / ((x2 * x2) - (1 / c)))))))",
+   "grammar": "off=['sqrt', 'tanh', 'acos'] lean=['add-2.4', 'asin+0.6', 'sq-0.7', 'one+0.6', 'two-4.3']"
+  },
+  {
+   "gen": 20,
+   "evals": 2069,
+   "best": 0.09684856536822528,
+   "tree": "((sin((x3 * (x2 / c))))**2 * ((x1 / x2) * ((c * c) * (exp(x2) * (c / ((x2 * x2) - (1 / c)))))))",
+   "grammar": "off=['sqrt', 'tanh', 'acos'] lean=['add-2.4', 'asin+0.6', 'sq-0.7', 'one+0.6', 'two-4.3']"
+  }
+ ],
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "523077cd14092c35"
+ }
+}

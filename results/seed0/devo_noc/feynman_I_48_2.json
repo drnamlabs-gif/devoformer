@@ -1,0 +1,30 @@
+{
+ "name": "feynman_I_48_2",
+ "arm": "devo_noc",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 92,
+ "test": 0.0036808558343717703,
+ "train": 0.0029661228152045756,
+ "evals": 1862,
+ "expr": "(((x3 * (2 * x3)) + (x2)**2) * (x1 + x1))",
+ "tokens": [
+  "mul",
+  "add",
+  "mul",
+  "x3",
+  "mul",
+  "two",
+  "x3",
+  "sq",
+  "x2",
+  "add",
+  "x1",
+  "x1"
+ ],
+ "secs": 32.62607002258301,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": null
+ }
+}

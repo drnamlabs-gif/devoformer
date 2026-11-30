@@ -1,0 +1,31 @@
+{
+ "name": "feynman_I_34_1",
+ "test": 0.0,
+ "train": 0.0,
+ "evals": 92,
+ "expr": "(x3 / (1.0 - (x2 / x1)))",
+ "tokens": [
+  "div",
+  "x3",
+  "sub",
+  "c",
+  "div",
+  "x2",
+  "x1"
+ ],
+ "grammar": "off=[] lean=[]",
+ "secs": 107.46465301513672,
+ "log": [
+  {
+   "gen": 0,
+   "evals": 92,
+   "best": 0.0,
+   "tree": "(x3 / (c - (x2 / x1)))",
+   "grammar": "off=[] lean=[]"
+  }
+ ],
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "523077cd14092c35"
+ }
+}

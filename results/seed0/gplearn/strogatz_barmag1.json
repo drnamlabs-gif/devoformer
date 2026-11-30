@@ -1,0 +1,12 @@
+{
+ "name": "strogatz_barmag1",
+ "arm": "gplearn",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 121,
+ "test": 0.569381488167461,
+ "train": 0.6578208424853034,
+ "evals": 2000,
+ "expr": "-sin(sin(sin(sin(sin(sin(sin(sin(sin(x1 + 0.288)))))))))",
+ "secs": 0.8686778545379639
+}

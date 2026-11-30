@@ -1,0 +1,40 @@
+{
+ "name": "feynman_I_41_16",
+ "arm": "gdevo",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 86,
+ "test": 0.003285419162124173,
+ "train": 0.0019572260581432166,
+ "evals": 2067,
+ "expr": "((x2 / x5) / ((x5 / x4) / ((x1 / exp(((x3 / x4) / (exp(pi) / (x1 / x2))))))**2))",
+ "tokens": [
+  "div",
+  "div",
+  "x2",
+  "x5",
+  "div",
+  "div",
+  "x5",
+  "x4",
+  "sq",
+  "div",
+  "x1",
+  "exp",
+  "div",
+  "div",
+  "x3",
+  "x4",
+  "div",
+  "exp",
+  "pi",
+  "div",
+  "x1",
+  "x2"
+ ],
+ "secs": 933.7974972724915,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

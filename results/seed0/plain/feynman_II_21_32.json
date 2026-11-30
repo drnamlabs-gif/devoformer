@@ -1,0 +1,17 @@
+{
+ "name": "feynman_II_21_32",
+ "arm": "plain",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 25,
+ "test": 0.24111780820234324,
+ "train": 0.21504247618762015,
+ "evals": 2000,
+ "expr": "((sqrt(sq(sqrt(pi))) * (exp(2.0) + x4)) / ((x3 * x2) / x1))",
+ "tokens": "((sqrt(sq(sqrt(pi))) * (exp(2.0) + x4)) / ((x3 * x2) / x1))",
+ "secs": 0.29645228385925293,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

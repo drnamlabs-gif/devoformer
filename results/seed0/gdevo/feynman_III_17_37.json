@@ -1,0 +1,26 @@
+{
+ "name": "feynman_III_17_37",
+ "arm": "gdevo",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 7,
+ "test": 1.0979458361624047e-16,
+ "train": 1.0760328029137763e-16,
+ "evals": 93,
+ "expr": "(((cos(x3) * x2) * x1) + x1)",
+ "tokens": [
+  "add",
+  "mul",
+  "mul",
+  "cos",
+  "x3",
+  "x2",
+  "x1",
+  "x1"
+ ],
+ "secs": 84.01477575302124,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

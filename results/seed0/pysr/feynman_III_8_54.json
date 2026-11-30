@@ -1,0 +1,12 @@
+{
+ "name": "feynman_III_8_54",
+ "arm": "pysr",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 13,
+ "test": 1.0394052366723223,
+ "train": 0.9632487026433926,
+ "evals": 2000,
+ "expr": "sin(exp(cos(exp(cos(0.4735814447683098*x1)))))",
+ "secs": 0.08782601356506348
+}

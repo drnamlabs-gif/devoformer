@@ -1,0 +1,12 @@
+{
+ "name": "feynman_I_6_2",
+ "arm": "pysr",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 94,
+ "test": 0.5224025261564892,
+ "train": 0.5478113210924113,
+ "evals": 2000,
+ "expr": "sin(cos(sqrt(x2)/x1)/x1)**2",
+ "secs": 0.09474921226501465
+}

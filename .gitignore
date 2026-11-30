@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+runs/
+weights/former_base_seed42.pt

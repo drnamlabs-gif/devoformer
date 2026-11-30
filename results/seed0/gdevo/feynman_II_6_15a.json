@@ -1,0 +1,39 @@
+{
+ "name": "feynman_II_6_15a",
+ "arm": "gdevo",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 44,
+ "test": 0.012717272207524133,
+ "train": 0.007210527121975306,
+ "evals": 2069,
+ "expr": "(((x2 / x1) / (x3 / x6)) / (((x3)**2)**2 / (x5 / tanh((tanh((x5 / x4)) / 2)))))",
+ "tokens": [
+  "div",
+  "div",
+  "div",
+  "x2",
+  "x1",
+  "div",
+  "x3",
+  "x6",
+  "div",
+  "sq",
+  "sq",
+  "x3",
+  "div",
+  "x5",
+  "tanh",
+  "div",
+  "tanh",
+  "div",
+  "x5",
+  "x4",
+  "two"
+ ],
+ "secs": 1305.8261411190033,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

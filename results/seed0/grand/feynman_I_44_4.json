@@ -1,0 +1,28 @@
+{
+ "name": "feynman_I_44_4",
+ "arm": "grand",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 90,
+ "test": 0.0,
+ "train": 0.0,
+ "evals": 5,
+ "expr": "(((x1 * x2) * x3) * log((x5 / x4)))",
+ "tokens": [
+  "mul",
+  "mul",
+  "mul",
+  "x1",
+  "x2",
+  "x3",
+  "log",
+  "div",
+  "x5",
+  "x4"
+ ],
+ "secs": 1.9051401615142822,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

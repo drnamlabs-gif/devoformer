@@ -1,0 +1,28 @@
+{
+ "name": "feynman_II_3_24",
+ "arm": "devo_noc",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 41,
+ "test": 0.0,
+ "train": 0.0,
+ "evals": 100,
+ "expr": "(x1 / ((2 * ((x2 + x2))**2) * pi))",
+ "tokens": [
+  "div",
+  "x1",
+  "mul",
+  "mul",
+  "two",
+  "sq",
+  "add",
+  "x2",
+  "x2",
+  "pi"
+ ],
+ "secs": 1.129152774810791,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": null
+ }
+}

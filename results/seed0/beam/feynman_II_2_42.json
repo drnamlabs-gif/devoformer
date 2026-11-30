@@ -1,0 +1,27 @@
+{
+ "name": "feynman_II_2_42",
+ "arm": "beam",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 29,
+ "test": 8.525249238750911e-17,
+ "train": 4.1597722485413084e-17,
+ "evals": 436,
+ "expr": "(((x1 * (x3 - x2)) / x5) * x4)",
+ "tokens": [
+  "mul",
+  "div",
+  "mul",
+  "x1",
+  "sub",
+  "x3",
+  "x2",
+  "x5",
+  "x4"
+ ],
+ "secs": 1.7075459957122803,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

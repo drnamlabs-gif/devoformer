@@ -1,0 +1,27 @@
+{
+ "name": "feynman_I_39_22",
+ "arm": "devo",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 84,
+ "test": 1.320372708047437e-16,
+ "train": 1.555549267035569e-16,
+ "evals": 100,
+ "expr": "(((x4 * x1) * (x2 / x3)) * 2)",
+ "tokens": [
+  "mul",
+  "mul",
+  "mul",
+  "x4",
+  "x1",
+  "div",
+  "x2",
+  "x3",
+  "two"
+ ],
+ "secs": 2.8220088481903076,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

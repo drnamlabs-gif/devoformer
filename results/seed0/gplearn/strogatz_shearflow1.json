@@ -1,0 +1,12 @@
+{
+ "name": "strogatz_shearflow1",
+ "arm": "gplearn",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 129,
+ "test": 0.7733424840875567,
+ "train": 0.741115405598501,
+ "evals": 2000,
+ "expr": "log(0.804363102087608*sqrt(x2))",
+ "secs": 0.798893928527832
+}

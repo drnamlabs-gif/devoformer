@@ -1,0 +1,12 @@
+{
+ "name": "feynman_II_35_18",
+ "arm": "pysr",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 35,
+ "test": 0.9635091971034797,
+ "train": 0.8155246799823823,
+ "evals": 2000,
+ "expr": "sin(sin(exp(cos(x4))))",
+ "secs": 0.07208895683288574
+}

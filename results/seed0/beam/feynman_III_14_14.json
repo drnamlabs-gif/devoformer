@@ -1,0 +1,34 @@
+{
+ "name": "feynman_III_14_14",
+ "arm": "beam",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 3,
+ "test": 0.17323698434628984,
+ "train": 0.090303765652529,
+ "evals": 835,
+ "expr": "(exp(((x3 * x2) / x5)) * ((x1 / x4) / (x4 + (1 / x1))))",
+ "tokens": [
+  "mul",
+  "exp",
+  "div",
+  "mul",
+  "x3",
+  "x2",
+  "x5",
+  "div",
+  "div",
+  "x1",
+  "x4",
+  "add",
+  "x4",
+  "div",
+  "one",
+  "x1"
+ ],
+ "secs": 26.496948719024658,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

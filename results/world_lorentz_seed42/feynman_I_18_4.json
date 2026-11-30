@@ -1,0 +1,35 @@
+{
+ "name": "feynman_I_18_4",
+ "test": 0.0,
+ "train": 0.0,
+ "evals": 92,
+ "expr": "(((x3 * x1) + (x4 * x2)) / (x2 + x1))",
+ "tokens": [
+  "div",
+  "add",
+  "mul",
+  "x3",
+  "x1",
+  "mul",
+  "x4",
+  "x2",
+  "add",
+  "x2",
+  "x1"
+ ],
+ "grammar": "off=[] lean=['sub-1.0', 'cos-2.1']",
+ "secs": 162.29581809043884,
+ "log": [
+  {
+   "gen": 0,
+   "evals": 92,
+   "best": 0.0,
+   "tree": "(((x3 * x1) + (x4 * x2)) / (x2 + x1))",
+   "grammar": "off=[] lean=['sub-1.0', 'cos-2.1']"
+  }
+ ],
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "523077cd14092c35"
+ }
+}

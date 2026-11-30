@@ -1,0 +1,182 @@
+{
+ "name": "strogatz_shearflow1",
+ "test": 1.4306617934633363,
+ "train": 0.384951064297787,
+ "evals": 2069,
+ "expr": "(cos((-0.3974224689848784 / x1)) + cos((-0.7692379127798977 + cos((-4.015169264548481 + cos((0.48328822996118065 + cos((-0.1054461250496078 + x2)))))))))",
+ "tokens": [
+  "add",
+  "cos",
+  "div",
+  "c",
+  "x1",
+  "cos",
+  "add",
+  "c",
+  "cos",
+  "add",
+  "c",
+  "cos",
+  "add",
+  "c",
+  "cos",
+  "add",
+  "c",
+  "x2"
+ ],
+ "grammar": "off=['sub', 'mul', 'exp', 'tanh', 'sq', 'two'] lean=['div-0.7', 'sin-0.6', 'cos+1.2', 'log-0.6', 'one+1.1', 'pi+0.6', 'c+1.6']",
+ "secs": 3086.144029378891,
+ "log": [
+  {
+   "gen": 0,
+   "evals": 92,
+   "best": 0.6945931550420441,
+   "tree": "(cos(((x1 + x1) + x1)) / ((x1 + x1) / ((x1 / x1) / (x1 + c))))",
+   "grammar": "off=['mul'] lean=[]"
+  },
+  {
+   "gen": 1,
+   "evals": 190,
+   "best": 0.6910708098955193,
+   "tree": "(sin(((x1 + x1) + x1)) / ((x1 + x1) / sin(((x1 / x1) / ((x1 / x1) / sin((x1 + c)))))))",
+   "grammar": "off=[] lean=['mul-1.5', 'sin+1.7']"
+  },
+  {
+   "gen": 2,
+   "evals": 289,
+   "best": 0.6525481329718471,
+   "tree": "(cos((c / x1)) / ((x1 / c) / (c / x1)))",
+   "grammar": "off=['add', 'mul', 'sq'] lean=['asin-2.8', 'c+0.9']"
+  },
+  {
+   "gen": 3,
+   "evals": 387,
+   "best": 0.6070141639949957,
+   "tree": "sin((sin(((x1 / x1) / sin(x1))) / ((x1 + x1) / sin((sin((x1 + x1)) / ((x1 + x1) / sin((x1 / sin(c)))))))))",
+   "grammar": "off=[] lean=['mul-1.5', 'sin+2.2', 'exp-0.5']"
+  },
+  {
+   "gen": 4,
+   "evals": 486,
+   "best": 0.5725199256716512,
+   "tree": "((c + c) + cos((c + ((c + cos((c + ((c + c) + (c / x1))))))**2)))",
+   "grammar": "off=['sub', 'mul'] lean=['div-1.1', 'exp+1.2', 'tanh-3.4', 'one+1.1', 'c+1.6']"
+  },
+  {
+   "gen": 5,
+   "evals": 585,
+   "best": 0.5074175006815437,
+   "tree": "sin((sin((sin((x1 + x1)) / (x1 + x1))) / ((x1 + x1) / sin((sin((x1 + x1)) / (x1 + (x1 / (x1 / (x1 / (x1 / sin((x1 + c))))))))))))",
+   "grammar": "off=['mul', 'log'] lean=['sin+2.2', 'exp+1.8', 'tanh-1.2', 'two-1.3']"
+  },
+  {
+   "gen": 6,
+   "evals": 684,
+   "best": 0.49593213488307486,
+   "tree": "(cos((c / x1)) + cos((c + cos((c + (c + cos((c + x2))))))))",
+   "grammar": "off=['sub', 'mul'] lean=['div-1.1', 'cos+1.2', 'exp+1.2', 'tanh-3.4', 'one+1.1', 'c+1.6']"
+  },
+  {
+   "gen": 7,
+   "evals": 783,
+   "best": 0.49593213488307486,
+   "tree": "(cos((c / x1)) + cos((c + cos((c + (c + cos((c + x2))))))))",
+   "grammar": "off=['sub', 'mul'] lean=['div-1.1', 'cos+1.2', 'exp+1.2', 'tanh-3.4', 'one+1.1', 'c+1.6']"
+  },
+  {
+   "gen": 8,
+   "evals": 882,
+   "best": 0.4749767638484324,
+   "tree": "(cos((c + c)) + cos((c + cos((c + cos((c + cos((c + cos((c + (c / x1))))))))))))",
+   "grammar": "off=['sub', 'mul', 'exp', 'tanh'] lean=['div-1.1', 'sin-0.6', 'cos+1.2', 'asin-1.6', 'one+1.1', 'c+1.6']"
+  },
+  {
+   "gen": 9,
+   "evals": 981,
+   "best": 0.4002035450083015,
+   "tree": "(cos((c / x1)) + cos((c + cos((c + cos((c + (c + cos((c + x2))))))))))",
+   "grammar": "off=['sub', 'mul', 'exp', 'tanh', 'two'] lean=['div-1.1', 'sin-0.6', 'cos+1.2', 'asin-1.6', 'one+1.1', 'c+1.6']"
+  },
+  {
+   "gen": 10,
+   "evals": 1080,
+   "best": 0.4002035450083015,
+   "tree": "(cos((c / x1)) + cos((c + cos((c + cos((c + (c + cos((c + x2))))))))))",
+   "grammar": "off=['sub', 'mul', 'exp', 'tanh', 'two'] lean=['div-1.1', 'sin-0.6', 'cos+1.2', 'asin-1.6', 'one+1.1', 'c+1.6']"
+  },
+  {
+   "gen": 11,
+   "evals": 1179,
+   "best": 0.4002035450083015,
+   "tree": "(cos((c / x1)) + cos((c + cos((c + cos((c + (c + cos((c + x2))))))))))",
+   "grammar": "off=['sub', 'mul', 'exp', 'tanh', 'two'] lean=['div-1.1', 'sin-0.6', 'cos+1.2', 'asin-1.6', 'one+1.1', 'c+1.6']"
+  },
+  {
+   "gen": 12,
+   "evals": 1278,
+   "best": 0.4002035450083015,
+   "tree": "(cos((c / x1)) + cos((c + cos((c + cos((c + (c + cos((c + x2))))))))))",
+   "grammar": "off=['sub', 'mul', 'exp', 'tanh', 'two'] lean=['div-1.1', 'sin-0.6', 'cos+1.2', 'asin-1.6', 'one+1.1', 'c+1.6']"
+  },
+  {
+   "gen": 13,
+   "evals": 1377,
+   "best": 0.4002035450083015,
+   "tree": "(cos((c / x1)) + cos((c + cos((c + cos((c + (c + cos((c + x2))))))))))",
+   "grammar": "off=['sub', 'mul', 'exp', 'tanh', 'two'] lean=['div-1.1', 'sin-0.6', 'cos+1.2', 'asin-1.6', 'one+1.1', 'c+1.6']"
+  },
+  {
+   "gen": 14,
+   "evals": 1476,
+   "best": 0.384951064297787,
+   "tree": "(cos((c / x1)) + cos((c + cos((c + cos((c + cos((c + x2)))))))))",
+   "grammar": "off=['sub', 'mul', 'exp', 'tanh', 'sq', 'two'] lean=['div-0.7', 'sin-0.6', 'cos+1.2', 'log-0.6', 'one+1.1', 'pi+0.6', 'c+1.6']"
+  },
+  {
+   "gen": 15,
+   "evals": 1575,
+   "best": 0.384951064297787,
+   "tree": "(cos((c / x1)) + cos((c + cos((c + cos((c + cos((c + x2)))))))))",
+   "grammar": "off=['sub', 'mul', 'exp', 'tanh', 'sq', 'two'] lean=['div-0.7', 'sin-0.6', 'cos+1.2', 'log-0.6', 'one+1.1', 'pi+0.6', 'c+1.6']"
+  },
+  {
+   "gen": 16,
+   "evals": 1674,
+   "best": 0.384951064297787,
+   "tree": "(cos((c / x1)) + cos((c + cos((c + cos((c + cos((c + x2)))))))))",
+   "grammar": "off=['sub', 'mul', 'exp', 'tanh', 'sq', 'two'] lean=['div-0.7', 'sin-0.6', 'cos+1.2', 'log-0.6', 'one+1.1', 'pi+0.6', 'c+1.6']"
+  },
+  {
+   "gen": 17,
+   "evals": 1773,
+   "best": 0.384951064297787,
+   "tree": "(cos((c / x1)) + cos((c + cos((c + cos((c + cos((c + x2)))))))))",
+   "grammar": "off=['sub', 'mul', 'exp', 'tanh', 'sq', 'two'] lean=['div-0.7', 'sin-0.6', 'cos+1.2', 'log-0.6', 'one+1.1', 'pi+0.6', 'c+1.6']"
+  },
+  {
+   "gen": 18,
+   "evals": 1872,
+   "best": 0.384951064297787,
+   "tree": "(cos((c / x1)) + cos((c + cos((c + cos((c + cos((c + x2)))))))))",
+   "grammar": "off=['sub', 'mul', 'exp', 'tanh', 'sq', 'two'] lean=['div-0.7', 'sin-0.6', 'cos+1.2', 'log-0.6', 'one+1.1', 'pi+0.6', 'c+1.6']"
+  },
+  {
+   "gen": 19,
+   "evals": 1970,
+   "best": 0.384951064297787,
+   "tree": "(cos((c / x1)) + cos((c + cos((c + cos((c + cos((c + x2)))))))))",
+   "grammar": "off=['sub', 'mul', 'exp', 'tanh', 'sq', 'two'] lean=['div-0.7', 'sin-0.6', 'cos+1.2', 'log-0.6', 'one+1.1', 'pi+0.6', 'c+1.6']"
+  },
+  {
+   "gen": 20,
+   "evals": 2069,
+   "best": 0.384951064297787,
+   "tree": "(cos((c / x1)) + cos((c + cos((c + cos((c + cos((c + x2)))))))))",
+   "grammar": "off=['sub', 'mul', 'exp', 'tanh', 'sq', 'two'] lean=['div-0.7', 'sin-0.6', 'cos+1.2', 'log-0.6', 'one+1.1', 'pi+0.6', 'c+1.6']"
+  }
+ ],
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "523077cd14092c35"
+ }
+}

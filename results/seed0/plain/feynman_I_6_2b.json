@@ -1,0 +1,17 @@
+{
+ "name": "feynman_I_6_2b",
+ "arm": "plain",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 96,
+ "test": 0.5786218347008063,
+ "train": 0.6128561956244916,
+ "evals": 2000,
+ "expr": "(2.0 / (sqrt(x1) / (cos((1.0 + x3)) + x1)))",
+ "tokens": "(2.0 / (sqrt(x1) / (cos((1.0 + x3)) + x1)))",
+ "secs": 0.29587554931640625,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

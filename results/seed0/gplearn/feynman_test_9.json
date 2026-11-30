@@ -1,0 +1,12 @@
+{
+ "name": "feynman_test_9",
+ "arm": "gplearn",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 118,
+ "test": 1.0194261070139283,
+ "train": 1.0218913848464906,
+ "evals": 2000,
+ "expr": "1/log(Abs(sin(Abs(log(Abs(sin(sin(Abs(log(Abs(sin(Abs(log(Abs(log(1/Abs(log(Abs(sin(Abs(log(Abs(sin(sin(Abs(log(Abs(sin(Abs(log(Abs(log(Abs(log(Abs(sin(sin(Abs(log(Abs(sin(sin(Abs(log(Abs(sin(1/log(Abs(sin(x1**(1/8))))))))**(-1/8))))))**(-1/8))))))**(-1/4)))**(1/8)))**(-1/4)))))**(-1/8))))))**(-1/4)))))))**(-1/8)))**(-1/4)))))**(-1/8))))))**(-1/4))))",
+ "secs": 1.35190749168396
+}

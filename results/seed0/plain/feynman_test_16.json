@@ -1,0 +1,17 @@
+{
+ "name": "feynman_test_16",
+ "arm": "plain",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 106,
+ "test": 0.3507180145984351,
+ "train": 0.3075743893402947,
+ "evals": 2000,
+ "expr": "(x2 * (x1 + x4))",
+ "tokens": "(x2 * (x1 + x4))",
+ "secs": 0.334261417388916,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

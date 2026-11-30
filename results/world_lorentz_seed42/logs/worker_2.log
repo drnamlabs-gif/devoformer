@@ -1,0 +1,121 @@
+[worker 2/14] model: base C:\Users\namle\projects\ponyge_ge\out\nsr\nsr3_base_seed42.pt sha d55663791d00b23b | adapter C:\Users\namle\projects\ponyge_ge\out\nsr\archive_v5_lora\nsr5_w1_adapter.pt sha 523077cd14092c35
+   gen  0 evals   92 best 1.11e-16  (((((((((((((((c)**2)**2)**2)**2)**2)**2)**2)**2)**2)**2)**2 off=['sub'] lean=['sq+2.8']
+[worker 2] feynman_III_13_18      test 1.7e-16 evals   92 (104s)  (((((((((((((((1.0000000103133553)**2)**2)**2)**2)**2)**2)**2)**2)**2)**2)**2)**
+   gen  0 evals   92 best 1.21e-16  ((x1 / (x5 / x3)) / ((x4 / ((x2 / c))**2) / sqrt((1 - (((c / off=[] lean=['mul-0.7']
+[worker 2] feynman_II_11_20       test 1.9e-16 evals   92 (165s)  ((x1 / (x5 / x3)) / ((x4 / ((x2 / 1.0))**2) / sqrt((1 - (((1.0 / 1.0) / ((1.0 + 
+   gen  0 evals   92 best 0.00e+00  (((x1 * x2) * x3) / x4)                                      off=['add'] lean=[]
+[worker 2] feynman_II_34_11       test 0.0e+00 evals   92 (136s)  (((x1 * x2) * x3) / x4)
+   gen  0 evals   92 best 1.40e-02  ((((x2 * x6) / x1) * (x4 + x5)) / ((((x3 * (c - c)) - ((c -  off=[] lean=['sub+1.3']
+   gen  1 evals  190 best 1.40e-02  ((((x2 * x6) / x1) * (x4 + x5)) / ((((x3 * (c - c)) - ((c -  off=[] lean=['sub+1.3']
+   gen  2 evals  289 best 1.40e-02  ((((x2 * x6) / x1) * (x4 + x5)) / ((((x3 * (c - c)) - ((c -  off=[] lean=['sub+1.3']
+   gen  3 evals  387 best 1.19e-02  ((((x2 * x6) * (x4 + x5)) / ((x3)**2)**2) / ((x1 * x3) / ((c off=['exp'] lean=['sub+1.3', 'asin-1.6']
+   gen  4 evals  486 best 1.19e-02  ((((x2 * x6) * (x4 + x5)) / ((x3)**2)**2) / ((x1 * x3) / ((c off=['exp'] lean=['sub+1.3', 'asin-1.6']
+   gen  5 evals  585 best 1.19e-02  ((((x2 * x6) * (x4 + x5)) / ((x3)**2)**2) / ((x1 * x3) / ((c off=['exp'] lean=['sub+1.3', 'asin-1.6']
+   gen  6 evals  684 best 1.19e-02  ((((x2 * x6) * (x4 + x5)) / ((x3)**2)**2) / ((x1 * x3) / ((c off=['exp'] lean=['sub+1.3', 'asin-1.6']
+   gen  7 evals  783 best 1.19e-02  ((((x2 * x6) * (x4 + x5)) / ((x3)**2)**2) / ((x1 * x3) / ((c off=['exp'] lean=['sub+1.3', 'asin-1.6']
+   gen  8 evals  882 best 1.19e-02  ((((x2 * x6) * (x4 + x5)) / ((x3)**2)**2) / ((x1 * x3) / ((c off=['exp'] lean=['sub+1.3', 'asin-1.6']
+   gen  9 evals  981 best 1.19e-02  ((((x2 * x6) * (x4 + x5)) / ((x3)**2)**2) / ((x1 * x3) / ((c off=['exp'] lean=['sub+1.3', 'asin-1.6']
+   gen 10 evals 1080 best 1.19e-02  ((((x2 * x6) * (x4 + x5)) / ((x3)**2)**2) / ((x1 * x3) / ((c off=['exp'] lean=['sub+1.3', 'asin-1.6']
+   gen 11 evals 1179 best 1.19e-02  ((((x2 * x6) * (x4 + x5)) / ((x3)**2)**2) / ((x1 * x3) / ((c off=['exp'] lean=['sub+1.3', 'asin-1.6']
+   gen 12 evals 1278 best 1.19e-02  ((((x2 * x6) * (x4 + x5)) / ((x3)**2)**2) / ((x1 * x3) / ((c off=['exp'] lean=['sub+1.3', 'asin-1.6']
+   gen 13 evals 1377 best 1.19e-02  ((((x2 * x6) * (x4 + x5)) / ((x3)**2)**2) / ((x1 * x3) / ((c off=['exp'] lean=['sub+1.3', 'asin-1.6']
+   gen 14 evals 1476 best 1.19e-02  ((((x2 * x6) * (x4 + x5)) / ((x3)**2)**2) / ((x1 * x3) / ((c off=['exp'] lean=['sub+1.3', 'asin-1.6']
+   gen 15 evals 1574 best 1.19e-02  ((((x2 * x6) * (x4 + x5)) / ((x3)**2)**2) / ((x1 * x3) / ((c off=['exp'] lean=['sub+1.3', 'asin-1.6']
+   gen 16 evals 1673 best 1.19e-02  ((((x2 * x6) * (x4 + x5)) / ((x3)**2)**2) / ((x1 * x3) / ((c off=['exp'] lean=['sub+1.3', 'asin-1.6']
+   gen 17 evals 1771 best 1.19e-02  ((((x2 * x6) * (x4 + x5)) / ((x3)**2)**2) / ((x1 * x3) / ((c off=['exp'] lean=['sub+1.3', 'asin-1.6']
+   gen 18 evals 1870 best 1.15e-02  ((((x2 * x6) * (x4 + x5)) / x1) / (exp(((x3 * c) - (c / x3)) off=['sin', 'log', 'tanh', 'acos', 'sq', 'two'] lean=['sub+1.3', 'cos-
+   gen 19 evals 1968 best 8.32e-03  (((x2 / x1) / ((x3 / x4) / x6)) / (((x3)**2 / ((x5 / x4) + ( off=['sub', 'mul', 'cos', 'exp', 'asin'] lean=['tanh-1.5', 'acos+1.1',
+   gen 20 evals 2067 best 8.32e-03  (((x2 / x1) / ((x3 / x4) / x6)) / (((x3)**2 / ((x5 / x4) + ( off=['sub', 'mul', 'cos', 'exp', 'asin'] lean=['tanh-1.5', 'acos+1.1',
+[worker 2] feynman_II_6_15a       test 1.2e-02 evals 2067 (4423s)  (((x2 / x1) / ((x3 / x4) / x6)) / (((x3)**2 / ((x5 / x4) + ((6.806079825642795 /
+   gen  0 evals   92 best 0.00e+00  ((x2)**2 * x1)                                               off=[] lean=[]
+[worker 2] feynman_I_14_4         test 0.0e+00 evals   92 (107s)  ((x2)**2 * x1)
+   gen  0 evals   92 best 1.73e-01  ((sin((x2 * (x3 / 2))) * ((x1 / x2) + (x2 + (x1 + (pi / ((x2 off=[] lean=['sq+1.1']
+   gen  1 evals  191 best 1.73e-01  ((sin((x2 * (x3 / 2))) * ((x1 / x2) + (x2 + (x1 + (pi / ((x2 off=[] lean=['sq+1.1']
+   gen  2 evals  290 best 1.61e-01  ((sin((x2 * (x3 / 2))))**2 * ((x1 / x2) * ((x2 * x2) + ((c / off=['acos'] lean=['mul+1.3', 'cos-1.0']
+   gen  3 evals  388 best 1.61e-01  ((sin((x3 * (x2 / 2))))**2 * ((x1 / x2) * ((x2 * x2) + (c /  off=['acos'] lean=['sub-1.8', 'mul+1.3', 'cos-1.0', 'sqrt+1.5']
+   gen  4 evals  487 best 1.55e-01  ((sin(((x2 * x3) * c)))**2 * ((x1 / x2) * ((x2 * x2) + (c /  off=['tanh', 'acos'] lean=['mul+1.3', 'sq-0.7']
+   gen  5 evals  586 best 1.55e-01  ((sin(((x2 * x3) * c)))**2 * ((x1 / x2) * ((x2 * x2) + (c /  off=['tanh', 'acos'] lean=['mul+1.3', 'sq-0.7']
+   gen  6 evals  685 best 1.55e-01  ((sin((x2 * (x3 / (1 * c)))))**2 * ((x1 / x2) * ((x2 * x2) + off=['cos', 'acos', 'two'] lean=['mul+1.3', 'sqrt-5.0', 'exp-1.5', 'as
+   gen  7 evals  784 best 1.55e-01  ((sin((x3 * (x2 / c))))**2 * ((x1 / x2) * ((x2 * x2) + (c /  off=['tanh', 'acos', 'two'] lean=['sub-2.0', 'mul+1.3', 'cos+0.5', 'sq
+   gen  8 evals  883 best 1.51e-01  ((sin((x3 * (x2 / c))))**2 * ((x1 / x2) * ((x2 * x2) + (c /  off=['sqrt', 'tanh', 'acos'] lean=['sq-0.7', 'one+0.6', 'two-4.3']
+   gen  9 evals  982 best 1.51e-01  ((sin((x3 * (x2 / c))))**2 * ((x1 / x2) * ((x2 * x2) + (c /  off=['sqrt', 'tanh', 'acos'] lean=['sq-0.7', 'one+0.6', 'two-4.3']
+   gen 10 evals 1081 best 1.51e-01  ((sin((x3 * (x2 / c))))**2 * ((x1 / x2) * ((x2 * x2) + (c /  off=['sqrt', 'tanh', 'acos'] lean=['sq-0.7', 'one+0.6', 'two-4.3']
+   gen 11 evals 1180 best 1.51e-01  ((sin((x3 * (x2 / c))))**2 * ((x1 / x2) * ((x2 * x2) + (c /  off=['sqrt', 'tanh', 'acos'] lean=['sq-0.7', 'one+0.6', 'two-4.3']
+   gen 12 evals 1279 best 1.51e-01  ((sin((x3 * (x2 / c))))**2 * ((x1 / x2) * ((x2 * x2) + (c /  off=['sqrt', 'tanh', 'acos'] lean=['sq-0.7', 'one+0.6', 'two-4.3']
+   gen 13 evals 1378 best 1.51e-01  ((sin((x3 * (x2 / c))))**2 * ((x1 / x2) * ((x2 * x2) + (c /  off=['sqrt', 'tanh', 'acos'] lean=['sq-0.7', 'one+0.6', 'two-4.3']
+   gen 14 evals 1477 best 1.51e-01  ((sin((x3 * (x2 / c))))**2 * ((x1 / x2) * ((x2 * x2) + (c /  off=['sqrt', 'tanh', 'acos'] lean=['sq-0.7', 'one+0.6', 'two-4.3']
+   gen 15 evals 1576 best 9.68e-02  ((sin((x3 * (x2 / c))))**2 * ((x1 / x2) * ((c * c) * (exp(x2 off=['sqrt', 'tanh', 'acos'] lean=['add-2.4', 'asin+0.6', 'sq-0.7', 'o
+   gen 16 evals 1675 best 9.68e-02  ((sin((x3 * (x2 / c))))**2 * ((x1 / x2) * ((c * c) * (exp(x2 off=['sqrt', 'tanh', 'acos'] lean=['add-2.4', 'asin+0.6', 'sq-0.7', 'o
+   gen 17 evals 1773 best 9.68e-02  ((sin((x3 * (x2 / c))))**2 * ((x1 / x2) * ((c * c) * (exp(x2 off=['sqrt', 'tanh', 'acos'] lean=['add-2.4', 'asin+0.6', 'sq-0.7', 'o
+   gen 18 evals 1872 best 9.68e-02  ((sin((x3 * (x2 / c))))**2 * ((x1 / x2) * ((c * c) * (exp(x2 off=['sqrt', 'tanh', 'acos'] lean=['add-2.4', 'asin+0.6', 'sq-0.7', 'o
+   gen 19 evals 1970 best 9.68e-02  ((sin((x3 * (x2 / c))))**2 * ((x1 / x2) * ((c * c) * (exp(x2 off=['sqrt', 'tanh', 'acos'] lean=['add-2.4', 'asin+0.6', 'sq-0.7', 'o
+   gen 20 evals 2069 best 9.68e-02  ((sin((x3 * (x2 / c))))**2 * ((x1 / x2) * ((c * c) * (exp(x2 off=['sqrt', 'tanh', 'acos'] lean=['add-2.4', 'asin+0.6', 'sq-0.7', 'o
+[worker 2] feynman_I_30_3         test 1.7e-01 evals 2069 (4502s)  ((sin((x3 * (x2 / 1.9868458257899444))))**2 * ((x1 / x2) * ((-305.53407158065056
+   gen  0 evals   92 best 1.74e-02  (((x2 / ((x5 / x4) / x1)) / (x5 / x1)) / (((x3 / x2) / x4) + off=[] lean=['div+1.3', 'sq-1.6']
+   gen  1 evals  191 best 1.08e-02  (((x2 / ((x5 / x4) / x1)) / (x5 / x1)) / (((x3 / x2) / x4) + off=['two'] lean=['div+1.3', 'acos-1.1', 'sq-1.6']
+   gen  2 evals  290 best 1.08e-02  (((x2 / ((x5 / x4) / x1)) / (x5 / x1)) / (((x3 / x2) / x4) + off=['two'] lean=['div+1.3', 'acos-1.1', 'sq-1.6']
+   gen  3 evals  387 best 1.08e-02  (((x2 / ((x5 / x4) / x1)) / (x5 / x1)) / (((x3 / x2) / x4) + off=['two'] lean=['div+1.3', 'acos-1.1', 'sq-1.6']
+   gen  4 evals  486 best 1.08e-02  (((x2 / ((x5 / x4) / x1)) / (x5 / x1)) / (((x3 / x2) / x4) + off=['two'] lean=['div+1.3', 'acos-1.1', 'sq-1.6']
+   gen  5 evals  585 best 2.95e-03  ((((x1 / (x5 / x4)))**2 / (c / x2)) / (x4 + ((x3 / (x2 / c)) off=['sub', 'cos', 'sqrt', 'tanh', 'asin', 'acos', 'one', 'two'] lean=
+   gen  6 evals  684 best 2.95e-03  ((((x1 / (x5 / x4)))**2 / (c / x2)) / (x4 + ((x3 / (x2 / c)) off=['sub', 'cos', 'sqrt', 'tanh', 'asin', 'acos', 'one', 'two'] lean=
+   gen  7 evals  783 best 2.95e-03  (((x2 / ((x5 / x4) / x1)) / (x5 / x1)) / (((x3 / x2) / (x4 / off=['sub', 'sq'] lean=['div+1.3', 'sin+1.7', 'log+0.8', 'tanh-1.8']
+   gen  8 evals  882 best 2.95e-03  (((x2 / ((x5 / x4) / x1)) / (x5 / x1)) / (((x3 / x2) / (x4 / off=['sub', 'sq'] lean=['div+1.3', 'sin+1.7', 'log+0.8', 'tanh-1.8']
+   gen  9 evals  981 best 2.95e-03  (((x2 / ((x5 / x4) / x1)) / (x5 / x1)) / (((x3 / x2) / (x4 / off=['sub', 'sq'] lean=['div+1.3', 'sin+1.7', 'log+0.8', 'tanh-1.8']
+   gen 10 evals 1080 best 2.95e-03  (((x2 / ((x5 / x4) / x1)) / (x5 / x1)) / (((x3 / x2) / (x4 / off=['sub', 'sq'] lean=['div+1.3', 'sin+1.7', 'log+0.8', 'tanh-1.8']
+   gen 11 evals 1179 best 2.95e-03  (((x2 / ((x5 / x4) / x1)) / (x5 / x1)) / (((x3 / x2) / (x4 / off=['sub', 'sq'] lean=['div+1.3', 'sin+1.7', 'log+0.8', 'tanh-1.8']
+   gen 12 evals 1278 best 2.95e-03  (((x2 / ((x5 / x4) / x1)) / (x5 / x1)) / (((x3 / x2) / (x4 / off=['sub', 'sq'] lean=['div+1.3', 'sin+1.7', 'log+0.8', 'tanh-1.8']
+   gen 13 evals 1377 best 2.95e-03  (((x2 / ((x5 / x4) / x1)) / (x5 / x1)) / (((x3 / x2) / (x4 / off=['sub', 'sq'] lean=['div+1.3', 'sin+1.7', 'log+0.8', 'tanh-1.8']
+   gen 14 evals 1476 best 2.95e-03  (((x2 / ((x5 / x4) / x1)) / (x5 / x1)) / (((x3 / x2) / (x4 / off=['sub', 'sq'] lean=['div+1.3', 'sin+1.7', 'log+0.8', 'tanh-1.8']
+   gen 15 evals 1575 best 2.95e-03  (((x2 / ((x5 / x4) / x1)) / (x5 / x1)) / (((x3 / x2) / (x4 / off=['sub', 'sq'] lean=['div+1.3', 'sin+1.7', 'log+0.8', 'tanh-1.8']
+   gen 16 evals 1674 best 2.95e-03  (((x2 / ((x5 / x4) / x1)) / (x5 / x1)) / (((x3 / x2) / (x4 / off=['sub', 'sq'] lean=['div+1.3', 'sin+1.7', 'log+0.8', 'tanh-1.8']
+   gen 17 evals 1772 best 2.95e-03  (((x2 / ((x5 / x4) / x1)) / (x5 / x1)) / (((x3 / x2) / (x4 / off=['sub', 'sq'] lean=['div+1.3', 'sin+1.7', 'log+0.8', 'tanh-1.8']
+   gen 18 evals 1871 best 2.21e-03  (((x2 * x4) / (x5 / x1)) / ((x5 / x1) + ((x3 / x4) / (x2 * ( off=['sub', 'tanh', 'acos', 'sq', 'two', 'pi'] lean=['sin+1.7', 'log-0
+   gen 19 evals 1969 best 2.21e-03  (((x2 * x4) / (x5 / x1)) / ((x5 / x1) + ((x3 / x4) / (x2 * ( off=['sub', 'tanh', 'acos', 'sq', 'two', 'pi'] lean=['sin+1.7', 'log-0
+   gen 20 evals 2068 best 2.21e-03  (((x2 * x4) / (x5 / x1)) / ((x5 / x1) + ((x3 / x4) / (x2 * ( off=['sub', 'tanh', 'acos', 'sq', 'two', 'pi'] lean=['sin+1.7', 'log-0
+[worker 2] feynman_I_41_16        test 7.1e-03 evals 2068 (3536s)  (((x2 * x4) / (x5 / x1)) / ((x5 / x1) + ((x3 / x4) / (x2 * ((11.176210661296473 
+   gen  0 evals   92 best 3.11e-02  ((((x2 / x1) / x3) + x3) / ((x3 + c) + (((x1 / x3) / x1) / ( off=[] lean=['div+1.3', 'sq-1.6']
+   gen  1 evals  191 best 3.11e-02  ((x3 + (x2 / (x1 + x3))) / (((x3 + x2) + (x3 + x3)) + (((x3  off=[] lean=['add+1.1', 'acos+0.7']
+   gen  2 evals  290 best 3.11e-02  ((x3 + (x2 / (x1 + x3))) / (((x3 + x2) + (x3 + x3)) + (((x3  off=[] lean=['add+1.1', 'acos+0.7']
+   gen  3 evals  388 best 3.11e-02  ((x3 + (x2 / (x1 + x3))) / (((x3 + x2) + (x3 + x3)) + (((x3  off=[] lean=['add+1.1', 'acos+0.7']
+   gen  4 evals  487 best 2.94e-02  sin(sin(sin(sin(((x3 + (x2 / x1)) / (c + sin(sin(sin(sin((c  off=['cos', 'asin'] lean=['sin+2.3', 'sqrt-0.6', 'exp-1.5', 'one-0.6']
+   gen  5 evals  586 best 2.13e-02  sin(sin(sin(sin(((x3 + (x2 / x1)) / (c + (c + sin((x3 / c))) off=['cos', 'asin'] lean=['sin+2.3', 'sqrt-0.6', 'exp-1.5', 'one-0.6',
+   gen  6 evals  685 best 2.13e-02  sin(sin(sin(sin(((x3 + (x2 / x1)) / (c + (c + sin((x3 / c))) off=['cos', 'asin'] lean=['sin+2.3', 'sqrt-0.6', 'exp-1.5', 'one-0.6',
+   gen  7 evals  784 best 2.13e-02  sin(sin(sin(sin(((x3 + (x2 / x1)) / (c + (c + sin((x3 / c))) off=['cos', 'asin'] lean=['sin+2.3', 'sqrt-0.6', 'exp-1.5', 'one-0.6',
+   gen  8 evals  883 best 2.02e-02  sin(sin(sin(sin(((x3 + (x2 / x1)) / ((c + c) + sin(sin(sin(s off=['cos', 'asin', 'acos', 'one'] lean=['sin+2.3', 'sqrt-0.6']
+   gen  9 evals  982 best 2.02e-02  sin(sin(sin(sin(((x3 + (x2 / x1)) / ((c + c) + sin(sin(sin(s off=['cos', 'asin', 'acos', 'one'] lean=['sin+2.3', 'sqrt-0.6']
+   gen 10 evals 1081 best 1.95e-02  sin(sin(((x3 + (x2 / x1)) / ((c / c) + ((c / c) / ((c / c) / off=['asin'] lean=['sub-1.3', 'div+0.9', 'sin+2.3', 'cos-3.1', 'sqrt-0
+   gen 11 evals 1180 best 1.95e-02  sin(sin(sin(sin(((x3 + (x2 / x1)) / ((c * c) + (c * sin((c * off=['cos', 'sqrt', 'asin', 'pi'] lean=['sub-1.0', 'mul+0.8', 'sin+2.3
+   gen 12 evals 1279 best 1.93e-02  sin(sin(sin(sin(((x3 + (x2 / x1)) / (c * sin(sin(sin(sin(sin off=['cos', 'log', 'asin', 'acos', 'two', 'pi'] lean=['add-1.2', 'sin+
+   gen 13 evals 1378 best 1.84e-02  sin(sin(sin(((x3 + (x2 / x1)) / ((c + c) + sin(sin((c / sin( off=['mul', 'sqrt', 'exp', 'tanh', 'asin', 'two', 'pi'] lean=['sin+2.3
+   gen 14 evals 1477 best 1.84e-02  sin(sin(sin(((x3 + (x2 / x1)) / ((c + c) + sin(sin((c / sin( off=['mul', 'sqrt', 'exp', 'tanh', 'asin', 'two', 'pi'] lean=['sin+2.3
+   gen 15 evals 1576 best 1.84e-02  sin(sin(sin(((x3 + (x2 / x1)) / ((c + c) + sin(sin((c / sin( off=['mul', 'sqrt', 'exp', 'tanh', 'asin', 'two', 'pi'] lean=['sin+2.3
+   gen 16 evals 1675 best 1.84e-02  sin(sin(sin(((x3 + (x2 / x1)) / ((c + c) + sin(sin((c / sin( off=['mul', 'sqrt', 'exp', 'tanh', 'asin', 'two', 'pi'] lean=['sin+2.3
+   gen 17 evals 1773 best 1.84e-02  sin(sin(sin(((x3 + (x2 / x1)) / ((c + c) + sin(sin((c / sin( off=['mul', 'sqrt', 'exp', 'tanh', 'asin', 'two', 'pi'] lean=['sin+2.3
+   gen 18 evals 1872 best 1.76e-02  sin(sin(sin(((x3 + (x2 / x1)) / ((c + c) + sin(sin((c / sin( off=['mul', 'sqrt', 'exp', 'tanh', 'one', 'two', 'pi'] lean=['sin+2.3'
+   gen 19 evals 1970 best 1.76e-02  sin(sin(sin(((x3 + (x2 / x1)) / ((c + c) + sin(sin((c / sin( off=['mul', 'sqrt', 'exp', 'tanh', 'one', 'two', 'pi'] lean=['sin+2.3'
+   gen 20 evals 2069 best 1.76e-02  sin(sin(sin(((x3 + (x2 / x1)) / ((c + c) + sin(sin((c / sin( off=['mul', 'sqrt', 'exp', 'tanh', 'one', 'two', 'pi'] lean=['sin+2.3'
+[worker 2] feynman_test_10        test 3.1e-02 evals 2069 (2859s)  sin(sin(sin(((x3 + (x2 / x1)) / ((-1438.8531442246076 + 1441.2175003596162) + si
+   gen  0 evals   92 best 2.52e-16  (x1 * sqrt((x1 / ((x4 + x3) * x2))))                         off=[] lean=['div-2.2']
+[worker 2] feynman_test_5         test 3.1e-16 evals   92 (42s)  (x1 * sqrt((x1 / ((x4 + x3) * x2))))
+   gen  0 evals   92 best 2.44e-01  sin(((x1 - ((x2 / c))**2) / ((c + c) / (x2 / (c + (x2 + x1)) off=[] lean=['mul-0.7']
+   gen  1 evals  189 best 2.38e-01  sin(((x1 + c) / (pi + (pi / cos((x2 / (pi + c)))))))         off=[] lean=['add+1.1', 'acos+0.7', 'pi+1.6']
+   gen  2 evals  288 best 1.50e-01  sin(sin(sin(sin(sin(sin(sin(sin(sin(((x1 + c) / ((c + c) / c off=[] lean=['mul-1.5', 'sin+1.7']
+   gen  3 evals  386 best 1.50e-01  sin(sin(sin(sin(sin(sin(sin(sin(sin(((x1 + c) / ((c + c) / c off=[] lean=['mul-1.5', 'sin+1.7']
+   gen  4 evals  485 best 1.48e-01  sin(sin(sin(sin(sin(sin(sin(sin(sin(((x1 + c) / (c / cos(((x off=['mul'] lean=['sub-1.0', 'sin+1.7', 'sq+1.0']
+   gen  5 evals  584 best 1.48e-01  sin(sin(sin(sin(sin(sin(sin(sin(sin(((x1 + c) / (c / cos(((x off=['mul'] lean=['sub-1.0', 'sin+1.7', 'sq+1.0']
+   gen  6 evals  683 best 1.48e-01  sin(sin(sin(sin(sin(sin(sin(sin(sin(((x1 + c) / (c / cos(((x off=['mul'] lean=['sub-1.0', 'sin+1.7', 'sq+1.0']
+   gen  7 evals  782 best 6.76e-02  sin(sin(sin(sin(sin(sin(sin(sin(sin(((x1 + c) / ((c + c) / c off=[] lean=['mul-1.7', 'sin+1.7', 'tanh-1.2', 'two-2.6']
+   gen  8 evals  881 best 6.76e-02  sin(sin(sin(sin(sin(sin(sin(sin(sin(((x1 + c) / ((c + c) / c off=[] lean=['mul-1.7', 'sin+1.7', 'tanh-1.2', 'two-2.6']
+   gen  9 evals  980 best 6.76e-02  sin(sin(sin(sin(sin(sin(sin(sin(sin(((x1 + c) / ((c + c) / c off=[] lean=['mul-1.7', 'sin+1.7', 'tanh-1.2', 'two-2.6']
+   gen 10 evals 1079 best 6.76e-02  sin(sin(sin(sin(sin(sin(sin(sin(sin(((x1 + c) / ((c + c) / c off=[] lean=['mul-1.7', 'sin+1.7', 'tanh-1.2', 'two-2.6']
+   gen 11 evals 1178 best 6.76e-02  sin(sin(sin(sin(sin(sin(sin(sin(sin(((x1 + c) / ((c + c) / c off=[] lean=['mul-1.7', 'sin+1.7', 'tanh-1.2', 'two-2.6']
+   gen 12 evals 1277 best 6.76e-02  sin(sin(sin(sin(sin(sin(sin(sin(sin(((x1 + c) / ((c + c) / c off=[] lean=['mul-1.7', 'sin+1.7', 'tanh-1.2', 'two-2.6']
+   gen 13 evals 1376 best 6.76e-02  sin(sin(sin(sin(sin(sin(sin(sin(sin(((x1 + c) / ((c + c) / c off=[] lean=['mul-1.7', 'sin+1.7', 'tanh-1.2', 'two-2.6']
+   gen 14 evals 1475 best 6.76e-02  sin(sin(sin(sin(sin(sin(sin(sin(sin(((x1 + c) / ((c + c) / c off=[] lean=['mul-1.7', 'sin+1.7', 'tanh-1.2', 'two-2.6']
+   gen 15 evals 1574 best 6.76e-02  sin(sin(sin(sin(sin(sin(sin(sin(sin(((x1 + c) / ((c + c) / c off=[] lean=['mul-1.7', 'sin+1.7', 'tanh-1.2', 'two-2.6']
+   gen 16 evals 1673 best 6.76e-02  sin(sin(sin(sin(sin(sin(sin(sin(sin(((x1 + c) / ((c + c) / c off=[] lean=['mul-1.7', 'sin+1.7', 'tanh-1.2', 'two-2.6']
+   gen 17 evals 1771 best 6.76e-02  sin(sin(sin(sin(sin(sin(sin(sin(sin(((x1 + c) / ((c + c) / c off=[] lean=['mul-1.7', 'sin+1.7', 'tanh-1.2', 'two-2.6']
+   gen 18 evals 1870 best 6.76e-02  sin(sin(sin(sin(sin(sin(sin(sin(sin(((x1 + c) / ((c + c) / c off=[] lean=['mul-1.7', 'sin+1.7', 'tanh-1.2', 'two-2.6']
+   gen 19 evals 1968 best 6.76e-02  sin(sin(sin(sin(sin(sin(sin(sin(sin(((x1 + c) / ((c + c) / c off=[] lean=['mul-1.7', 'sin+1.7', 'tanh-1.2', 'two-2.6']
+   gen 20 evals 2067 best 6.76e-02  sin(sin(sin(sin(sin(sin(sin(sin(sin(((x1 + c) / ((c + c) / c off=[] lean=['mul-1.7', 'sin+1.7', 'tanh-1.2', 'two-2.6']
+[worker 2] strogatz_predprey2     test 5.6e-02 evals 2067 (2436s)  sin(sin(sin(sin(sin(sin(sin(sin(sin(((x1 + 2.418647114785011) / ((2.218710693471

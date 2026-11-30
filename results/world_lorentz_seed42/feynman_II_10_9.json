@@ -1,0 +1,31 @@
+{
+ "name": "feynman_II_10_9",
+ "test": 0.0,
+ "train": 0.0,
+ "evals": 92,
+ "expr": "((x1 / x2) / (1 + x3))",
+ "tokens": [
+  "div",
+  "div",
+  "x1",
+  "x2",
+  "add",
+  "one",
+  "x3"
+ ],
+ "grammar": "off=[] lean=[]",
+ "secs": 120.21056866645813,
+ "log": [
+  {
+   "gen": 0,
+   "evals": 92,
+   "best": 0.0,
+   "tree": "((x1 / x2) / (1 + x3))",
+   "grammar": "off=[] lean=[]"
+  }
+ ],
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "523077cd14092c35"
+ }
+}

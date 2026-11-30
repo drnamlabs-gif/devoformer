@@ -1,0 +1,12 @@
+{
+ "name": "feynman_test_20",
+ "arm": "pysr",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 111,
+ "test": 0.989981970200288,
+ "train": 0.8364858146905323,
+ "evals": 2000,
+ "expr": "0.7893204059182046*sqrt(exp(exp(sin(x1))/x5)/x5)",
+ "secs": 0.1285409927368164
+}

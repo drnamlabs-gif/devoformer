@@ -1,0 +1,17 @@
+{
+ "name": "feynman_I_34_27",
+ "arm": "plain",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 78,
+ "test": 2.3350147739393014e-16,
+ "train": 2.0973752024436905e-16,
+ "evals": 2000,
+ "expr": "((x1 * x2) - sqrt(2.0))",
+ "tokens": "((x1 * x2) - sqrt(2.0))",
+ "secs": 0.02864694595336914,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

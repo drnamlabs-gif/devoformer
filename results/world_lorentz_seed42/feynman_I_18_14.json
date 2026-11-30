@@ -1,0 +1,32 @@
+{
+ "name": "feynman_I_18_14",
+ "test": 0.0,
+ "train": 0.0,
+ "evals": 92,
+ "expr": "(sin(x4) * (x3 * (x2 * x1)))",
+ "tokens": [
+  "mul",
+  "sin",
+  "x4",
+  "mul",
+  "x3",
+  "mul",
+  "x2",
+  "x1"
+ ],
+ "grammar": "off=[] lean=[]",
+ "secs": 65.54974365234375,
+ "log": [
+  {
+   "gen": 0,
+   "evals": 92,
+   "best": 0.0,
+   "tree": "(sin(x4) * (x3 * (x2 * x1)))",
+   "grammar": "off=[] lean=[]"
+  }
+ ],
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "523077cd14092c35"
+ }
+}

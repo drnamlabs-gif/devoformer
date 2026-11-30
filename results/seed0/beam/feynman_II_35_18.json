@@ -1,0 +1,33 @@
+{
+ "name": "feynman_II_35_18",
+ "arm": "beam",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 35,
+ "test": 0.08736400328301691,
+ "train": 0.08376944260792879,
+ "evals": 449,
+ "expr": "(x1 / exp(((((x4 * x5) / (x3 * x2)))**2 / (1 + 2))))",
+ "tokens": [
+  "div",
+  "x1",
+  "exp",
+  "div",
+  "sq",
+  "div",
+  "mul",
+  "x4",
+  "x5",
+  "mul",
+  "x3",
+  "x2",
+  "add",
+  "one",
+  "two"
+ ],
+ "secs": 0.57098388671875,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

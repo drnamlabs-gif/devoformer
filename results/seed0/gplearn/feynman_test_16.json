@@ -1,0 +1,12 @@
+{
+ "name": "feynman_test_16",
+ "arm": "gplearn",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 106,
+ "test": 0.8206701302048134,
+ "train": 0.8394663775037078,
+ "evals": 2000,
+ "expr": "x6*(x1 + x4) + exp(x2)",
+ "secs": 0.8191375732421875
+}

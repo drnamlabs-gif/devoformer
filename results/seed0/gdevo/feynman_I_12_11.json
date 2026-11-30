@@ -1,0 +1,28 @@
+{
+ "name": "feynman_I_12_11",
+ "arm": "gdevo",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 51,
+ "test": 0.0,
+ "train": 0.0,
+ "evals": 92,
+ "expr": "((x2 + (sin(x5) * (x3 * x4))) * x1)",
+ "tokens": [
+  "mul",
+  "add",
+  "x2",
+  "mul",
+  "sin",
+  "x5",
+  "mul",
+  "x3",
+  "x4",
+  "x1"
+ ],
+ "secs": 32.06758236885071,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "name": "feynman_I_27_6",
+ "arm": "plain",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 69,
+ "test": 0.3268026016491193,
+ "train": 0.2917087529046419,
+ "evals": 2000,
+ "expr": "((x1 / (x3 * x3)) + (x1 * (x2 / x3)))",
+ "tokens": "((x1 / (x3 * x3)) + (x1 * (x2 / x3)))",
+ "secs": 0.2863130569458008,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

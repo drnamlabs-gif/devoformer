@@ -1,0 +1,17 @@
+{
+ "name": "strogatz_vdp2",
+ "arm": "plain",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 132,
+ "test": 6.975399416854574e-16,
+ "train": 1.1768968514509592e-15,
+ "evals": 2000,
+ "expr": "((x1 - (1.0 / 1.0)) - sqrt(1.0))",
+ "tokens": "((x1 - (1.0 / 1.0)) - sqrt(1.0))",
+ "secs": 0.024431705474853516,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

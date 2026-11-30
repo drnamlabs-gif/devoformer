@@ -1,0 +1,32 @@
+{
+ "name": "feynman_test_5",
+ "arm": "beam",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 114,
+ "test": 4.0027758866521743e-16,
+ "train": 3.544022612602236e-16,
+ "evals": 417,
+ "expr": "((x1 * x1) / sqrt(((x3 + x4) * (x2 * (x1 * pi)))))",
+ "tokens": [
+  "div",
+  "mul",
+  "x1",
+  "x1",
+  "sqrt",
+  "mul",
+  "add",
+  "x3",
+  "x4",
+  "mul",
+  "x2",
+  "mul",
+  "x1",
+  "pi"
+ ],
+ "secs": 1.0175659656524658,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

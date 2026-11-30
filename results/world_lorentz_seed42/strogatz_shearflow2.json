@@ -1,0 +1,196 @@
+{
+ "name": "strogatz_shearflow2",
+ "test": 0.5687730536023194,
+ "train": 0.2105727824210279,
+ "evals": 2068,
+ "expr": "((-1.9191319816820598 + 2.2729122300274187) - sin((6.341553257382805 - (2.1465408193955833 - sin((-4.305340812218888 - tanh((x1 - sin((sin(3.4801182069501055) - sin((sin(6.624525604062396) - (sin((1.6351795481820952 - x1)) - sin((x2 - 6.837027307677077)))))))))))))))",
+ "tokens": [
+  "sub",
+  "add",
+  "c",
+  "c",
+  "sin",
+  "sub",
+  "c",
+  "sub",
+  "c",
+  "sin",
+  "sub",
+  "c",
+  "tanh",
+  "sub",
+  "x1",
+  "sin",
+  "sub",
+  "sin",
+  "c",
+  "sin",
+  "sub",
+  "sin",
+  "c",
+  "sub",
+  "sin",
+  "sub",
+  "c",
+  "x1",
+  "sin",
+  "sub",
+  "x2",
+  "c"
+ ],
+ "grammar": "off=['mul', 'div', 'asin', 'sq', 'pi'] lean=['sin+1.7', 'sqrt-1.1', 'log-3.3', 'tanh+1.6', 'one-3.6', 'two-3.6', 'c+1.2']",
+ "secs": 4135.294401168823,
+ "log": [
+  {
+   "gen": 0,
+   "evals": 92,
+   "best": 0.6352607224169385,
+   "tree": "sin(sin(sin(sin(sin(sin(sin(sin(sin(sin(sin(sin(sin((sin(x1) * sin(sin(c))))))))))))))))",
+   "grammar": "off=['pi'] lean=['sin+3.2']"
+  },
+  {
+   "gen": 1,
+   "evals": 191,
+   "best": 0.4860517538110792,
+   "tree": "((c / c) / ((c / c) + ((x1 - ((c / c) / (c - x1))))**2))",
+   "grammar": "off=[] lean=['mul-1.4', 'pi+1.0', 'c+1.2']"
+  },
+  {
+   "gen": 2,
+   "evals": 290,
+   "best": 0.4671638245304458,
+   "tree": "((c / c) / ((c / c) + ((x1 - (c / ((c / c) / (c / (x1 - c))))))**2))",
+   "grammar": "off=['log'] lean=['mul-1.4', 'two+0.9', 'pi+1.0', 'c+1.2']"
+  },
+  {
+   "gen": 3,
+   "evals": 388,
+   "best": 0.46716382405286494,
+   "tree": "((c / c) / ((c / c) + ((x1 - ((c / c) / (x1 - c))))**2))",
+   "grammar": "off=['log'] lean=['mul-1.4', 'sin-1.2', 'two+0.9', 'pi-2.0', 'c+1.2']"
+  },
+  {
+   "gen": 4,
+   "evals": 487,
+   "best": 0.4164442583402427,
+   "tree": "((c + c) - sin((c - (c - sin((c - sin((c - sin(sin((x1 - (x1 - sin((x1 - sin((x1 - ((c - c) - (x1 - sin((c + x1))))))))))))))))))))",
+   "grammar": "off=['div', 'log', 'tanh', 'sq', 'pi'] lean=['mul-1.5', 'sin+1.7', 'c+1.2']"
+  },
+  {
+   "gen": 5,
+   "evals": 586,
+   "best": 0.4164442583402427,
+   "tree": "((c + c) - sin((c - (c - sin((c - sin((c - sin(sin((x1 - (x1 - sin((x1 - sin((x1 - ((c - c) - (x1 - sin((c + x1))))))))))))))))))))",
+   "grammar": "off=['div', 'log', 'tanh', 'sq', 'pi'] lean=['mul-1.5', 'sin+1.7', 'c+1.2']"
+  },
+  {
+   "gen": 6,
+   "evals": 685,
+   "best": 0.4153850163390237,
+   "tree": "sin(sin(sin(sin(sin((c + sin((c - (c - sin((c - (c + sin((x1 - sin((c - sin((c + sin((c + x2))))))))))))))))))))",
+   "grammar": "off=['div', 'cos', 'log', 'tanh', 'sq'] lean=['mul-1.5', 'sin+1.7', 'pi+1.0', 'c+1.2']"
+  },
+  {
+   "gen": 7,
+   "evals": 784,
+   "best": 0.4153850163390237,
+   "tree": "sin(sin(sin(sin(sin((c + sin((c - (c - sin((c - (c + sin((x1 - sin((c - sin((c + sin((c + x2))))))))))))))))))))",
+   "grammar": "off=['div', 'cos', 'log', 'tanh', 'sq'] lean=['mul-1.5', 'sin+1.7', 'pi+1.0', 'c+1.2']"
+  },
+  {
+   "gen": 8,
+   "evals": 883,
+   "best": 0.4003543769835794,
+   "tree": "((c + c) - sin((c - (c - sin((c - sin(sin((c - sin((c - (x1 - sin((sin(x1) - (x1 - sin(c))))))))))))))))",
+   "grammar": "off=['div', 'sqrt', 'tanh', 'asin', 'sq', 'pi'] lean=['mul-1.5', 'sin+1.7', 'c+1.2']"
+  },
+  {
+   "gen": 9,
+   "evals": 982,
+   "best": 0.4003543769835794,
+   "tree": "((c + c) - sin((c - (c - sin((c - sin(sin((c - sin((c - (x1 - sin((sin(x1) - (x1 - sin(c))))))))))))))))",
+   "grammar": "off=['div', 'sqrt', 'tanh', 'asin', 'sq', 'pi'] lean=['mul-1.5', 'sin+1.7', 'c+1.2']"
+  },
+  {
+   "gen": 10,
+   "evals": 1081,
+   "best": 0.4003543769835794,
+   "tree": "((c + c) - sin((c - (c - sin((c - sin(sin((c - sin((c - (x1 - sin((sin(x1) - (x1 - sin(c))))))))))))))))",
+   "grammar": "off=['div', 'sqrt', 'tanh', 'asin', 'sq', 'pi'] lean=['mul-1.5', 'sin+1.7', 'c+1.2']"
+  },
+  {
+   "gen": 11,
+   "evals": 1180,
+   "best": 0.30848947052139386,
+   "tree": "((c + c) - sin((c - (c - sin((c - sin(sin((c - sin((c - (x1 - sin((sin(x1) - sin((x1 - sin((c - sin((x1 - (c + x2)))))))))))))))))))))",
+   "grammar": "off=['div', 'cos', 'tanh', 'asin', 'sq', 'two', 'pi'] lean=['mul-1.5', 'sin+1.7', 'one-2.0', 'c+1.2']"
+  },
+  {
+   "gen": 12,
+   "evals": 1279,
+   "best": 0.30848947052139386,
+   "tree": "((c + c) - sin((c - (c - sin((c - sin(sin((c - sin((c - (x1 - sin((sin(x1) - sin((x1 - sin((c - sin((x1 - (c + x2)))))))))))))))))))))",
+   "grammar": "off=['div', 'cos', 'tanh', 'asin', 'sq', 'two', 'pi'] lean=['mul-1.5', 'sin+1.7', 'one-2.0', 'c+1.2']"
+  },
+  {
+   "gen": 13,
+   "evals": 1378,
+   "best": 0.30848947052139386,
+   "tree": "((c + c) - sin((c - (c - sin((c - sin(sin((c - sin((c - (x1 - sin((sin(x1) - sin((x1 - sin((c - sin((x1 - (c + x2)))))))))))))))))))))",
+   "grammar": "off=['div', 'cos', 'tanh', 'asin', 'sq', 'two', 'pi'] lean=['mul-1.5', 'sin+1.7', 'one-2.0', 'c+1.2']"
+  },
+  {
+   "gen": 14,
+   "evals": 1477,
+   "best": 0.30848947052139386,
+   "tree": "((c + c) - sin((c - (c - sin((c - sin(sin((c - sin((c - (x1 - sin((sin(x1) - sin((x1 - sin((c - sin((x1 - (c + x2)))))))))))))))))))))",
+   "grammar": "off=['div', 'cos', 'tanh', 'asin', 'sq', 'two', 'pi'] lean=['mul-1.5', 'sin+1.7', 'one-2.0', 'c+1.2']"
+  },
+  {
+   "gen": 15,
+   "evals": 1575,
+   "best": 0.30848947052139386,
+   "tree": "((c + c) - sin((c - (c - sin((c - sin(sin((c - sin((c - (x1 - sin((sin(x1) - sin((x1 - sin((c - sin((x1 - (c + x2)))))))))))))))))))))",
+   "grammar": "off=['div', 'cos', 'tanh', 'asin', 'sq', 'two', 'pi'] lean=['mul-1.5', 'sin+1.7', 'one-2.0', 'c+1.2']"
+  },
+  {
+   "gen": 16,
+   "evals": 1674,
+   "best": 0.30848947052139386,
+   "tree": "((c + c) - sin((c - (c - sin((c - sin(sin((c - sin((c - (x1 - sin((sin(x1) - sin((x1 - sin((c - sin((x1 - (c + x2)))))))))))))))))))))",
+   "grammar": "off=['div', 'cos', 'tanh', 'asin', 'sq', 'two', 'pi'] lean=['mul-1.5', 'sin+1.7', 'one-2.0', 'c+1.2']"
+  },
+  {
+   "gen": 17,
+   "evals": 1772,
+   "best": 0.30848947052139386,
+   "tree": "((c + c) - sin((c - (c - sin((c - sin(sin((c - sin((c - (x1 - sin((sin(x1) - sin((x1 - sin((c - sin((x1 - (c + x2)))))))))))))))))))))",
+   "grammar": "off=['div', 'cos', 'tanh', 'asin', 'sq', 'two', 'pi'] lean=['mul-1.5', 'sin+1.7', 'one-2.0', 'c+1.2']"
+  },
+  {
+   "gen": 18,
+   "evals": 1871,
+   "best": 0.30848947052139386,
+   "tree": "((c + c) - sin((c - (c - sin((c - sin(sin((c - sin((c - (x1 - sin((sin(x1) - sin((x1 - sin((c - sin((x1 - (c + x2)))))))))))))))))))))",
+   "grammar": "off=['div', 'cos', 'tanh', 'asin', 'sq', 'two', 'pi'] lean=['mul-1.5', 'sin+1.7', 'one-2.0', 'c+1.2']"
+  },
+  {
+   "gen": 19,
+   "evals": 1969,
+   "best": 0.30239769784259796,
+   "tree": "(sin(sin(sin(sin(sin(sin(sin((c - (c - sin((c - (c - (sin(c) * (c - (x1 - (c * sin((c * sin((c * (c - (c - x2)))))))))))))))))))))))**2",
+   "grammar": "off=['div', 'cos', 'log', 'acos', 'two', 'pi'] lean=['add-1.0', 'mul-0.6', 'sin+1.7', 'tanh-1.4', 'one-0.8', 'c+1.2']"
+  },
+  {
+   "gen": 20,
+   "evals": 2068,
+   "best": 0.2105727824210279,
+   "tree": "((c + c) - sin((c - (c - sin((c - tanh((x1 - sin((sin(c) - sin((sin(c) - (sin((c - x1)) - sin((x2 - c)))))))))))))))",
+   "grammar": "off=['mul', 'div', 'asin', 'sq', 'pi'] lean=['sin+1.7', 'sqrt-1.1', 'log-3.3', 'tanh+1.6', 'one-3.6', 'two-3.6', 'c+1.2']"
+  }
+ ],
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "523077cd14092c35"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "name": "strogatz_barmag1",
+ "arm": "plain",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 121,
+ "test": 0.3990391205185285,
+ "train": 0.2768810946461761,
+ "evals": 2000,
+ "expr": "(x1 + (cos(x2) * 1.0))",
+ "tokens": "(x1 + (cos(x2) * 1.0))",
+ "secs": 0.27896666526794434,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "name": "feynman_III_9_52",
+ "arm": "plain",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 14,
+ "test": 0.7303812122960192,
+ "train": 0.6242348151661734,
+ "evals": 2000,
+ "expr": "((cos((x6 - x5)) / cos(sin(cos(x5)))) + x2)",
+ "tokens": "((cos((x6 - x5)) / cos(sin(cos(x5)))) + x2)",
+ "secs": 0.2888314723968506,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

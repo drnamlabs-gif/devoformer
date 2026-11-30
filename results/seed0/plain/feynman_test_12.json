@@ -1,0 +1,17 @@
+{
+ "name": "feynman_test_12",
+ "arm": "plain",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 102,
+ "test": 0.5772936864015781,
+ "train": 0.5557332230275339,
+ "evals": 2000,
+ "expr": "exp((sqrt(pi) - (x2 + (pi / x1))))",
+ "tokens": "exp((sqrt(pi) - (x2 + (pi / x1))))",
+ "secs": 0.3149557113647461,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

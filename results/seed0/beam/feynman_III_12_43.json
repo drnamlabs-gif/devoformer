@@ -1,0 +1,23 @@
+{
+ "name": "feynman_III_12_43",
+ "arm": "beam",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 1,
+ "test": 0.0,
+ "train": 0.0,
+ "evals": 461,
+ "expr": "(x1 * (x2 / pi))",
+ "tokens": [
+  "mul",
+  "x1",
+  "div",
+  "x2",
+  "pi"
+ ],
+ "secs": 14.975782871246338,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

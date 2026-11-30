@@ -1,0 +1,12 @@
+{
+ "name": "feynman_I_34_27",
+ "arm": "pysr",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 78,
+ "test": 0.23223537127362892,
+ "train": 0.2272442655086832,
+ "evals": 2000,
+ "expr": "x2*log(sqrt(x1))",
+ "secs": 0.06429505348205566
+}

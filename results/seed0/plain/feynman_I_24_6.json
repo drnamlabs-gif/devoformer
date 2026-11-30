@@ -1,0 +1,17 @@
+{
+ "name": "feynman_I_24_6",
+ "arm": "plain",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 66,
+ "test": 0.42024643648872534,
+ "train": 0.34779522991924755,
+ "evals": 2000,
+ "expr": "((sq(x4) + exp(sqrt(x1))) * (x2 + (((x3 + x3) + sqrt(x1)) + x4)))",
+ "tokens": "((sq(x4) + exp(sqrt(x1))) * (x2 + (((x3 + x3) + sqrt(x1)) + x4)))",
+ "secs": 0.3048996925354004,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

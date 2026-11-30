@@ -1,0 +1,39 @@
+{
+ "name": "feynman_test_7",
+ "arm": "sample",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 116,
+ "test": 0.029081844124923532,
+ "train": 0.022076484427554336,
+ "evals": 2000,
+ "expr": "(sqrt((((x2 * x1) * 2) - (x4 / (x5 + ((x1 / (x3 * x1)) / x2))))) - (1)**2)",
+ "tokens": [
+  "sub",
+  "sqrt",
+  "sub",
+  "mul",
+  "mul",
+  "x2",
+  "x1",
+  "two",
+  "div",
+  "x4",
+  "add",
+  "x5",
+  "div",
+  "div",
+  "x1",
+  "mul",
+  "x3",
+  "x1",
+  "x2",
+  "sq",
+  "one"
+ ],
+ "secs": 27.77949571609497,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

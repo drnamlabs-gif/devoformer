@@ -1,0 +1,17 @@
+{
+ "name": "feynman_III_12_43",
+ "arm": "plain",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 1,
+ "test": 4.559431075520175e-16,
+ "train": 4.26372582828707e-16,
+ "evals": 2000,
+ "expr": "(x2 * x1)",
+ "tokens": "(x2 * x1)",
+ "secs": 0.028607606887817383,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

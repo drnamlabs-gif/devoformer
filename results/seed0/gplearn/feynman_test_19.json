@@ -1,0 +1,12 @@
+{
+ "name": "feynman_test_19",
+ "arm": "gplearn",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 109,
+ "test": 0.9923744837872613,
+ "train": 0.9681069662283833,
+ "evals": 2000,
+ "expr": "x4 + sin(log(Abs(x4 + sin(log(Abs(sin(sin(sin(log(x4)))))))))) + sin(log(Abs(sin(log(x4)))))",
+ "secs": 0.9287285804748535
+}

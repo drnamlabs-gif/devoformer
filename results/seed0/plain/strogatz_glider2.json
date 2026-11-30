@@ -1,0 +1,17 @@
+{
+ "name": "strogatz_glider2",
+ "arm": "plain",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 124,
+ "test": 0.36637169346829734,
+ "train": 0.33222951699538056,
+ "evals": 2000,
+ "expr": "sq((x1 / tanh(sq(tanh(x1)))))",
+ "tokens": "sq((x1 / tanh(sq(tanh(x1)))))",
+ "secs": 0.2321920394897461,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "name": "feynman_II_6_15b",
+ "test": 2.395541522286824e-16,
+ "train": 1.621573151617449e-16,
+ "evals": 92,
+ "expr": "((sin((x3 * 2)) * (x2 / x4)) / ((x1 * x4) * x4))",
+ "tokens": [
+  "div",
+  "mul",
+  "sin",
+  "mul",
+  "x3",
+  "two",
+  "div",
+  "x2",
+  "x4",
+  "mul",
+  "mul",
+  "x1",
+  "x4",
+  "x4"
+ ],
+ "grammar": "off=['pi'] lean=['sq-0.7']",
+ "secs": 164.45746779441833,
+ "log": [
+  {
+   "gen": 0,
+   "evals": 92,
+   "best": 1.621573151617449e-16,
+   "tree": "((sin((x3 * 2)) * (x2 / x4)) / ((x1 * x4) * x4))",
+   "grammar": "off=['pi'] lean=['sq-0.7']"
+  }
+ ],
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "523077cd14092c35"
+ }
+}

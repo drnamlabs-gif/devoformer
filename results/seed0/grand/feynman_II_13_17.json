@@ -1,0 +1,31 @@
+{
+ "name": "feynman_II_13_17",
+ "arm": "grand",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 20,
+ "test": 2.470018589933712e-16,
+ "train": 2.721872578007001e-16,
+ "evals": 1,
+ "expr": "((x3 / x4) / (x1 / (2 / (x2 / (1 / x2)))))",
+ "tokens": [
+  "div",
+  "div",
+  "x3",
+  "x4",
+  "div",
+  "x1",
+  "div",
+  "two",
+  "div",
+  "x2",
+  "div",
+  "one",
+  "x2"
+ ],
+ "secs": 0.7193384170532227,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

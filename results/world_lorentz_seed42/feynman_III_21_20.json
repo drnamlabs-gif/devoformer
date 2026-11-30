@@ -1,0 +1,39 @@
+{
+ "name": "feynman_III_21_20",
+ "test": 0.0,
+ "train": 0.0,
+ "evals": 92,
+ "expr": "(sqrt((1 - ((1.0 / 1.0))**2)) - (((x2 * x1) * x3) / x4))",
+ "tokens": [
+  "sub",
+  "sqrt",
+  "sub",
+  "one",
+  "sq",
+  "div",
+  "c",
+  "c",
+  "div",
+  "mul",
+  "mul",
+  "x2",
+  "x1",
+  "x3",
+  "x4"
+ ],
+ "grammar": "off=[] lean=['sub+1.5']",
+ "secs": 143.1720426082611,
+ "log": [
+  {
+   "gen": 0,
+   "evals": 92,
+   "best": 0.0,
+   "tree": "(sqrt((1 - ((c / c))**2)) - (((x2 * x1) * x3) / x4))",
+   "grammar": "off=[] lean=['sub+1.5']"
+  }
+ ],
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "523077cd14092c35"
+ }
+}

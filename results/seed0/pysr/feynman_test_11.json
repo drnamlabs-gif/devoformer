@@ -1,0 +1,12 @@
+{
+ "name": "feynman_test_11",
+ "arm": "pysr",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 101,
+ "test": 0.6950553334541927,
+ "train": 0.6811511290706429,
+ "evals": 2000,
+ "expr": "sqrt(exp(x1))/x3",
+ "secs": 0.09380125999450684
+}

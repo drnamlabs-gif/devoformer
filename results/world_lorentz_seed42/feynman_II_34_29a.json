@@ -1,0 +1,31 @@
+{
+ "name": "feynman_II_34_29a",
+ "test": 0.0,
+ "train": 0.0,
+ "evals": 92,
+ "expr": "((x2 * x1) / (x3 * pi))",
+ "tokens": [
+  "div",
+  "mul",
+  "x2",
+  "x1",
+  "mul",
+  "x3",
+  "pi"
+ ],
+ "grammar": "off=['c'] lean=[]",
+ "secs": 112.19463777542114,
+ "log": [
+  {
+   "gen": 0,
+   "evals": 92,
+   "best": 0.0,
+   "tree": "((x2 * x1) / (x3 * pi))",
+   "grammar": "off=['c'] lean=[]"
+  }
+ ],
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "523077cd14092c35"
+ }
+}

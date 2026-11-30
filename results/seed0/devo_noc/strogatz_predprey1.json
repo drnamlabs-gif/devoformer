@@ -1,0 +1,32 @@
+{
+ "name": "strogatz_predprey1",
+ "arm": "devo_noc",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 127,
+ "test": 0.3808941836879191,
+ "train": 0.15725048492364796,
+ "evals": 1831,
+ "expr": "(x1 * ((((pi / x2) - x2) + pi) + (2 * sin(x1))))",
+ "tokens": [
+  "mul",
+  "x1",
+  "add",
+  "add",
+  "sub",
+  "div",
+  "pi",
+  "x2",
+  "x2",
+  "pi",
+  "mul",
+  "two",
+  "sin",
+  "x1"
+ ],
+ "secs": 8.493932008743286,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": null
+ }
+}

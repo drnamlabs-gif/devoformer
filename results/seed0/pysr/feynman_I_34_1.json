@@ -1,0 +1,12 @@
+{
+ "name": "feynman_I_34_1",
+ "arm": "pysr",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 76,
+ "test": 0.34821986317601766,
+ "train": 0.26009112694954967,
+ "evals": 2000,
+ "expr": "x3 - sin(sqrt(x3**2)) + cos(sqrt(x1) - x2)**2 + cos(cos(x3 - cos(cos((-sqrt(x1) + x2)**2))**4))",
+ "secs": 0.16158175468444824
+}

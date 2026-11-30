@@ -1,0 +1,26 @@
+{
+ "name": "feynman_III_15_12",
+ "arm": "gdevo",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 4,
+ "test": 0.0,
+ "train": 0.0,
+ "evals": 96,
+ "expr": "(x1 * (1 - cos((x3 * x2))))",
+ "tokens": [
+  "mul",
+  "x1",
+  "sub",
+  "one",
+  "cos",
+  "mul",
+  "x3",
+  "x2"
+ ],
+ "secs": 127.80548763275146,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

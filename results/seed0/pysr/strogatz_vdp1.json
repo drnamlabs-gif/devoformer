@@ -1,0 +1,12 @@
+{
+ "name": "strogatz_vdp1",
+ "arm": "pysr",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 131,
+ "test": 2.5196117891199674,
+ "train": 0.6137874221677105,
+ "evals": 2000,
+ "expr": "(x2 + sin(cos(x1)))**8",
+ "secs": 0.09652400016784668
+}

@@ -1,0 +1,43 @@
+{
+ "name": "feynman_test_17",
+ "arm": "devo_noc",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 107,
+ "test": 0.0015142070769826074,
+ "train": 0.0021151495651766192,
+ "evals": 1851,
+ "expr": "((((x3 + ((((x5 * x5) * x1) * x2) * ((x5 * x6) + x4))) + x4) / (pi / (x2 * pi))) / x4)",
+ "tokens": [
+  "div",
+  "div",
+  "add",
+  "add",
+  "x3",
+  "mul",
+  "mul",
+  "mul",
+  "mul",
+  "x5",
+  "x5",
+  "x1",
+  "x2",
+  "add",
+  "mul",
+  "x5",
+  "x6",
+  "x4",
+  "x4",
+  "div",
+  "pi",
+  "mul",
+  "x2",
+  "pi",
+  "x4"
+ ],
+ "secs": 34.27264904975891,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": null
+ }
+}

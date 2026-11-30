@@ -1,0 +1,12 @@
+{
+ "name": "feynman_II_34_29b",
+ "arm": "gplearn",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 33,
+ "test": 0.7314478622335056,
+ "train": 0.7003418826599687,
+ "evals": 2000,
+ "expr": "(sqrt(x1) - cos(x2))*((x1 + (2*x1 + exp(x5))*exp(cos(x2)))*exp(cos(x2)) + exp(x4) + (5*x1 + exp(x5) + (3*x1 + exp(x5))/x2)/x2)",
+ "secs": 0.9565012454986572
+}

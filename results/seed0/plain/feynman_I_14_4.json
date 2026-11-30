@@ -1,0 +1,17 @@
+{
+ "name": "feynman_I_14_4",
+ "arm": "plain",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 58,
+ "test": 3.2706660834610196e-16,
+ "train": 3.2220499923224845e-16,
+ "evals": 2000,
+ "expr": "(x2 * ((x2 * (x1 + x1)) * tanh((1.0 - exp(1.0)))))",
+ "tokens": "(x2 * ((x2 * (x1 + x1)) * tanh((1.0 - exp(1.0)))))",
+ "secs": 0.21340107917785645,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

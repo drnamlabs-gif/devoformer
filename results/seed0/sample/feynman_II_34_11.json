@@ -1,0 +1,29 @@
+{
+ "name": "feynman_II_34_11",
+ "arm": "sample",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 30,
+ "test": 0.0,
+ "train": 0.0,
+ "evals": 2000,
+ "expr": "(((x3 * ((x1 * x2) / 1)) / x4) * 2)",
+ "tokens": [
+  "mul",
+  "div",
+  "mul",
+  "x3",
+  "div",
+  "mul",
+  "x1",
+  "x2",
+  "one",
+  "x4",
+  "two"
+ ],
+ "secs": 50.66219115257263,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

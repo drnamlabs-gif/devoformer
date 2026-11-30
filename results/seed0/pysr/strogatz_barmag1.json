@@ -1,0 +1,12 @@
+{
+ "name": "strogatz_barmag1",
+ "arm": "pysr",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 121,
+ "test": 0.44861155004332776,
+ "train": 0.4919327069859063,
+ "evals": 2000,
+ "expr": "sin(0.7855484974425107)*cos(cos(x1))**4",
+ "secs": 0.12977361679077148
+}

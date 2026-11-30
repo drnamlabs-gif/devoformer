@@ -1,0 +1,40 @@
+{
+ "name": "feynman_I_40_1",
+ "arm": "sample",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 85,
+ "test": 2.269913663676726e-16,
+ "train": 1.9338664316773307e-16,
+ "evals": 2000,
+ "expr": "(((1 * 1) * (x1 / pi)) / exp((x2 * (((x3 / (x4 * (x6 / pi))) / pi) * x5))))",
+ "tokens": [
+  "div",
+  "mul",
+  "mul",
+  "one",
+  "one",
+  "div",
+  "x1",
+  "pi",
+  "exp",
+  "mul",
+  "x2",
+  "mul",
+  "div",
+  "div",
+  "x3",
+  "mul",
+  "x4",
+  "div",
+  "x6",
+  "pi",
+  "pi",
+  "x5"
+ ],
+ "secs": 36.71629595756531,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

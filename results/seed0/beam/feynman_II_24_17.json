@@ -1,0 +1,29 @@
+{
+ "name": "feynman_II_24_17",
+ "arm": "beam",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 26,
+ "test": 0.025720386344106522,
+ "train": 0.02066928107984514,
+ "evals": 577,
+ "expr": "((x1 / x2) - ((pi / x3) * (x2 / x1)))",
+ "tokens": [
+  "sub",
+  "div",
+  "x1",
+  "x2",
+  "mul",
+  "div",
+  "pi",
+  "x3",
+  "div",
+  "x2",
+  "x1"
+ ],
+ "secs": 16.808289051055908,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

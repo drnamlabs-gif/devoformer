@@ -1,0 +1,17 @@
+{
+ "name": "feynman_I_44_4",
+ "arm": "plain",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 90,
+ "test": 0.44857910537393136,
+ "train": 0.39471808090778493,
+ "evals": 2000,
+ "expr": "((x4 - x5) * sq((x2 + x3)))",
+ "tokens": "((x4 - x5) * sq((x2 + x3)))",
+ "secs": 0.33191847801208496,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

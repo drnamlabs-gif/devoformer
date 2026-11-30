@@ -1,0 +1,33 @@
+{
+ "name": "feynman_III_21_20",
+ "arm": "sample",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 9,
+ "test": 0.0,
+ "train": 0.0,
+ "evals": 2000,
+ "expr": "(((x1 * x2) * (x3 / (1.0 / 1.0))) / (1.0 * (x4 * 1.0)))",
+ "tokens": [
+  "div",
+  "mul",
+  "mul",
+  "x1",
+  "x2",
+  "div",
+  "x3",
+  "div",
+  "c",
+  "c",
+  "mul",
+  "c",
+  "mul",
+  "x4",
+  "c"
+ ],
+ "secs": 71.30758333206177,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

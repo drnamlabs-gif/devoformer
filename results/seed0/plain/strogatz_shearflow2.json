@@ -1,0 +1,17 @@
+{
+ "name": "strogatz_shearflow2",
+ "arm": "plain",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 130,
+ "test": 19.69789516593565,
+ "train": 0.47386503483450093,
+ "evals": 2000,
+ "expr": "(2.0 - (1.0 / (x1 * sin(x2))))",
+ "tokens": "(2.0 - (1.0 / (x1 * sin(x2))))",
+ "secs": 0.3075580596923828,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

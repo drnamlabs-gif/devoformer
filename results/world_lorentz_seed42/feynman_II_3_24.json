@@ -1,0 +1,44 @@
+{
+ "name": "feynman_II_3_24",
+ "test": 1.721942021883558e-16,
+ "train": 8.368064980316288e-17,
+ "evals": 92,
+ "expr": "((x1 / x2) / (sin(sin(sin(sin(sin(sin(sin(sin(sin(sin(sin(sin(sin(1.0000000317388273))))))))))))) * x2))",
+ "tokens": [
+  "div",
+  "div",
+  "x1",
+  "x2",
+  "mul",
+  "sin",
+  "sin",
+  "sin",
+  "sin",
+  "sin",
+  "sin",
+  "sin",
+  "sin",
+  "sin",
+  "sin",
+  "sin",
+  "sin",
+  "sin",
+  "c",
+  "x2"
+ ],
+ "grammar": "off=['pi'] lean=['sin+3.2']",
+ "secs": 106.91492486000061,
+ "log": [
+  {
+   "gen": 0,
+   "evals": 92,
+   "best": 8.368064980316288e-17,
+   "tree": "((x1 / x2) / (sin(sin(sin(sin(sin(sin(sin(sin(sin(sin(sin(sin(sin(c))))))))))))) * x2))",
+   "grammar": "off=['pi'] lean=['sin+3.2']"
+  }
+ ],
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "523077cd14092c35"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "name": "feynman_II_6_15b",
+ "arm": "beam",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 45,
+ "test": 2.7762386257125826e-16,
+ "train": 1.392187063485505e-16,
+ "evals": 668,
+ "expr": "((sin((2 * x3)) * x2) / ((x1 * x4) * (x4)**2))",
+ "tokens": [
+  "div",
+  "mul",
+  "sin",
+  "mul",
+  "two",
+  "x3",
+  "x2",
+  "mul",
+  "mul",
+  "x1",
+  "x4",
+  "sq",
+  "x4"
+ ],
+ "secs": 1.2696328163146973,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

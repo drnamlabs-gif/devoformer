@@ -1,0 +1,12 @@
+{
+ "name": "strogatz_vdp2",
+ "arm": "gplearn",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 132,
+ "test": 0.3524067433378106,
+ "train": 0.3498656639158306,
+ "evals": 2000,
+ "expr": "-0.13*x1",
+ "secs": 0.8103504180908203
+}

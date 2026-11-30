@@ -1,0 +1,12 @@
+{
+ "name": "feynman_II_36_38",
+ "arm": "gplearn",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 37,
+ "test": 0.818051972560597,
+ "train": 0.7139161021454613,
+ "evals": 2000,
+ "expr": "x1**(1/4)*x2*sqrt(Abs(log(x1)))/sqrt(x3)",
+ "secs": 0.8154997825622559
+}

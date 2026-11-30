@@ -1,0 +1,33 @@
+{
+ "name": "feynman_II_2_42",
+ "test": 9.002636737056241e-17,
+ "train": 5.3422656839882757e-17,
+ "evals": 92,
+ "expr": "((x4 / x5) * (x1 * (x3 - x2)))",
+ "tokens": [
+  "mul",
+  "div",
+  "x4",
+  "x5",
+  "mul",
+  "x1",
+  "sub",
+  "x3",
+  "x2"
+ ],
+ "grammar": "off=[] lean=['sub-1.0', 'cos-2.1']",
+ "secs": 189.48583960533142,
+ "log": [
+  {
+   "gen": 0,
+   "evals": 92,
+   "best": 5.3422656839882757e-17,
+   "tree": "((x4 / x5) * (x1 * (x3 - x2)))",
+   "grammar": "off=[] lean=['sub-1.0', 'cos-2.1']"
+  }
+ ],
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "523077cd14092c35"
+ }
+}

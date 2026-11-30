@@ -1,0 +1,17 @@
+{
+ "name": "feynman_I_15_3x",
+ "arm": "plain",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 61,
+ "test": 0.16145613752265411,
+ "train": 0.15020329260706838,
+ "evals": 2000,
+ "expr": "((sqrt(((pi / x4) + sq((x1 - x4)))) - x2) + 2.0)",
+ "tokens": "((sqrt(((pi / x4) + sq((x1 - x4)))) - x2) + 2.0)",
+ "secs": 0.28803205490112305,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

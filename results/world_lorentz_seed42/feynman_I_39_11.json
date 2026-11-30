@@ -1,0 +1,37 @@
+{
+ "name": "feynman_I_39_11",
+ "test": 0.0,
+ "train": 0.0,
+ "evals": 92,
+ "expr": "((1.0 * x3) * (x2 * (1.0 * (1.0 / (x1 - 1)))))",
+ "tokens": [
+  "mul",
+  "mul",
+  "c",
+  "x3",
+  "mul",
+  "x2",
+  "mul",
+  "c",
+  "div",
+  "c",
+  "sub",
+  "x1",
+  "one"
+ ],
+ "grammar": "off=[] lean=['div-2.2']",
+ "secs": 105.05274081230164,
+ "log": [
+  {
+   "gen": 0,
+   "evals": 92,
+   "best": 0.0,
+   "tree": "((c * x3) * (x2 * (c * (c / (x1 - 1)))))",
+   "grammar": "off=[] lean=['div-2.2']"
+  }
+ ],
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "523077cd14092c35"
+ }
+}

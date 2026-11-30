@@ -1,0 +1,33 @@
+{
+ "name": "feynman_I_10_7",
+ "arm": "devo_noc",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 48,
+ "test": 0.011359422001273305,
+ "train": 0.0035618969415208645,
+ "evals": 1850,
+ "expr": "(x1 + ((((x2 * x1) / x3) * x2) / ((x3 + x3) - 1)))",
+ "tokens": [
+  "add",
+  "x1",
+  "div",
+  "mul",
+  "div",
+  "mul",
+  "x2",
+  "x1",
+  "x3",
+  "x2",
+  "sub",
+  "add",
+  "x3",
+  "x3",
+  "one"
+ ],
+ "secs": 14.339047193527222,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": null
+ }
+}

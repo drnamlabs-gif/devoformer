@@ -1,0 +1,12 @@
+{
+ "name": "feynman_I_26_2",
+ "arm": "gplearn",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 68,
+ "test": 0.5625790571850845,
+ "train": 0.5738297720621426,
+ "evals": 2000,
+ "expr": "sin(sin(sin(sin(sin(sin(sin(sin(sin(sin(sin(x2)))))))))))",
+ "secs": 0.8372735977172852
+}

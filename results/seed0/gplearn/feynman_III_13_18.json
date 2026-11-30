@@ -1,0 +1,12 @@
+{
+ "name": "feynman_III_13_18",
+ "arm": "gplearn",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 2,
+ "test": 0.8334178049620792,
+ "train": 0.5951867000513003,
+ "evals": 2000,
+ "expr": "-(-0.952*x2**2 - x3 + sin(x2*x3 - sin(x2*x3**2 - sin(exp(sqrt(Abs(x2*x3 - sin(x4/x3))))))) + sin(sin(x2*x3**2 - sin(exp(sqrt(Abs(0.952*x2**2 + sin(x4/x3) - sin(sin(x2*x3**2 - sin(exp(sqrt(Abs(x2*x3 - sin(x4/x3))))))))))))))*exp(sqrt(Abs(x2*x3 - sin(exp(sqrt(Abs(x2*x3 - sin(x4/x3))))))))",
+ "secs": 2.898331642150879
+}

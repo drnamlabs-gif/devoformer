@@ -1,0 +1,12 @@
+{
+ "name": "strogatz_bacres2",
+ "arm": "gplearn",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 120,
+ "test": 0.7437659600429987,
+ "train": 0.6983432533707904,
+ "evals": 2000,
+ "expr": "log(Abs(4*x2 - log(sqrt(x2)) + log(x2))) + 0.761611551762062",
+ "secs": 1.1257436275482178
+}

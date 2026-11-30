@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code, these weights or these results, please cite the technical report and this repository."
+title: "DevoFormer: a grammar as the genome, a pretrained transformer as development"
+type: software
+authors:
+  - family-names: Le
+    given-names: "Nam H."
+    affiliation: "Department of Computer Science, University of Vermont"
+    orcid: "https://orcid.org/0000-0002-6862-9257"
+repository-code: "https://github.com/drnamlabs-gif/devoformer"
+url: "https://drnamlabs.com/papers/devoformer.pdf"
+date-released: "2026-11-29"
+keywords:
+  - symbolic regression
+  - genetic programming
+  - grammar
+  - transformer
+  - development
+preferred-citation:
+  type: report
+  title: "DevoFormer: a grammar as the genome, a pretrained transformer as development"
+  authors:
+    - family-names: Le
+      given-names: "Nam H."
+      affiliation: "Department of Computer Science, University of Vermont"
+      orcid: "https://orcid.org/0000-0002-6862-9257"
+  year: 2026
+  month: 12
+  institution:
+    name: "drnamlabs.com"
+  url: "https://drnamlabs.com/papers/devoformer.pdf"
+  notes: "Technical report. Code: https://github.com/drnamlabs-gif/devoformer"

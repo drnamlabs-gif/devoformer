@@ -1,0 +1,28 @@
+{
+ "name": "feynman_II_6_11",
+ "arm": "gdevo",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 43,
+ "test": 1.9916597058044472e-16,
+ "train": 1.1948543823015462e-16,
+ "evals": 96,
+ "expr": "(cos(x3) / (x4 / ((x2 / x4) / x1)))",
+ "tokens": [
+  "div",
+  "cos",
+  "x3",
+  "div",
+  "x4",
+  "div",
+  "div",
+  "x2",
+  "x4",
+  "x1"
+ ],
+ "secs": 39.432478189468384,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

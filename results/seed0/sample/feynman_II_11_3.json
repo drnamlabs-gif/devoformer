@@ -1,0 +1,41 @@
+{
+ "name": "feynman_II_11_3",
+ "arm": "sample",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 19,
+ "test": 0.053736897085439064,
+ "train": 0.03464053884342739,
+ "evals": 2000,
+ "expr": "(((x1 * (x2 / x3)) / (((1 * pi))**2 * (x4)**2)) / sqrt(((x4 + (2 * (pi - x5))))**2))",
+ "tokens": [
+  "div",
+  "div",
+  "mul",
+  "x1",
+  "div",
+  "x2",
+  "x3",
+  "mul",
+  "sq",
+  "mul",
+  "one",
+  "pi",
+  "sq",
+  "x4",
+  "sqrt",
+  "sq",
+  "add",
+  "x4",
+  "mul",
+  "two",
+  "sub",
+  "pi",
+  "x5"
+ ],
+ "secs": 45.4940824508667,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

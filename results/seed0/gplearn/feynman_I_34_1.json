@@ -1,0 +1,12 @@
+{
+ "name": "feynman_I_34_1",
+ "arm": "gplearn",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 76,
+ "test": 0.4308971818870672,
+ "train": 0.3369800197176989,
+ "evals": 2000,
+ "expr": "x2 + x3 - cos((x2 + x3 - cos(2*x2/(x2 + x3)) - cos(cos(x2)))/(2*x2))",
+ "secs": 0.7877929210662842
+}

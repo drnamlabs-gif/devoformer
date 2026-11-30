@@ -1,0 +1,12 @@
+{
+ "name": "feynman_II_15_5",
+ "arm": "gplearn",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 24,
+ "test": 0.9401127972864183,
+ "train": 0.8270628436804691,
+ "evals": 2000,
+ "expr": "sqrt(x1)*sqrt(x2)*sqrt(x3)*sqrt(Abs(sqrt(x2) - 1/x1)) - x1/(x3 - 1/x1)**2",
+ "secs": 0.8467178344726562
+}

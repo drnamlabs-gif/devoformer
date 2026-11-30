@@ -1,0 +1,37 @@
+{
+ "name": "feynman_III_21_20",
+ "arm": "devo_noc",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 9,
+ "test": 1.6426235490067746e-16,
+ "train": 1.089984961051532e-16,
+ "evals": 100,
+ "expr": "(((((x1 * x2) * x3) * 2) * (cos(((x3 / x3) * 1)) / x4)) / cos(2))",
+ "tokens": [
+  "div",
+  "mul",
+  "mul",
+  "mul",
+  "mul",
+  "x1",
+  "x2",
+  "x3",
+  "two",
+  "div",
+  "cos",
+  "mul",
+  "div",
+  "x3",
+  "x3",
+  "one",
+  "x4",
+  "cos",
+  "two"
+ ],
+ "secs": 1.32257080078125,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": null
+ }
+}

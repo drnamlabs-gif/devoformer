@@ -1,0 +1,33 @@
+{
+ "name": "feynman_I_24_6",
+ "arm": "grand",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 66,
+ "test": 1.8760493457053114e-16,
+ "train": 1.6292600175748282e-16,
+ "evals": 1,
+ "expr": "((x1 * (x4 * x4)) * (pi * ((x3 * x3) + (x2 * x2))))",
+ "tokens": [
+  "mul",
+  "mul",
+  "x1",
+  "mul",
+  "x4",
+  "x4",
+  "mul",
+  "pi",
+  "add",
+  "mul",
+  "x3",
+  "x3",
+  "mul",
+  "x2",
+  "x2"
+ ],
+ "secs": 0.5127654075622559,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

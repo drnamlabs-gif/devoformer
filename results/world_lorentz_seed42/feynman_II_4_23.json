@@ -1,0 +1,35 @@
+{
+ "name": "feynman_II_4_23",
+ "test": 0.0,
+ "train": 0.0,
+ "evals": 92,
+ "expr": "((1.0 * x1) / ((x3 * 1.0) * (x2 * pi)))",
+ "tokens": [
+  "div",
+  "mul",
+  "c",
+  "x1",
+  "mul",
+  "mul",
+  "x3",
+  "c",
+  "mul",
+  "x2",
+  "pi"
+ ],
+ "grammar": "off=[] lean=[]",
+ "secs": 76.2044427394867,
+ "log": [
+  {
+   "gen": 0,
+   "evals": 92,
+   "best": 0.0,
+   "tree": "((c * x1) / ((x3 * c) * (x2 * pi)))",
+   "grammar": "off=[] lean=[]"
+  }
+ ],
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "523077cd14092c35"
+ }
+}

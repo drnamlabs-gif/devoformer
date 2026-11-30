@@ -1,0 +1,12 @@
+{
+ "name": "strogatz_barmag2",
+ "arm": "gplearn",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 122,
+ "test": 1.0544335510209193,
+ "train": 0.9834274414573431,
+ "evals": 2000,
+ "expr": "cos(0.269*x1)",
+ "secs": 0.8079917430877686
+}

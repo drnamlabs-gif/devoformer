@@ -1,0 +1,30 @@
+{
+ "name": "feynman_I_18_12",
+ "arm": "devo_noc",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 63,
+ "test": 1.637329608043213e-17,
+ "train": 2.546344539275071e-18,
+ "evals": 100,
+ "expr": "((sin((1 * (x3 * 1))) * (x1 * x2)) - 1)",
+ "tokens": [
+  "sub",
+  "mul",
+  "sin",
+  "mul",
+  "one",
+  "mul",
+  "x3",
+  "one",
+  "mul",
+  "x1",
+  "x2",
+  "one"
+ ],
+ "secs": 1.446375846862793,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": null
+ }
+}

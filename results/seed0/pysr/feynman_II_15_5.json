@@ -1,0 +1,12 @@
+{
+ "name": "feynman_II_15_5",
+ "arm": "pysr",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 24,
+ "test": 0.7340138430811197,
+ "train": 0.679134084103514,
+ "evals": 2000,
+ "expr": "x2 - sin(x3)**2 + sin(exp(-sin(x2) + sin(x3 + 0.305813575669433))) + sin(1.35772916920169*exp(sin(x3))) - 2*cos(x3)",
+ "secs": 0.15696430206298828
+}

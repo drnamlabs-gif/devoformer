@@ -1,0 +1,42 @@
+{
+ "name": "feynman_I_8_14",
+ "arm": "sample",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 97,
+ "test": 0.23976245730992565,
+ "train": 0.22624838374689352,
+ "evals": 2000,
+ "expr": "((sqrt(((((x3 + (x3 - x3)) - (1 * x4)))**2 * 1)) * sqrt(((pi * 1))**2)) + ((x1 - x2))**2)",
+ "tokens": [
+  "add",
+  "mul",
+  "sqrt",
+  "mul",
+  "sq",
+  "sub",
+  "add",
+  "x3",
+  "sub",
+  "x3",
+  "x3",
+  "mul",
+  "one",
+  "x4",
+  "one",
+  "sqrt",
+  "sq",
+  "mul",
+  "pi",
+  "one",
+  "sq",
+  "sub",
+  "x1",
+  "x2"
+ ],
+ "secs": 38.351123332977295,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

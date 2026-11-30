@@ -1,0 +1,12 @@
+{
+ "name": "feynman_I_18_4",
+ "arm": "gplearn",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 65,
+ "test": 0.8119069127590635,
+ "train": 0.4825925477450317,
+ "evals": 2000,
+ "expr": "x4 - sin(sin(sin(x3))) - 0.25 + 0.34/(x4 - sin(x3)) + 1.36/x4**2",
+ "secs": 0.9274580478668213
+}

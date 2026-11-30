@@ -1,0 +1,29 @@
+{
+ "name": "feynman_I_11_19",
+ "arm": "grand",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 49,
+ "test": 3.918044022353067e-16,
+ "train": 3.847025201374706e-16,
+ "evals": 1,
+ "expr": "(((x2 * x5) + (x6 * x3)) + (x4 * x1))",
+ "tokens": [
+  "add",
+  "add",
+  "mul",
+  "x2",
+  "x5",
+  "mul",
+  "x6",
+  "x3",
+  "mul",
+  "x4",
+  "x1"
+ ],
+ "secs": 0.34836816787719727,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

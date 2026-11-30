@@ -1,0 +1,35 @@
+{
+ "name": "feynman_III_8_54",
+ "arm": "devo_noc",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 13,
+ "test": 1.7790876792808806e-15,
+ "train": 1.9653737739219004e-15,
+ "evals": 192,
+ "expr": "((sin((((pi / (x3 / 2)) * x1) * (x2 * cos(pi)))) / (1)**2))**2",
+ "tokens": [
+  "sq",
+  "div",
+  "sin",
+  "mul",
+  "mul",
+  "div",
+  "pi",
+  "div",
+  "x3",
+  "two",
+  "x1",
+  "mul",
+  "x2",
+  "cos",
+  "pi",
+  "sq",
+  "one"
+ ],
+ "secs": 3.4881889820098877,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": null
+ }
+}

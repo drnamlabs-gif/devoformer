@@ -1,0 +1,28 @@
+{
+ "name": "feynman_II_27_18",
+ "test": 0.0,
+ "train": 0.0,
+ "evals": 92,
+ "expr": "((x2)**2 * x1)",
+ "tokens": [
+  "mul",
+  "sq",
+  "x2",
+  "x1"
+ ],
+ "grammar": "off=[] lean=[]",
+ "secs": 97.51457595825195,
+ "log": [
+  {
+   "gen": 0,
+   "evals": 92,
+   "best": 0.0,
+   "tree": "((x2)**2 * x1)",
+   "grammar": "off=[] lean=[]"
+  }
+ ],
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "523077cd14092c35"
+ }
+}

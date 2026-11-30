@@ -1,0 +1,17 @@
+{
+ "name": "feynman_I_47_23",
+ "arm": "plain",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 91,
+ "test": 0.30744225727557967,
+ "train": 0.23613253193072534,
+ "evals": 2000,
+ "expr": "(2.0 - (tanh((tanh(pi) * sin(1.0))) + (((x2 / x3) * x1) + x2)))",
+ "tokens": "(2.0 - (tanh((tanh(pi) * sin(1.0))) + (((x2 / x3) * x1) + x2)))",
+ "secs": 0.2832677364349365,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

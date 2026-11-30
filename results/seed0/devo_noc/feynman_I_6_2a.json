@@ -1,0 +1,28 @@
+{
+ "name": "feynman_I_6_2a",
+ "arm": "devo_noc",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 95,
+ "test": 2.460482614320248e-16,
+ "train": 2.1750941413710686e-16,
+ "evals": 1577,
+ "expr": "((x1 / x1) / exp((x1 * (x1 / 2))))",
+ "tokens": [
+  "div",
+  "div",
+  "x1",
+  "x1",
+  "exp",
+  "mul",
+  "x1",
+  "div",
+  "x1",
+  "two"
+ ],
+ "secs": 32.65570092201233,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": null
+ }
+}

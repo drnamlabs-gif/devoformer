@@ -1,0 +1,17 @@
+{
+ "name": "feynman_II_13_17",
+ "arm": "plain",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 20,
+ "test": 0.6851639682384036,
+ "train": 0.42390564485585946,
+ "evals": 2000,
+ "expr": "((x3 / (sqrt(sq(2.0)) * x2)) / (x3 + x1))",
+ "tokens": "((x3 / (sqrt(sq(2.0)) * x2)) / (x3 + x1))",
+ "secs": 0.2623717784881592,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

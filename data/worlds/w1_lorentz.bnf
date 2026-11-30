@@ -1,0 +1,7 @@
+# World W1 = W0 + one hand-written rule: the Lorentz factor sqrt(1 - (a/b)^2).
+# A mechanism test: does adding a rule to the world grammar change what the toolkit proposes?
+# (The rule is injected by hand; later rules should come from evolved solutions.)
+<e>     ::= <bin> <e> <e> : 0.72 | <un> <e> : 0.24 | sqrt sub one sq div <e> <e> : 0.04
+<bin>   ::= mul : 0.35 | div : 0.30 | add : 0.20 | sub : 0.15
+<un>    ::= sq : 0.38 | sqrt : 0.16 | cos : 0.12 | sin : 0.10 | exp : 0.10 | log : 0.05 | tanh : 0.03 | asin : 0.03 | acos : 0.03
+<leaf>  ::= <var> : 0.65 | one : 0.05 | two : 0.05 | pi : 0.05 | c : 0.20

@@ -1,0 +1,33 @@
+{
+ "name": "feynman_I_30_5",
+ "arm": "devo_noc",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 73,
+ "test": 0.04770638213236222,
+ "train": 0.005082494089632444,
+ "evals": 1869,
+ "expr": "(pi + (x1 / (((2 * (pi * x3)) * (x2 * 2)) - x1)))",
+ "tokens": [
+  "add",
+  "pi",
+  "div",
+  "x1",
+  "sub",
+  "mul",
+  "mul",
+  "two",
+  "mul",
+  "pi",
+  "x3",
+  "mul",
+  "x2",
+  "two",
+  "x1"
+ ],
+ "secs": 29.627654314041138,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": null
+ }
+}

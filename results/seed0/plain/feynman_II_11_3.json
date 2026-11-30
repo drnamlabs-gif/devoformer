@@ -1,0 +1,17 @@
+{
+ "name": "feynman_II_11_3",
+ "arm": "plain",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 19,
+ "test": 0.6991129647645957,
+ "train": 0.545202190163958,
+ "evals": 2000,
+ "expr": "(cos((pi + (x4 - (x2 / pi)))) - (x1 * ((1.0 - (x1 - (x1 * x2))) / x3)))",
+ "tokens": "(cos((pi + (x4 - (x2 / pi)))) - (x1 * ((1.0 - (x1 - (x1 * x2))) / x3)))",
+ "secs": 0.6152200698852539,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

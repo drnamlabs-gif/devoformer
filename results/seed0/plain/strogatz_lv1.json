@@ -1,0 +1,17 @@
+{
+ "name": "strogatz_lv1",
+ "arm": "plain",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 125,
+ "test": 0.48331188942362,
+ "train": 0.04713821901693201,
+ "evals": 2000,
+ "expr": "sq((2.0 - ((x1 + x2) + (x1 * (x2 / pi)))))",
+ "tokens": "sq((2.0 - ((x1 + x2) + (x1 * (x2 / pi)))))",
+ "secs": 0.2750561237335205,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

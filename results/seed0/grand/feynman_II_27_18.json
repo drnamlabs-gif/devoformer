@@ -1,0 +1,28 @@
+{
+ "name": "feynman_II_27_18",
+ "arm": "grand",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 28,
+ "test": 2.5447315216594984e-16,
+ "train": 2.545132663219508e-16,
+ "evals": 1,
+ "expr": "(((x2 / (2 / x1)))**2 / (x1 / 2))",
+ "tokens": [
+  "div",
+  "sq",
+  "div",
+  "x2",
+  "div",
+  "two",
+  "x1",
+  "div",
+  "x1",
+  "two"
+ ],
+ "secs": 0.6883547306060791,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

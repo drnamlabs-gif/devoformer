@@ -1,0 +1,12 @@
+{
+ "name": "feynman_III_17_37",
+ "arm": "gplearn",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 7,
+ "test": 0.2605978355257033,
+ "train": 0.21159356358070958,
+ "evals": 2000,
+ "expr": "sqrt(x1)*sqrt(x2)*sin(x3)**2 + 2*sqrt(x1)*sqrt(x2)*cos(x3) + (sqrt(x1)*sqrt(x2)*cos(x3) - 1.72499448001766*sin(x2)*cos(x3) + sin(x3)**2*cos(x3)**2*cos(log(Abs(log(sqrt(x1)*sqrt(x2)))) + cos(x3))**2)*sin(x3)**2 - 1.72499448001766*sin(x2)*cos(x3)",
+ "secs": 0.9949328899383545
+}

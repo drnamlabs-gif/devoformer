@@ -1,0 +1,36 @@
+{
+ "name": "feynman_III_8_54",
+ "test": 1.2664289195232816e-15,
+ "train": 1.1903401980516288e-15,
+ "evals": 92,
+ "expr": "cos((((x1 * x2) * 2) * (2 / (x3 / pi))))",
+ "tokens": [
+  "cos",
+  "mul",
+  "mul",
+  "mul",
+  "x1",
+  "x2",
+  "two",
+  "div",
+  "two",
+  "div",
+  "x3",
+  "pi"
+ ],
+ "grammar": "off=['add'] lean=['two+1.5']",
+ "secs": 151.28342366218567,
+ "log": [
+  {
+   "gen": 0,
+   "evals": 92,
+   "best": 1.1903401980516288e-15,
+   "tree": "cos((((x1 * x2) * 2) * (2 / (x3 / pi))))",
+   "grammar": "off=['add'] lean=['two+1.5']"
+  }
+ ],
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "523077cd14092c35"
+ }
+}

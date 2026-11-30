@@ -1,0 +1,33 @@
+DevoFormer
+Copyright (c) 2026 Nam H. Le. All rights reserved.
+
+This repository contains the code, model weights and results accompanying the technical report
+"DevoFormer: a grammar as the genome, a pretrained transformer as development" (Nam H. Le, 2026).
+
+1. Reading and verification. Anyone who obtains this material lawfully may read it and run it,
+   unmodified, to verify the results reported in the technical report.
+
+2. Academic comparison. Researchers may run this material, unmodified, as a baseline in their own
+   non-commercial research and report the results, provided they cite the report and this repository
+   (see CITATION.cff).
+
+3. Everything else requires written permission from the copyright holder. This includes, without
+   limitation: redistribution in source or compiled form; redistribution of the model weights;
+   publication of modified versions or of work derived from this code or these weights;
+   incorporation into other software, datasets or services; and any commercial use.
+
+4. Attribution. Any permitted use that leads to a publication, preprint, talk or software release
+   must cite the technical report and this repository, and must not present this work, or a
+   modified copy of it, as the user's own.
+
+5. Third-party material. The files under data/feynman and data/strogatz are derived from the Penn
+   Machine Learning Benchmarks (PMLB) and from SRBench, and remain subject to the licences of those
+   projects. They are cited in the report.
+
+6. No warranty. This material is provided "as is", without warranty of any kind. The copyright
+   holder is not liable for any claim or damage arising from its use.
+
+The copyright holder may release this material under a different licence at a later date. Until
+such a licence is published in this repository, the terms above apply.
+
+Contact: https://drnamlabs.com

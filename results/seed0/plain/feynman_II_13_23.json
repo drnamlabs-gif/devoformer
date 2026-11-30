@@ -1,0 +1,17 @@
+{
+ "name": "feynman_II_13_23",
+ "arm": "plain",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 21,
+ "test": 0.05318866485387346,
+ "train": 0.06044015428667838,
+ "evals": 2000,
+ "expr": "(pi - ((x2 / x3) + x1))",
+ "tokens": "(pi - ((x2 / x3) + x1))",
+ "secs": 0.31531238555908203,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

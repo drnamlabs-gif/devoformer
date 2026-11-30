@@ -1,0 +1,34 @@
+{
+ "name": "feynman_I_24_6",
+ "arm": "sample",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 66,
+ "test": 2.006046049010935e-16,
+ "train": 1.6560264654303603e-16,
+ "evals": 2000,
+ "expr": "((((x3)**2 + (x2)**2) * x1) / ((1 * (2 / (x4 * 1))))**2)",
+ "tokens": [
+  "div",
+  "mul",
+  "add",
+  "sq",
+  "x3",
+  "sq",
+  "x2",
+  "x1",
+  "sq",
+  "mul",
+  "one",
+  "div",
+  "two",
+  "mul",
+  "x4",
+  "one"
+ ],
+ "secs": 17.553176641464233,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

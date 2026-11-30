@@ -1,0 +1,34 @@
+{
+ "name": "feynman_II_15_5",
+ "arm": "devo_noc",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 24,
+ "test": 0.0,
+ "train": 0.0,
+ "evals": 100,
+ "expr": "((cos(x3) * ((x2 * ((x1 / x1) - (2 + 1))) * x1)) / 1)",
+ "tokens": [
+  "div",
+  "mul",
+  "cos",
+  "x3",
+  "mul",
+  "mul",
+  "x2",
+  "sub",
+  "div",
+  "x1",
+  "x1",
+  "add",
+  "two",
+  "one",
+  "x1",
+  "one"
+ ],
+ "secs": 0.6839773654937744,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": null
+ }
+}

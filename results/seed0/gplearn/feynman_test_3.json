@@ -1,0 +1,12 @@
+{
+ "name": "feynman_test_3",
+ "arm": "gplearn",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 112,
+ "test": 0.7478556744912931,
+ "train": 0.7766409600234054,
+ "evals": 2000,
+ "expr": "-x2 + cos(log(Abs(x1 + log(x1))) + sqrt(Abs(x1 + log(x1))))",
+ "secs": 0.8319623470306396
+}

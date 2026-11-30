@@ -1,0 +1,32 @@
+{
+ "name": "feynman_II_15_5",
+ "test": 0.0,
+ "train": 0.0,
+ "evals": 92,
+ "expr": "((cos(x3) * 1.0) * (x2 * x1))",
+ "tokens": [
+  "mul",
+  "mul",
+  "cos",
+  "x3",
+  "c",
+  "mul",
+  "x2",
+  "x1"
+ ],
+ "grammar": "off=[] lean=[]",
+ "secs": 117.368088722229,
+ "log": [
+  {
+   "gen": 0,
+   "evals": 92,
+   "best": 0.0,
+   "tree": "((cos(x3) * c) * (x2 * x1))",
+   "grammar": "off=[] lean=[]"
+  }
+ ],
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "523077cd14092c35"
+ }
+}

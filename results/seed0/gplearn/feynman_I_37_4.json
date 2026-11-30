@@ -1,0 +1,12 @@
+{
+ "name": "feynman_I_37_4",
+ "arm": "gplearn",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 80,
+ "test": 0.7854314692046085,
+ "train": 0.7061812809140418,
+ "evals": 2000,
+ "expr": "exp(1.49107897173946*sqrt(Abs(sin(x3))))",
+ "secs": 0.8507561683654785
+}

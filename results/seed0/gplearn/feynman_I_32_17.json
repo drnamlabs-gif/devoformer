@@ -1,0 +1,12 @@
+{
+ "name": "feynman_I_32_17",
+ "arm": "gplearn",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 74,
+ "test": 6.909235187942003,
+ "train": 0.23877146630977852,
+ "evals": 2000,
+ "expr": "exp(x5*sqrt(x5 + exp((x5 + exp(sqrt(x4)))*(x5 + exp((x5 + exp(sqrt(x4)))*sqrt(x5 + exp(x4))/x6**(3/2)))**(1/4)/x6**(5/4)))/sqrt(x6))/x6",
+ "secs": 1.039759874343872
+}

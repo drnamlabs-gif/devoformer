@@ -1,0 +1,12 @@
+{
+ "name": "feynman_test_2",
+ "arm": "gplearn",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 110,
+ "test": 1.0511154626803914,
+ "train": 1.031800243750661,
+ "evals": 2000,
+ "expr": "cos(cos(x4) + cos(cos(x4)))",
+ "secs": 0.7511594295501709
+}

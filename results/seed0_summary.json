@@ -1,0 +1,172 @@
+{
+ "n0/devo": {
+  "seeds_complete": 1,
+  "per_seed": {
+   "0": {
+    "done": 133,
+    "symbolic": 69,
+    "feynman": 67,
+    "strogatz": 2,
+    "r2": 101,
+    "v1_3": 37,
+    "v4_5": 28,
+    "v6_9": 2
+   }
+  },
+  "mean_rate": 0.518796992481203,
+  "std_rate": null
+ },
+ "n0/sample": {
+  "seeds_complete": 1,
+  "per_seed": {
+   "0": {
+    "done": 133,
+    "symbolic": 69,
+    "feynman": 67,
+    "strogatz": 2,
+    "r2": 89,
+    "v1_3": 39,
+    "v4_5": 26,
+    "v6_9": 2
+   }
+  },
+  "mean_rate": 0.518796992481203,
+  "std_rate": null
+ },
+ "n0/beam": {
+  "seeds_complete": 1,
+  "per_seed": {
+   "0": {
+    "done": 133,
+    "symbolic": 69,
+    "feynman": 66,
+    "strogatz": 3,
+    "r2": 93,
+    "v1_3": 36,
+    "v4_5": 27,
+    "v6_9": 3
+   }
+  },
+  "mean_rate": 0.518796992481203,
+  "std_rate": null
+ },
+ "n0/plain": {
+  "seeds_complete": 1,
+  "per_seed": {
+   "0": {
+    "done": 133,
+    "symbolic": 21,
+    "feynman": 20,
+    "strogatz": 1,
+    "r2": 26,
+    "v1_3": 19,
+    "v4_5": 1,
+    "v6_9": 0
+   }
+  },
+  "mean_rate": 0.15789473684210525,
+  "std_rate": null
+ },
+ "n0/devo_noc": {
+  "seeds_complete": 1,
+  "per_seed": {
+   "0": {
+    "done": 133,
+    "symbolic": 76,
+    "feynman": 74,
+    "strogatz": 2,
+    "r2": 91,
+    "v1_3": 39,
+    "v4_5": 32,
+    "v6_9": 3
+   }
+  },
+  "mean_rate": 0.5714285714285714,
+  "std_rate": null
+ },
+ "n0/gdevo": {
+  "seeds_complete": 1,
+  "per_seed": {
+   "0": {
+    "done": 133,
+    "symbolic": 75,
+    "feynman": 72,
+    "strogatz": 3,
+    "r2": 115,
+    "v1_3": 37,
+    "v4_5": 32,
+    "v6_9": 3
+   }
+  },
+  "mean_rate": 0.5639097744360902,
+  "std_rate": null
+ },
+ "n0/grand": {
+  "seeds_complete": 1,
+  "per_seed": {
+   "0": {
+    "done": 133,
+    "symbolic": 79,
+    "feynman": 76,
+    "strogatz": 3,
+    "r2": 111,
+    "v1_3": 42,
+    "v4_5": 31,
+    "v6_9": 3
+   }
+  },
+  "mean_rate": 0.5939849624060151,
+  "std_rate": null
+ },
+ "n0/gplearn": {
+  "seeds_complete": 1,
+  "per_seed": {
+   "0": {
+    "done": 133,
+    "symbolic": 2,
+    "feynman": 2,
+    "strogatz": 0,
+    "r2": 2,
+    "v1_3": 2,
+    "v4_5": 0,
+    "v6_9": 0
+   }
+  },
+  "mean_rate": 0.015037593984962405,
+  "std_rate": null
+ },
+ "n0/operon": {
+  "seeds_complete": 1,
+  "per_seed": {
+   "0": {
+    "done": 133,
+    "symbolic": 22,
+    "feynman": 21,
+    "strogatz": 1,
+    "r2": 26,
+    "v1_3": 19,
+    "v4_5": 2,
+    "v6_9": 0
+   }
+  },
+  "mean_rate": 0.16541353383458646,
+  "std_rate": null
+ },
+ "n0/pysr": {
+  "seeds_complete": 1,
+  "per_seed": {
+   "0": {
+    "done": 133,
+    "symbolic": 3,
+    "feynman": 2,
+    "strogatz": 1,
+    "r2": 4,
+    "v1_3": 2,
+    "v4_5": 0,
+    "v6_9": 0
+   }
+  },
+  "mean_rate": 0.022556390977443608,
+  "std_rate": null
+ }
+}

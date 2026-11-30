@@ -1,0 +1,30 @@
+{
+ "name": "feynman_I_18_12",
+ "test": 0.0,
+ "train": 0.0,
+ "evals": 92,
+ "expr": "((x1 * x2) * sin(x3))",
+ "tokens": [
+  "mul",
+  "mul",
+  "x1",
+  "x2",
+  "sin",
+  "x3"
+ ],
+ "grammar": "off=[] lean=[]",
+ "secs": 123.72546243667603,
+ "log": [
+  {
+   "gen": 0,
+   "evals": 92,
+   "best": 0.0,
+   "tree": "((x1 * x2) * sin(x3))",
+   "grammar": "off=[] lean=[]"
+  }
+ ],
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "523077cd14092c35"
+ }
+}

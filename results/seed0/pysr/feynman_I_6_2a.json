@@ -1,0 +1,12 @@
+{
+ "name": "feynman_I_6_2a",
+ "arm": "pysr",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 95,
+ "test": 0.04807003663203712,
+ "train": 0.05550347473175378,
+ "evals": 2000,
+ "expr": "sin(sin(sin(sin(sin(sin(sin(sin(sin(sin(1.280275158562733*sqrt(x1))/x1**2))))))))**2)",
+ "secs": 0.17039775848388672
+}

@@ -1,0 +1,37 @@
+{
+ "name": "feynman_II_36_38",
+ "arm": "gdevo",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 37,
+ "test": 2.455503045973842e-16,
+ "train": 2.0435173476211694e-16,
+ "evals": 94,
+ "expr": "(((x1 / x3) / (x4 * x7)) * ((x2 * x7) + ((x8 * x5) / (x6 * x7))))",
+ "tokens": [
+  "mul",
+  "div",
+  "div",
+  "x1",
+  "x3",
+  "mul",
+  "x4",
+  "x7",
+  "add",
+  "mul",
+  "x2",
+  "x7",
+  "div",
+  "mul",
+  "x8",
+  "x5",
+  "mul",
+  "x6",
+  "x7"
+ ],
+ "secs": 66.74181342124939,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

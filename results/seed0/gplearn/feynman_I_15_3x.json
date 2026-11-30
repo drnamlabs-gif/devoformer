@@ -1,0 +1,12 @@
+{
+ "name": "feynman_I_15_3x",
+ "arm": "gplearn",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 61,
+ "test": 0.5254300720036291,
+ "train": 0.45974078436317223,
+ "evals": 2000,
+ "expr": "x1**(7/16)*sqrt(x1 + 0.088)*sqrt(Abs(sin(x4 + 0.211)*sin(sin(x4 + 0.211))))",
+ "secs": 0.8555712699890137
+}

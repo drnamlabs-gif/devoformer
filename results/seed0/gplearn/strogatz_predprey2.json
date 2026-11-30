@@ -1,0 +1,12 @@
+{
+ "name": "strogatz_predprey2",
+ "arm": "gplearn",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 128,
+ "test": 0.844630405604271,
+ "train": 0.8498212145404445,
+ "evals": 2000,
+ "expr": "log(x1 + 0.484)",
+ "secs": 0.8306903839111328
+}

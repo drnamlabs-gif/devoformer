@@ -1,0 +1,12 @@
+{
+ "name": "feynman_II_11_20",
+ "arm": "pysr",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 16,
+ "test": 0.8162667098886419,
+ "train": 0.6923243259596844,
+ "evals": 2000,
+ "expr": "x2*log(x1)*log(x2)**2*log(log(x1 + x3)**2)",
+ "secs": 0.1394040584564209
+}

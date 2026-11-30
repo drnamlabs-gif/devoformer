@@ -1,0 +1,17 @@
+{
+ "name": "feynman_test_6",
+ "arm": "plain",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 115,
+ "test": 0.7831547816886345,
+ "train": 0.645141991708047,
+ "evals": 2000,
+ "expr": "(((x1 * pi) * ((2.0 / tanh(x1)) / (x6 * x5))) - sin(x1))",
+ "tokens": "(((x1 * pi) * ((2.0 / tanh(x1)) / (x6 * x5))) - sin(x1))",
+ "secs": 0.34374499320983887,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}

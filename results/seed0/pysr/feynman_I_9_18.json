@@ -1,0 +1,12 @@
+{
+ "name": "feynman_I_9_18",
+ "arm": "pysr",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 98,
+ "test": 0.99006448399588,
+ "train": 0.9584970539074215,
+ "evals": 2000,
+ "expr": "sin(sin(sin(sin(sin(sin(sin(sin(sin(0.73627469241419592*sin(log(exp(sin(sin(x9/x6))))))))))))))",
+ "secs": 0.183884859085083
+}

@@ -1,0 +1,17 @@
+{
+ "name": "feynman_test_15",
+ "arm": "plain",
+ "seed": 0,
+ "noise": 0.0,
+ "data_seed": 105,
+ "test": 0.31272727628130753,
+ "train": 0.24359903085546583,
+ "evals": 2000,
+ "expr": "((1.0 + (x3 - sqrt((x4 + 2.0)))) + (tanh(log(x4)) - sqrt(1.0)))",
+ "tokens": "((1.0 + (x3 - sqrt((x4 + 2.0)))) + (tanh(log(x4)) - sqrt(1.0)))",
+ "secs": 0.2878572940826416,
+ "model": {
+  "base": "d55663791d00b23b",
+  "adapter": "a6db8f395b213753"
+ }
+}
